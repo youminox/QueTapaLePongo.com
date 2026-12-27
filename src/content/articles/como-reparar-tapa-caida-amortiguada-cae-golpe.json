@@ -1,0 +1,199 @@
+{
+  "id": 58,
+  "slug": "como-reparar-tapa-caida-amortiguada-cae-golpe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bisagras-herrajes-repuestos",
+  "title": "Cómo Reparar una Tapa con Caída Amortiguada que Ahora Cae de Golpe",
+  "metaDescription": "Diagnóstico del cartucho hidráulico vencido: cómo extraer el eje, identificar el tipo de damper y decidir si cambiar bisagras o asiento.",
+  "primaryKeyword": "reparar tapa inodoro caida amortiguada cae rapido",
+  "secondaryKeywords": [
+    "tapa soft close rota",
+    "arreglar cierre suave wc",
+    "amortiguador tapa inodoro falla"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre reparar tapa inodoro caida amortiguada cae rapido orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Kit Bisagras Soft-Close Universal",
+    "Kit Roca AI0001200R"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Universal (cartucho interno de eje cilíndrico 6–8 mm / D-shaft)",
+    "dimensionsCm": "Cartuchos estándar de 35–48 mm de largo × 15–20 mm de diámetro",
+    "hingeSpacingMm": "135–175 mm (regulable según pletina)",
+    "fixingType": "Cartucho hidráulico alojado en el aro/tapa o en la bisagra exterior",
+    "materialRecommended": "Acero Inox 304 + Damper hidráulico sellado de silicona",
+    "oemReference": "Roca AI0001200R / Kit Soft-Close Universal Ø8 mm",
+    "keyAlert": "Los cartuchos Soft-Close van sellados a presión con aceite de silicona de alta viscosidad; no se pueden rellenar ni apretar con tornillos, hay que sustituir el cartucho o el kit de bisagra."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1433,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una tapa con caída amortiguada empieza a caer de golpe, el retén del cartucho hidráulico (damper) se ha roto o ha perdido su aceite de silicona viscoso. No tiene arreglo casero con aceite ni apretando tornillos: debes extraer la tapa, comprobar si el amortiguador va en la bisagra exterior o embutido dentro del aro de plástico, y sustituir la pareja de cartuchos (12–25 €) si son accesibles.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según dónde está alojado el amortiguador Soft-Close",
+    "headers": [
+      "Tipo de mecanismo",
+      "Cómo reconocerlo",
+      "¿Se puede reparar?",
+      "Coste de solución"
+    ],
+    "rows": [
+      [
+        "Bisagra exterior vista",
+        "Cilindro cromado o negro a la vista entre tapa y aro",
+        "Sí, cambiando el juego de bisagras completo",
+        "14–25 €"
+      ],
+      [
+        "Cartucho embutido en aro/tapa",
+        "Eje en D que entra dentro de un tubo del Duroplast",
+        "Sí, si el tapón lateral sale sin romper el plástico",
+        "10–18 € (pareja dampers)"
+      ],
+      [
+        "Amortiguador sellado ultrasónico",
+        "Tapa sin tapones ni tornillos en los laterales del eje",
+        "No, cuerpo sellado de fábrica",
+        "35–75 € (tapa nueva)"
+      ],
+      [
+        "Eje gripado o partido",
+        "El aro baila de lado o cruje al bajar",
+        "Solo si el alojamiento de resina no está rajado",
+        "15–60 € según daño"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit de Bisagras Soft-Close Universal Acero Inoxidable",
+      "badge": "Repuesto Universal",
+      "bestFor": "Tapas de Duroplast o madera con bisagras exteriores atornilladas o de eje extraíble",
+      "material": "Acero inoxidable 304 + cápsula hidráulica sellada",
+      "shapeCompatibility": "Distancia regulable 110–190 mm con orificio de fijación superior o inferior",
+      "hingeSpec": "Doble cartucho hidráulico independiente (uno para tapa y otro para aro)",
+      "priceRange": "15–24 €",
+      "keySpecs": [
+        "Incluye dos bisagras completas con amortiguación independiente",
+        "Tornillería mixta válida para agujero ciego y agujero pasante",
+        "Eje giratorio compatible con la mayoría de tapas universales de bisagra vista",
+        "Resistencia probada a más de 30.000 ciclos de apertura y cierre"
+      ],
+      "pros": [
+        "Mucho más barato que comprar una tapa de Duroplast nueva",
+        "Renueva tanto los retenes hidráulicos como los tacos de anclaje",
+        "Instalación sencilla en 10 minutos con un destornillador"
+      ],
+      "cons": [
+        "No sirve para tapas con cartuchos embutidos sin placa de atornillado",
+        "Requiere verificar si el aro y la tapa comparten el mismo ancho de pala"
+      ],
+      "analysis": "Si tu asiento tiene las bisagras atornilladas a la vista por la cara inferior o trasera (muy habitual en tapas de madera MDF, resina o Duroplast clásico), cambiar el juego de bisagras completo es la reparación más limpia y duradera. Este kit universal sustituye ambos ejes deteriorados, incluye placas excéntricas para centrar la tapa sobre la porcelana y trae tacos expansivos nuevos para eliminar de paso cualquier holgura lateral que pudiera estar forzando el giro.",
+      "queryES": "kit bisagras tapa inodoro caida amortiguada universal",
+      "queryUS": "universal soft close toilet seat hinge replacement kit"
+    },
+    {
+      "name": "Kit Bisagras Amortiguadas Roca Original AI0001200R",
+      "badge": "Repuesto Original Roca",
+      "bestFor": "Tapas Roca Victoria, Dama, Meridian, Hall o The Gap con cartuchos extraíbles",
+      "material": "Acero inoxidable y cartuchos hidráulicos calibrados OEM",
+      "shapeCompatibility": "Series Roca compatibles con perno AI0001200R (fijación superior)",
+      "hingeSpec": "Pareja de bisagras amortiguadas con pines Quick-Release y tacos",
+      "priceRange": "22–32 €",
+      "keySpecs": [
+        "Referencia original Roca AI0001200R con tarado de fábrica",
+        "Incluye los dos cuerpos de bisagra, embellecedores cromados y tacos",
+        "Distingue par de torsión para tapa superior y para aro inferior",
+        "Encaje directo sin modificar la porcelana ni la tapa de Supralit"
+      ],
+      "pros": [
+        "Recupera exactamente la velocidad de descenso lenta de fábrica",
+        "Incluye embellecedores nuevos para dejar el sanitario como recién estrenado",
+        "Evita comprar una tapa Roca original nueva de 70–95 €"
+      ],
+      "cons": [
+        "Solo encaja en las series Roca especificadas para la referencia AI0001200R",
+        "Si el alojamiento interior de la tapa está rajado, la bisagra nueva tampoco frenará"
+      ],
+      "analysis": "En muchos inodoros Roca de los últimos diez años, el asiento de Supralit está intacto tras años de uso, pero uno de los dos cartuchos hidráulicos pierde estanqueidad por haber forzado el cierre con la mano. Antes de gastar casi cien euros en una tapa nueva, comprueba si tu modelo utiliza el kit Roca AI0001200R. Sustituir la pareja de bisagras devuelve la caída suave original en cinco minutos y mantiene el ajuste perfecto de la porcelana.",
+      "queryES": "Roca kit bisagras amortiguadas AI0001200R",
+      "queryUS": "Roca soft close hinge kit AI0001200R"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-y-por-que-falla-el-amortiguador",
+      "heading": "Por qué falla el cierre suave y por qué no sirve echar aceite",
+      "paragraphs": [
+        "El mecanismo de caída amortiguada funciona mediante un pequeño cilindro metálico o plástico llamado damper rotativo. En su interior hay unas aletas sumergidas en aceite de silicona extremadamente espeso (similar a la miel densa) que oponen resistencia cuando la tapa gira hacia abajo, mientras una válvula unidireccional permite que la tapa suba sin esfuerzo.",
+        "Cuando alguien empuja la tapa hacia abajo con la mano para cerrarla rápido —un gesto muy habitual en niños o visitas—, la presión interna dispara y revienta la junta tórica del retén. El aceite de silicona se escapa, entra aire en la cámara y el asiento pierde el freno de golpe o empieza a bajar rápido en un solo lado. Echar 3 en 1 o aceite doméstico no lo repara; al contrario, disuelve la grasa remanente y acelera el desgaste."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si solo cae de golpe la tapa superior pero el aro sigue bajando lento (o viceversa), confirma que el cartucho dañado es únicamente el de esa pieza; aun así, cambia siempre ambos en pareja para equilibrar el par de torsión."
+      }
+    },
+    {
+      "id": "como-desmontar-y-medir-el-cartucho-roto",
+      "heading": "Cómo sacar la tapa y revisar si tu cartucho es extraíble",
+      "paragraphs": [
+        "Primero extrae el asiento completo pulsando los botones de liberación rápida en posición vertical a 90 grados, o desenroscando las tuercas bajo la taza si son bisagras fijas. Coloca la tapa boca abajo sobre una toalla para no rayar el brillo del Duroplast y examina la zona donde entran los vástagos metálicos.",
+        "En algunas tapas, el cilindro amortiguador va alojado dentro de la propia bisagra cromada exterior (fácil de sustituir quitando un par de tornillos). En otras, el vástago que sale de la bisagra tiene la punta plana en forma de D o hexagonal y encaja dentro de un cartucho embutido en el cuerpo del aro. Si ves una ranura o pequeño pasador junto al orificio del eje, podrás extraer el cartucho viejo tirando con unos alicates de punta fina."
+      ],
+      "bullets": [
+        "Mide el diámetro del eje (habitualmente 6, 8 o 10 mm) y el largo total del cartucho en milímetros.",
+        "Fíjate en la forma de la punta del eje: media luna (D-shaft), cuadrada o estriada.",
+        "Comprueba el sentido de giro: los cartuchos izquierdo y derecho llevan código de color (blanco/negro o azul/rojo) porque solo frenan en un sentido."
+      ]
+    },
+    {
+      "id": "identificar-mano-izquierda-y-derecha",
+      "heading": "Cuidado con el sentido de giro: cartucho izquierdo vs derecho",
+      "paragraphs": [
+        "Un fallo clásico al pedir recambios de cartuchos internos es montarlos intercambiados. Cada amortiguador rotativo es unidireccional: frena en el sentido de las agujas del reloj o en sentido contrario, dependiendo de si va montado en el lado izquierdo o derecho del aro. Por eso los fabricantes diferencian la pareja con tapas de distinto color o marcas L y R.",
+        "Si montas el cartucho derecho en el lado izquierdo, la tapa bajará a toda velocidad y en cambio notarás una resistencia durísima al intentar levantarla. Antes de sacar los cartuchos viejos, haz una foto con el móvil indicando qué color o marca iba en cada extremo y comprueba girando el eje con los dedos en qué dirección ofrece resistencia."
+      ]
+    },
+    {
+      "id": "cuando-reparar-y-cuando-cambiar-tapa-completa",
+      "heading": "Cuándo merece la pena reparar bisagras y cuándo cambiar la tapa entera",
+      "paragraphs": [
+        "Reparar las bisagras o cartuchos compensa claramente cuando la porcelana del inodoro es de una serie descatalogada o cara (Roca, Gala, Duravit, Ideal Standard), el asiento de Duroplast no tiene grietas ni amarilleamiento y el kit de repuesto cuesta entre 15 y 30 euros.",
+        "En cambio, si tu tapa es un modelo universal económico de 30–35 euros con cartuchos sellados por ultrasonidos sin tornillos ni pasadores accesibles, intentar abrir el plástico acabará rompiendo el alojamiento. En ese escenario, cambiar la tapa completa por un modelo nuevo con bisagras de acero inoxidable 304 es más rápido y seguro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede arreglar una tapa con caída amortiguada apretando los tornillos?",
+      "answer": "No. Los tornillos que sujetan la bisagra a la porcelana solo fijan el asiento para que no baile lateralmente. El freno suave lo realiza un cartucho hidráulico sellado con aceite de silicona; cuando pierde presión, apretar los tornillos no devuelve la amortiguación."
+    },
+    {
+      "question": "¿Por qué una tapa Soft-Close empieza a bajar rápido de repente?",
+      "answer": "La causa principal en el 90 % de los casos es forzar el cierre empujando la tapa con la mano hacia abajo, lo que revienta el retén interno del amortiguador. También influye el envejecimiento de la junta tórica tras 5–8 años de uso o filtraciones de productos ácidos de limpieza."
+    },
+    {
+      "question": "¿Cuánto cuesta cambiar los amortiguadores o bisagras de una tapa de WC?",
+      "answer": "Una pareja de cartuchos internos universales cuesta entre 10 y 18 euros, mientras que un kit completo de bisagras exteriores en acero inoxidable 304 oscila entre 15 y 25 euros (22–32 euros en repuestos originales de marcas como Roca o Gala)."
+    },
+    {
+      "question": "¿Puedo cambiar solo el amortiguador de la tapa y dejar el del aro viejo?",
+      "answer": "Es posible si son independientes y el del aro aún frena bien, pero casi todos los kits se venden por parejas (izquierdo y derecho). Si uno ya ha fallado por desgaste, el del otro lado suele estar cerca del final de su vida útil y conviene cambiar ambos a la vez."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bisagras-universales-acero-inoxidable-wc",
+    "mejores-tacos-tornillos-agujeros-ciegos-inodoro",
+    "como-instalar-tapa-inodoro-agujeros-ciegos-paso-a-paso",
+    "como-quitar-tapa-inodoro-tornillos-oxidados-gripados"
+  ]
+}

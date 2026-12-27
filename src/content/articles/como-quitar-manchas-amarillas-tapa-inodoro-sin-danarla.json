@@ -1,0 +1,210 @@
+{
+  "id": 42,
+  "slug": "como-quitar-manchas-amarillas-tapa-inodoro-sin-danarla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-mantenimiento-bano",
+  "title": "Cómo Quitar Manchas Amarillas de la Tapa del Inodoro sin Dañar el Brillo",
+  "metaDescription": "Qué funciona realmente según el material (pasta de bicarbonato y peróxido vs luz solar) y por qué la lejía pura empeora el amarilleamiento.",
+  "primaryKeyword": "como quitar manchas amarillas tapa inodoro",
+  "secondaryKeywords": [
+    "blanquear tapa vater amarilla",
+    "manchas orina debajo asiento wc",
+    "quitar amarillo plastico baño"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre como quitar manchas amarillas tapa inodoro orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Wenko Bergamo Duroplast",
+    "Piedra Pómez Desincrustante WC"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Aplicable a tapas Duroplast, Polipropileno y Madera lacada",
+    "dimensionsCm": "Limpieza superficial sin abrasivos (grano > 1000)",
+    "hingeSpacingMm": "Desmontar con Quick-Release si dispone de botón",
+    "fixingType": "Recomendado retirar el asiento para limpiar el reverso",
+    "materialRecommended": "Duroplast (resina termoendurecible resistente a UV y químicos)",
+    "oemReference": "Prohibido hipoclorito puro / salfumán en plásticos",
+    "keyAlert": "Nunca apliques lejía pura, estropajo verde o piedra pómez sobre la tapa de plástico: destruyen el barniz protector y fijan el amarillo de forma irreversible."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1480,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar manchas amarillas de la tapa del inodoro sin perder el brillo, aplica una pasta de bicarbonato sódico con agua oxigenada (peróxido de hidrógeno al 3–10 %) sobre el plástico limpio, cubre con film transparente y deja actuar 30 a 60 minutos (al sol si es polipropileno). Evita la lejía pura y los estropajos verdes, ya que oxidan el polímero y agravan el tono amarillo.",
+  "comparisonTable": {
+    "caption": "Eficacia y seguridad de los métodos para blanquear tapas de WC según el material",
+    "headers": [
+      "Método limpiador",
+      "Duroplast / Urea-Formaldehído",
+      "Polipropileno (PP) / ABS",
+      "Madera MDF lacada",
+      "Riesgo para el brillo"
+    ],
+    "rows": [
+      [
+        "Pasta de bicarbonato + agua oxigenada (3–10 %)",
+        "Muy seguro (manchas superficiales)",
+        "Excelente (revierte oxidación)",
+        "Seguro en exposición corta (< 20 min)",
+        "Muy bajo (no raya)"
+      ],
+      [
+        "Crema de peróxido 12 % + luz UV (Retr0bright)",
+        "Eficacia moderada",
+        "Máxima eficacia en plástico envejecido",
+        "No recomendado (puede levantar laca)",
+        "Bajo si se aclara bien"
+      ],
+      [
+        "Borrador mágico (espuma de melamina)",
+        "Seguro con uso puntual suave",
+        "Precaución (micro-abrasivo)",
+        "No usar (mata el brillo de la laca)",
+        "Medio (matea si se frota fuerte)"
+      ],
+      [
+        "Lejía pura / ácido clorhídrico (salfumán)",
+        "Peligroso: amarillea y agrieta",
+        "Peligroso: degrada el polímero",
+        "Destruye la pintura y hincha la madera",
+        "Muy alto (daño irreversible)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wenko Bergamo Duroplast Blanco Brillante",
+      "badge": "Reemplazo Inalterable",
+      "bestFor": "Sustituir tapas de plástico barato que ya han amarilleado por completo",
+      "material": "Duroplast (resina termoendurecible antibacteriana)",
+      "shapeCompatibility": "Forma O universal (largo 42,5–45,5 cm × ancho 37,5 cm)",
+      "hingeSpec": "Fijación Quick-Release Easy Close en acero inoxidable",
+      "priceRange": "34–45 € / $38–$49",
+      "keySpecs": [
+        "Superficie cerámica de Duroplast no porosa resistente a rayos UV",
+        "Cierre amortiguado silencioso y extracción rápida con un botón",
+        "Acabado brillante que no se raya con bayetas de microfibra",
+        "Incluye bisagras ajustables Fix-Clip de acero inoxidable"
+      ],
+      "pros": [
+        "No amarillea con el paso de los años ni absorbe olores ni manchas de orina",
+        "Desmontaje en dos segundos para limpiar el reverso cómodamente bajo el grifo",
+        "Tacto sólido y frío similar a la porcelana"
+      ],
+      "cons": [
+        "Más pesado que el polipropileno económico",
+        "No resiste golpes secos extremos contra el borde de la taza si falla el amortiguador"
+      ],
+      "analysis": "Cuando una tapa de polipropileno económica lleva cinco años expuesta a vapores de lejía, su degradación química es interna y ningún blanqueador devolverá el blanco original de forma duradera. En ese punto, dar el salto a una tapa de Duroplast como la Wenko Bergamo es la solución definitiva. Al ser una resina termoendurecible totalmente no porosa, la orina no penetra en la superficie y la limpieza rutinaria con jabón neutro mantiene el brillo intacto durante más de una década.",
+      "queryES": "Wenko Bergamo tapa wc duroplast",
+      "queryUS": "Wenko Bergamo duroplast toilet seat"
+    },
+    {
+      "name": "Piedra Pómez Desincrustante con Mango para Porcelana",
+      "badge": "Solo para la Taza Cerámica",
+      "bestFor": "Eliminar el cerco amarillo de cal y sarro en la porcelana junto a la tapa",
+      "material": "Piedra pómez natural porosa con mango plástico",
+      "shapeCompatibility": "Esmalte cerámico vitrificado del inodoro",
+      "hingeSpec": "N/A (accesorio de limpieza para el vaso cerámico)",
+      "priceRange": "8–13 € / $9–$15",
+      "keySpecs": [
+        "Elimina anillos de cal, hierro y manchas amarillas en la loza sin químicos",
+        "Mango ergonómico que evita el contacto directo con el agua del sifón",
+        "Se desgasta adaptándose al contorno curvo de la porcelana",
+        "Apta exclusivamente para cerámica húmeda (nunca en plástico)"
+      ],
+      "pros": [
+        "Arranca incrustaciones minerales en segundos donde la lejía falla",
+        "Inodora y libre de vapores tóxicos que dañan la tapa del WC",
+        "Muy económica y duradera"
+      ],
+      "cons": [
+        "Prohibida sobre tapas de plástico, acrílico o madera porque las raya al instante",
+        "Debe usarse siempre completamente empapada en agua"
+      ],
+      "analysis": "Es habitual confundir el sarro amarillo acumulado en el reborde cerámico del inodoro con las manchas de la tapa. La piedra pómez es la herramienta más eficaz del mercado para dejar la porcelana como nueva sin usar ácidos fuertes ni lejía (cuyos vapores son precisamente los que amarillean el reverso de la tapa). Úsala siempre bien mojada sobre la loza y mantenla alejada del asiento plástico.",
+      "queryES": "piedra pomez limpieza inodoro con mango",
+      "queryUS": "pumice stone toilet bowl cleaner handle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-lejia-empeora-el-amarillo",
+      "heading": "Por qué la lejía pura y el estropajo verde empeoran las manchas amarillas",
+      "paragraphs": [
+        "El instinto más extendido al ver el reverso del asiento amarillento es rociarlo con lejía pura o limpiadores con ácido clorhídrico. Sin embargo, el hipoclorito sódico reacciona con los polímeros plásticos (especialmente el polipropileno, el ABS y las resinas urea-formaldehído), rompiendo las cadenas superficiales y liberando compuestos amarillentos que se quedan fijados dentro del material.",
+        "Algo parecido ocurre con los estropajos abrasivos verdes o los polvos limpiadores con microgránulos: crean miles de microarañazos invisibles que eliminan el brillo de fábrica. A partir de ese momento, cada salpicadura de orina o cal se incrusta en esos surcos microscópicos y la tapa se ensucia el triple de rápido."
+      ]
+    },
+    {
+      "id": "metodo-1-pasta-bicarbonato-y-peroxido",
+      "heading": "Método 1: Pasta de bicarbonato y agua oxigenada (seguro para todo tipo de tapas)",
+      "paragraphs": [
+        "Para recuperar el blanco sin agredir el acabado brillante, desmonta la tapa si tiene sistema Quick-Release o levántala por completo. Lava primero la superficie con agua tibia y lavavajillas neutro para retirar grasa y restos orgánicos.",
+        "Mezcla en un cuenco tres cucharadas de bicarbonato sódico con agua oxigenada convencional (peróxido de hidrógeno al 3 %, de farmacia) hasta formar una pasta espesa que no gotee. Extiéndela con una bayeta suave o pincel de silicona sobre las manchas amarillas del reverso y los topes de goma, cubre la zona con film transparente de cocina para evitar que se seque y deja actuar entre 30 y 60 minutos. Aclara con abundante agua y seca con microfibra."
+      ],
+      "callout": {
+        "label": "Ojo con los topes de goma",
+        "text": "Los cuatro tacos de apoyo que hay bajo el aro suelen ponerse amarillos mucho antes que la tapa porque absorben humedad directa. Si tras el blanqueado siguen oscuros, muchos fabricantes venden recambios de topes por menos de 6 euros."
+      }
+    },
+    {
+      "id": "metodo-2-blanqueado-solar-con-peroxido-en-crema",
+      "heading": "Método 2: Blanqueado fotoquímico (crema de peróxido + luz solar) para plástico PP",
+      "paragraphs": [
+        "Si la tapa es de polipropileno o ABS y el amarilleamiento es uniforme por envejecimiento (foto-oxidación), la pasta suave puede quedarse corta. En ese caso funciona el mismo principio químico que se utiliza para restaurar plásticos blancos antiguos (conocido como Retr0bright): combinar peróxido de hidrógeno en crema de 20 o 30 volúmenes (6–9 %, de peluquería) con radiación ultravioleta.",
+        "Usa guantes de nitrilo, aplica una capa fina de crema oxidante sobre la tapa limpia, envuélvela en film transparente para mantener la humedad uniforme y colócala al sol directo durante 1 a 2 horas, girándola si hace falta para evitar sombras irregulares. Al aclarar con agua fría comprobarás cómo el tono amarillo se neutraliza visiblemente."
+      ],
+      "bullets": [
+        "No apliques este método con sol intenso sobre tapas de madera MDF lacada: el calor puede agrietar la pintura.",
+        "Evita que el peróxido concentrado entre en contacto con bisagras de latón cromado."
+      ]
+    },
+    {
+      "id": "diferencia-entre-mancha-superficial-y-degradacion",
+      "heading": "Cómo saber si la mancha tiene solución o toca cambiar la tapa",
+      "paragraphs": [
+        "Hay una prueba rápida infalible: pasa la yema del dedo y observa la mancha a contraluz. Si notas un tacto ligeramente áspero o un cerco delimitado en las zonas de salpicadura, se trata de acumulación de ácido úrico y cal superficial que saldrá con el método de bicarbonato y peróxido.",
+        "Por el contrario, si la superficie está completamente lisa y brillante pero el color amarillo o crema penetra en el espesor del plástico (muy típico en tapas de polipropileno tras 4–6 años de uso con pastillas de cloro en la cisterna), el polímero ha sufrido una degradación química interna irreversible. En ese escenario, sustituir la tapa por una de Duroplast resulta más rentable que gastar dinero en químicos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evitar que la próxima tapa vuelva a ponerse amarilla",
+    "paragraphs": [
+      "El mantenimiento preventivo es más sencillo que cualquier restauración. Cierra siempre la tapa antes de echar lejía o desincrustantes dentro del vaso de porcelana y ventila el baño unos minutos para que los vapores clorados no queden atrapados contra el reverso del asiento.",
+      "Para la limpieza diaria, basta un spray multiusos neutro o agua con jabón y una bayeta de microfibra. Si además instalas una tapa de Duroplast con bisagras Quick-Release, podrás desmontarla en segundos cada semana, secar los topes inferiores y conservar el blanco original intacto durante años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El borrador mágico quita las manchas amarillas de la tapa del WC?",
+      "answer": "Sí, puede atenuar manchas superficiales recientes porque la espuma de melamina actúa como una lija ultrafina microscópica. Sin embargo, si frotas con fuerza sobre plástico brillante o madera lacada, perderás el brillo de fábrica de forma permanente. Úsalo solo de forma muy puntual y suave."
+    },
+    {
+      "question": "¿Sirve el vinagre blanco para blanquear una tapa de inodoro amarilla?",
+      "answer": "El vinagre blanco disuelve muy bien los depósitos de cal blanca que retienen suciedad, pero no tiene poder blanqueante sobre polímeros oxidados ni manchas de orina fijadas. Es útil como paso previo desincrustante, pero para aclarar el tono amarillo necesitas agua oxigenada."
+    },
+    {
+      "question": "¿Por qué se ponen amarillos sobre todo los tacos de apoyo debajo del asiento?",
+      "answer": "Los topes inferiores suelen fabricarse en elastómeros blandos o PVC más porosos que el aro de Duroplast. Al estar en contacto directo con la condensación y las micro-salpicaduras del reborde cerámico, absorben pigmentos con rapidez. En muchas marcas como Roca o Gala se venden juegos de topes de repuesto."
+    },
+    {
+      "question": "¿Cuánto cuesta una tapa nueva de Duroplast que no amarillee?",
+      "answer": "Una tapa universal de Duroplast de buena calidad con cierre amortiguado y bisagras de acero inoxidable cuesta entre 30 y 50 euros. Si el amarilleamiento es antiguo y profundo, suele ser una inversión más práctica que intentar restaurar un asiento económico de polipropileno."
+    }
+  ],
+  "relatedSlugs": [
+    "como-medir-taza-inodoro-comprar-tapa-paso-a-paso",
+    "por-que-tapa-inodoro-se-vuelve-amarilla-o-morada",
+    "efecto-pluma-aerosol-tirar-cadena-tapa-abierta",
+    "mejores-tapas-inodoro-roca-originales-compatibles"
+  ]
+}

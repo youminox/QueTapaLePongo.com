@@ -1,0 +1,266 @@
+{
+  "id": 93,
+  "slug": "tapa-inodoro-roca-giralda-medidas-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tapas-roca",
+  "title": "Tapa Inodoro Roca Giralda: Medidas, A801462004 y Alternativas",
+  "metaDescription": "Cómo elegir la tapa correcta para el inodoro clásico Roca Giralda (contorno ovalado ensanchado atrás) con bisagras de acero inoxidable.",
+  "primaryKeyword": "tapa inodoro roca giralda",
+  "secondaryKeywords": [
+    "asiento roca giralda cierre amortiguado",
+    "medidas roca giralda",
+    "tapa wc giralda compatible"
+  ],
+  "searchIntentSummary": "Comparativa comercial en español enfocada en tapa inodoro roca giralda con modelos reales en Amazon.",
+  "amazonBrandsModels": [
+    "Roca Giralda A801462004",
+    "Roca Giralda A801460004",
+    "Compatible Resiwood Giralda"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Ovalada ensanchada atrás (geométrica clásica Roca Giralda)",
+    "dimensionsCm": "Largo 44.5 × Ancho 36.5 cm (distancia entre orificios 16.0 cm)",
+    "hingeSpacingMm": "160 mm fijos en porcelana Roca Giralda",
+    "fixingType": "Fijación inferior pasante (bisagras metálicas L/R)",
+    "materialRecommended": "Supralit antibacteriano (original) o Resiwood / Duroplast",
+    "oemReference": "A801462004 (Caída Amortiguada) / A801460004 (Caída Normal)",
+    "keyAlert": "La Roca Giralda es más ancha en su parte trasera junto a la cisterna que una taza Forma O estándar; las tapas universales suelen quedar estrechas atrás."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 2057,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para el inodoro Roca Giralda la opción más exacta es la tapa original con caída amortiguada ref. A801462004 (fabricada en Supralit) o su equivalente de caída normal ref. A801460004. Su taza mide 44.5 cm de largo por 36.5 cm de ancho, con intereje de 160 mm y una parte trasera más ensanchada que una tapa universal estándar.",
+  "comparisonTable": {
+    "caption": "Comparativa de tapas originales y compatibles para Roca Giralda",
+    "headers": [
+      "Modelo / Referencia",
+      "Material",
+      "Tipo de cierre",
+      "Ajuste en Giralda",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "Roca Giralda A801462004 (Original)",
+        "Supralit antibacteriano",
+        "Caída amortiguada (Soft-Close)",
+        "100% exacto de fábrica",
+        "95–125 € / $105–$135"
+      ],
+      [
+        "Roca Giralda A801460004 (Original)",
+        "Supralit / Acetato",
+        "Caída normal estándar",
+        "100% exacto de fábrica",
+        "58–75 € / $64–$82"
+      ],
+      [
+        "Compatible Resiwood Roca Giralda",
+        "Madera hidrófuga lacada (Resiwood)",
+        "Caída amortiguada o normal",
+        "98% exacto (molde dedicado)",
+        "42–55 € / $46–$60"
+      ],
+      [
+        "Compatible Duroplast Roca Giralda",
+        "Duroplast termoendurecido",
+        "Caída amortiguada Quick-Release",
+        "98% exacto (molde dedicado)",
+        "48–62 € / $52–$68"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roca Giralda Tapa y Asiento Original A801462004",
+      "badge": "Repuesto Original Amortiguado",
+      "bestFor": "Quienes buscan el ajuste milimétrico de fábrica con cierre silencioso",
+      "material": "Supralit (resina antibacteriana exclusiva de Roca)",
+      "shapeCompatibility": "Exclusiva Roca Giralda (tanque bajo, suspendido y compacto)",
+      "hingeSpec": "Bisagras de acero inoxidable caída amortiguada, intereje 160 mm",
+      "priceRange": "95–125 € / $105–$135",
+      "keySpecs": [
+        "Referencia oficial Roca A801462004 en color Blanco (00)",
+        "Medidas exteriores exactas: 445 mm de largo × 365 mm de ancho",
+        "Material Supralit con mínima porosidad y ángulos suaves higiénicos",
+        "Incluye juego completo de bisagras amortiguadas y topes"
+      ],
+      "pros": [
+        "Sigue exactamente la curva ensanchada trasera de la cerámica Giralda",
+        "Cierre hidráulico suave y equilibrado que evita golpes nocturnos",
+        "Acabado blanco brillante idéntico al esmalte de la porcelana Roca"
+      ],
+      "cons": [
+        "Precio elevado frente a recambios compatibles",
+        "El montaje de las bisagras requiere acceder por debajo de la taza"
+      ],
+      "analysis": "La referencia A801462004 es el recambio oficial actual de Roca para toda la serie Giralda con sistema de caída amortiguada. Su gran baza es el material Supralit, una resina patentada por la marca que ofrece mayor resistencia química frente a limpiadores habituales y reduce la proliferación bacteriana gracias a su superficie ultra lisa. A nivel geométrico, el inodoro Giralda tiene una silueta muy característica: es ovalado en el frente pero se ensancha de forma pronunciada en el último tercio junto a la cisterna. Solo el molde original clava ese borde sin dejar rebabas ni porcelana a la vista. Si tu presupuesto lo permite, es la compra que más años dura sin amarillear.",
+      "queryES": "Roca Giralda A801462004",
+      "queryUS": "Roca Giralda A801462004 Toilet Seat"
+    },
+    {
+      "name": "Roca Giralda Tapa Original Caída Normal A801460004",
+      "badge": "Original Económica",
+      "bestFor": "Baños secundarios o usuarios que prefieren bisagra clásica sin freno",
+      "material": "Supralit / Resina termoendurecida Roca",
+      "shapeCompatibility": "Exclusiva Roca Giralda (intereje 160 mm)",
+      "hingeSpec": "Bisagras estándar de acero inoxidable sin amortiguador",
+      "priceRange": "58–75 € / $64–$82",
+      "keySpecs": [
+        "Referencia oficial Roca A801460004 en color Blanco",
+        "Mismo contorno exacto de 44.5 × 36.5 cm que el modelo amortiguado",
+        "Bisagras mecánicas sencillas libres de cartuchos hidráulicos",
+        "Apta para versiones Giralda de suelo y colgadas"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que la versión Soft-Close manteniendo el ajuste perfecto",
+        "Las bisagras tradicionales no pierden retención con el paso de los años",
+        "Tono blanco exacto de la porcelana original Roca"
+      ],
+      "cons": [
+        "Hay que acompañarla con la mano al bajar para no golpear el aro",
+        "No incorpora botón de extracción rápida Quick-Release"
+      ],
+      "analysis": "Si quieres mantener la estética impecable de fábrica en tu inodoro Roca Giralda pero no te compensa pagar más de cien euros por el sistema amortiguado, la referencia A801460004 es la solución más sensata. Comparte exactamente las mismas dimensiones, curva trasera y calidad de acabado que su hermana mayor, pero sustituye los amortiguadores hidráulicos por bisagras de acero inoxidable convencionales. Esto tiene una ventaja oculta a largo plazo: no hay retenedores de aceite que puedan fatigarse a los cinco años, por lo que funciona igual el primer día que el décimo. Es ideal para pisos en alquiler o aseos de cortesía.",
+      "queryES": "Roca Giralda A801460004",
+      "queryUS": "Roca Giralda A801460004 Toilet Seat"
+    },
+    {
+      "name": "Tapa Compatible Roca Giralda en Resiwood (Madera Hidrófuga)",
+      "badge": "Mejor Alternativa Compatible",
+      "bestFor": "Quienes buscan máxima rigidez y ahorro frente al repuesto oficial",
+      "material": "Resiwood (compuesto de madera hidrófuga prensada de alta densidad)",
+      "shapeCompatibility": "Molde específico para Roca Giralda (44.5 × 36.5 cm)",
+      "hingeSpec": "Bisagras metálicas regulables de acero inoxidable (opción normal o Soft-Close)",
+      "priceRange": "42–55 € / $46–$60",
+      "keySpecs": [
+        "Fabricada bajo plantilla exacta del contorno Roca Giralda",
+        "Acabado lacado blanco de alta resistencia al rayado",
+        "Herrajes inoxidables con tornillería pasante completa",
+        "Tacto cálido y estructura muy sólida sin flexión al sentarse"
+      ],
+      "pros": [
+        "Ahorro de más del 50% respecto a la tapa original amortiguada",
+        "No se flexa ni cruje gracias a la densidad del núcleo Resiwood",
+        "Respeta el ensanche trasero característico del modelo Giralda"
+      ],
+      "cons": [
+        "Más pesada que el Supralit (alrededor de 2.8 kg)",
+        "Si recibe un golpe fuerte que salte la laca, hay que sellar la zona para evitar humedad"
+      ],
+      "analysis": "Dentro del mercado de recambios compatibles, las tapas dedicadas en Resiwood específicas para Roca Giralda ofrecen una relación entre ajuste y precio difícil de igualar. Al no ser una tapa universal genérica sino un corte por control numérico sacado del molde Giralda, cubre toda la superficie de la porcelana sin dejar bordes sobresaliendo. Su núcleo de fibra de madera hidrófuga ofrece un tacto menos frío en invierno que el plástico y una rigidez total. Eso sí, asegúrate de elegir la variante con herrajes de acero inoxidable y, si optas por cierre amortiguado, confirma que el vendedor incluya bisagras reforzadas capaces de soportar sus casi tres kilos de peso.",
+      "queryES": "Tapa compatible Roca Giralda Resiwood",
+      "queryUS": "Roca Giralda compatible toilet seat"
+    },
+    {
+      "name": "Tapa Compatible Roca Giralda en Duroplast Soft-Close",
+      "badge": "Compatible Antibacteriana",
+      "bestFor": "Usuarios que quieren Duroplast ligero con desmontaje rápido a precio medio",
+      "material": "Duroplast antibacteriano no poroso",
+      "shapeCompatibility": "Molde dedicado Roca Giralda (intereje 155–165 mm)",
+      "hingeSpec": "Acero inoxidable 304 con caída amortiguada y extracción 1-clic",
+      "priceRange": "48–62 € / $52–$68",
+      "keySpecs": [
+        "Peso ligero cercano a 2.1 kg que cuida las bisagras amortiguadas",
+        "Desmontaje Quick-Release para limpieza higiénica profunda",
+        "Superficie no porosa resistente a manchas amarillas",
+        "Topes de elastómero integrados en aro y tapa"
+      ],
+      "pros": [
+        "Combina el molde exacto de Giralda con la comodidad de limpieza del Quick-Release",
+        "Más ligera e impermeable que la madera Resiwood",
+        "Precio intermedio muy competitivo frente a la A801462004"
+      ],
+      "cons": [
+        "El tono blanco puede variar un matiz muy sutil respecto al blanco Roca antiguo",
+        "Conviene revisar que los tornillos pasantes incluyan tuercas de sujeción firmes"
+      ],
+      "analysis": "Si prefieres la impermeabilidad total del Duroplast frente a la madera lacada pero el presupuesto de la Roca A801462004 se te escapa, los modelos compatibles dedicados en Duroplast para Giralda son la alternativa más equilibrada. Aportan una ventaja que ni siquiera tiene la tapa original clásica: bisagras con botón de extracción rápida para sacar el asiento entero al limpiar. Conviene revisar en la ficha del vendedor que las medidas declaradas sean 44.5 × 36.5 cm (con una tolerancia de ±3 mm) y que el ancho trasero no sea el de una forma O estrecha.",
+      "queryES": "Tapa WC compatible Roca Giralda Duroplast",
+      "queryUS": "Roca Giralda Duroplast replacement seat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-exactas-roca-giralda",
+      "heading": "Medidas exactas del inodoro Roca Giralda y por qué fallan las tapas universales",
+      "paragraphs": [
+        "El Roca Giralda es uno de los sanitarios de gama media-alta más instalados en España desde finales de los años noventa. A primera vista parece un inodoro ovalado normal, pero al coger el metro se descubre su particularidad: mide 44.5 cm de largo desde el centro de los agujeros hasta el borde frontal, 36.5 cm de ancho máximo y exactamente 16.0 cm (160 mm) de separación entre los centros de los dos orificios de anclaje.",
+        "El problema con las tapas universales Forma O de gran superficie es que suelen estrecharse hacia la cisterna en forma de huevo simétrico. Al montarlas sobre una taza Giralda, la parte trasera de la cerámica queda descubierta por los laterales unos 2 centímetros a cada lado, creando un escalón antiestético e incómodo. Por eso es imprescindible buscar la referencia original A801462004 / A801460004 o un repuesto compatible cortado específicamente con la plantilla Giralda."
+      ],
+      "bullets": [
+        "Largo desde los agujeros de bisagra hasta la punta delantera: 44.5 cm.",
+        "Ancho máximo de la taza: 36.5 cm (mantiene anchura amplia hacia atrás).",
+        "Distancia entre centros de los dos orificios de fijación: 160 mm."
+      ],
+      "callout": {
+        "label": "Alerta de Compra",
+        "text": "Si tu inodoro Roca tiene las letras 'Giralda' impresas o una forma muy similar pero mide 43 × 35.5 cm, podría tratarse de un Roca Dama Retro o un Meridian. Mide siempre antes de pedir."
+      }
+    },
+    {
+      "id": "diferencia-a801462004-vs-a801460004",
+      "heading": "Diferencias reales entre las referencias Roca A801462004 y A801460004",
+      "paragraphs": [
+        "Cuando buscas el recambio original de Roca aparecen dos códigos casi idénticos separados por un solo dígito: A801462004 y A801460004. La diferencia radica exclusivamente en el mecanismo de las bisagras. La referencia terminada en 2004 incorpora bisagras con freno hidráulico de caída amortiguada (Soft-Close), permitiendo bajar la tapa con un toque suave sin ruidos ni golpes.",
+        "Por su parte, la referencia A801460004 monta bisagras de caída normal sin retenedor. Ambas comparten exactamente la misma geometría de aro y tapa, idéntica distancia de pernos (160 mm) y el acabado blanco brillante de la marca. Si en tu casa hay niños pequeños o el baño pega al dormitorio principal, el sobrecoste de la A801462004 se amortiza en silencio y en protección para el esmalte de la porcelana."
+      ]
+    },
+    {
+      "id": "como-desmontar-instalar-bisagras-giralda",
+      "heading": "Cómo desmontar la tapa vieja e instalar las bisagras en un Roca Giralda",
+      "paragraphs": [
+        "El inodoro Roca Giralda estándar de tanque bajo utiliza agujeros pasantes abiertos por la parte inferior de la taza. Para retirar la tapa antigua, agáchate detrás del pedestal o tantea por debajo de la repisa cerámica trasera hasta localizar las dos tuercas de plástico o latón. Si están muy oxidadas o bloqueadas por cal, aplica un poco de aceite aflojatodo y espera diez minutos antes de girar con una llave fija de 10 o 13 mm.",
+        "Al montar la tapa nueva, limpia primero los dos orificios de la cerámica con vinagre de limpieza para retirar restos calcáreos. Coloca los tacos de goma sobre la porcelana, introduce los espárragos roscados de las bisagras desde arriba y aprieta las tuercas inferiores sin llegar al tope definitivo. Baja el asiento, alinéalo cuidadosamente con el borde exterior de la taza y entonces termina de apretar con firmeza para que no se mueva con el uso diario."
+      ]
+    },
+    {
+      "id": "colores-especiales-pergamon-vison-giralda",
+      "heading": "Qué hacer si tu Roca Giralda es Pergamon, Visón, Gris o Azul",
+      "paragraphs": [
+        "Durante los años de mayor popularidad de la serie Giralda se vendieron miles de conjuntos en colores como Pergamon (beige claro), Visón, Gris Manhattan o Edelweiss. Hoy en día, las referencias originales A801462004 y A801460004 se comercializan de forma habitual únicamente en Blanco (código terminado en 004), mientras que los tonos antiguos están descatalogados o tienen plazos de fabricación largos bajo pedido.",
+        "Si tu sanitario Giralda es de color y no encuentras stock original en su código de tono (como 007 para Pergamon), la vía más rápida es acudir a un fabricante compatible de Resiwood lacado por carta de colores Roca. Así conservarás el ajuste exacto de 44.5 × 36.5 cm con un tono prácticamente indistinguible del esmalte original de tu baño."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar tu tapa Roca Giralda",
+    "paragraphs": [
+      "El primer paso es confirmar al 100% que tu sanitario es un Roca Giralda y no un modelo cercano de la misma época. Revisa si en el interior de la tapa de la cisterna aparece el sello cerámico o comprueba nuestras tres medidas de control: 44.5 cm de largo desde los orificios, 36.5 cm de ancho máximo y 16 cm entre centros de tornillos. También fíjate en la caída de la porcelana trasera: la Giralda tiene una curva suave pero ancha detrás del aro.",
+      "El segundo criterio es elegir entre original Roca o compatible dedicado según tu horizonte de uso. Para tu vivienda habitual durante los próximos diez años, el Supralit de la A801462004 ofrece la mejor resistencia a manchas y productos de limpieza. Si buscas ahorrar o necesitas un color antiguo descatalogado, una tapa compatible en Resiwood o Duroplast cortada bajo plantilla Giralda cumple perfectamente sin tener que recurrir a tapas universales que quedan pequeñas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La tapa Roca Giralda sirve tanto para el inodoro de tanque bajo como para el suspendido?",
+      "answer": "Sí, la geometría superior del aro es la misma en el Roca Giralda de suelo y en el modelo suspendido. La única diferencia es que en algunos modelos suspendidos o compactos antiguos el acceso inferior para apretar la tuerca es más estrecho y puede requerir llave tubular o taco de expansión superior."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Supralit y Duroplast en la tapa original?",
+      "answer": "Supralit es el nombre comercial de la resina antibacteriana desarrollada por Roca. Tiene propiedades muy similares al Duroplast termoendurecido de alta gama, con una superficie ligeramente más lisa y sin poros que facilita el escurrido del agua y frena la adherencia de cal."
+    },
+    {
+      "question": "¿Se venden sueltas las bisagras amortiguadas de la Roca Giralda A801462004?",
+      "answer": "Sí, Roca comercializa el juego de bisagras de repuesto (código AI0012500R para caída amortiguada) si el asiento de Supralit sigue en perfecto estado y solo ha fallado el freno hidráulico tras varios años de uso."
+    },
+    {
+      "question": "¿Por qué no se recomienda poner una tapa universal de 20 euros en un Roca Giralda?",
+      "answer": "Porque casi todas las tapas universales tienen forma ovalada estrecha en la zona trasera. Al montarla en un Giralda, los bordes de la porcelana quedan visibles por detrás y los topes de apoyo del aro pueden caer fuera del plano plano de la cerámica, provocando que la tapa se rompa al sentarse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tapas-inodoro-roca-originales-compatibles",
+    "tapa-inodoro-roca-victoria-analisis-medidas",
+    "tapa-inodoro-roca-the-gap-square-round-analisis",
+    "como-saber-que-modelo-inodoro-roca-tengo"
+  ]
+}

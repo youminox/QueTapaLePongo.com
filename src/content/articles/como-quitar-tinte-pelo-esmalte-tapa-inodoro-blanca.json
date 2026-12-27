@@ -1,0 +1,195 @@
+{
+  "id": 100,
+  "slug": "como-quitar-tinte-pelo-esmalte-tapa-inodoro-blanca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-mantenimiento-bano",
+  "title": "Cómo Quitar Manchas de Tinte Capilar o Autobronceador de un Asiento Blanco",
+  "metaDescription": "Solventes seguros según tipo de resina (alcohol isopropílico, pasta de bicarbonato o agua oxigenada en crema) sin opacar el acabado.",
+  "primaryKeyword": "quitar tinte pelo tapa inodoro blanca",
+  "secondaryKeywords": [
+    "mancha tinte en asiento wc",
+    "limpiar esmalte uñas duroplast",
+    "recuperar blanco tapa vater"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre quitar tinte pelo tapa inodoro blanca orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Wenko Samos Duroplast",
+    "Kohler Cachet K-4636-0"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Aplicable a tapas blancas de Duroplast, Urea-Formaldehído y Polipropileno",
+    "dimensionsCm": "N/A (guía de mantenimiento químico según resina)",
+    "hingeSpacingMm": "N/A",
+    "fixingType": "Recomendable retirar con Quick-Release para limpiar en plano",
+    "materialRecommended": "Duroplast / Supralit (máxima resistencia química) vs Polipropileno",
+    "oemReference": "N/A",
+    "keyAlert": "Jamás uses acetona pura en tapas de polipropileno, ABS o madera lacada: disuelve la superficie al instante creando una marca mate permanente."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1300,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar tinte de pelo o autobronceador de una tapa blanca sin dañar el brillo, aplica alcohol isopropílico al 70–99 % con un algodón y, si la mancha persiste, cubre con agua oxigenada en crema de 30 o 40 volúmenes bajo film transparente durante 30 minutos. Evita la acetona en tapas de plástico blando o madera lacada.",
+  "comparisonTable": {
+    "caption": "Compatibilidad química de disolventes según el material del asiento",
+    "headers": [
+      "Producto limpiador",
+      "Duroplast / Supralit",
+      "Polipropileno / ABS",
+      "Madera MDF lacada"
+    ],
+    "rows": [
+      [
+        "Alcohol isopropílico (70–99 %)",
+        "Seguro (recomendado)",
+        "Seguro en pasadas rápidas",
+        "Precaución (probar en zona oculta)"
+      ],
+      [
+        "Agua oxigenada en crema (30–40 vol)",
+        "Seguro y muy eficaz",
+        "Seguro (no dejar más de 45 min)",
+        "No recomendado (ablanda laca)"
+      ],
+      [
+        "Pasta de bicarbonato + agua",
+        "Seguro (microabrasión mínima)",
+        "Precaución (puede rayar brillo)",
+        "No usar (opaca el barniz)"
+      ],
+      [
+        "Acetona / Quitaesmalte con acetona",
+        "Solo toques puntuales rápidos",
+        "PROHIBIDO (funde el plástico)",
+        "PROHIBIDO (levanta la pintura)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wenko Samos Duroplast",
+      "badge": "Repuesto Resistente a Manchas",
+      "bestFor": "Sustituir tapas de plástico blando que ya absorbieron tinte de forma irreversible",
+      "material": "Duroplast antibacteriano no poroso",
+      "shapeCompatibility": "Forma O estándar europea (Largo 40.5–44.5 × Ancho 37.5 cm)",
+      "hingeSpec": "Acero inox Fix-Clip con extracción rápida y cierre suave Easy-Close",
+      "priceRange": "35–48 € / $39–$52",
+      "keySpecs": [
+        "Superficie termoestable de poro cerrado similar a la cerámica",
+        "Resiste alcohol, agua oxigenada y limpiadores neutros sin amarillear",
+        "Desmontaje en un clic para limpieza cómoda en el lavabo",
+        "Fijación superior e inferior incluida"
+      ],
+      "pros": [
+        "Los tintes capilares tardan mucho más en penetrar que en el polipropileno",
+        "Mantiene el blanco brillante original durante años",
+        "Bisagras metálicas robustas que no se aflojan"
+      ],
+      "cons": [
+        "Si se deja tinte negro o violeta más de 24 horas, también puede teñir",
+        "Tacto más frío en invierno que el plástico blando"
+      ],
+      "analysis": "Cuando una tapa económica de polipropileno o MDF lacado sufre una mancha de tinte permanente o queda quemada por un mal uso de acetona o lejía pura, intentar repararla suele ser imposible porque el pigmento ha penetrado en la resina. El Wenko Samos fabricado en Duroplast termoestable ofrece una estructura molecular mucho más densa y no porosa, lo que te da un margen de maniobra amplio para limpiar salpicaduras de cosméticos con alcohol isopropílico sin opacar el brillo.",
+      "queryES": "Wenko Samos tapa wc duroplast blanco",
+      "queryUS": "Wenko Samos Duroplast Toilet Seat White"
+    },
+    {
+      "name": "Kohler Cachet K-4636-0",
+      "badge": "Alternativa Estándar USA/Latam",
+      "bestFor": "Inodoros americanos Elongated o Round que necesitan un reemplazo blanco resistente",
+      "material": "Polipropileno moldeado por compresión de alta densidad",
+      "shapeCompatibility": "Versiones Elongated 18.5\" y Round 16.5\"",
+      "hingeSpec": "Bisagras Quick-Release y anclaje Grip-Tight sin holguras",
+      "priceRange": "42–58 $ / 48–65 €",
+      "keySpecs": [
+        "Acabado blanco brillante resistente a rayaduras superficiales",
+        "Liberación rápida con giro de bisagras para limpieza integral",
+        "Topes Grip-Tight que impiden el desplazamiento lateral",
+        "Cierre silencioso Quiet-Close integrado"
+      ],
+      "pros": [
+        "Muy fácil de desmontar para limpiar manchas en el fregadero",
+        "No se descascarilla ni se hincha como las tapas de madera",
+        "Excelente ajuste en sanitarios americanos y latinoamericanos"
+      ],
+      "cons": [
+        "Al ser polipropileno, no tolera acetona ni disolventes fuertes",
+        "Más sensible a microarañazos si se usan estropajos verdes"
+      ],
+      "analysis": "Si tu inodoro sigue el estándar americano y necesitas reemplazar una tapa arruinada por tinte o esmalte de uñas, el Kohler Cachet K-4636-0 destaca por su sistema de extracción rápida sin herramientas. Aunque está fabricado en polipropileno moldeado y no en Duroplast, su superficie lisa repele bien la humedad si se actúa rápido con agua oxigenada en crema o alcohol suave, evitando siempre la acetona y los estropajos abrasivos.",
+      "queryES": "Kohler Cachet K-4636-0 asiento inodoro",
+      "queryUS": "Kohler Cachet K-4636-0 Quiet-Close Toilet Seat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identificar-el-material-antes-de-limpiar",
+      "heading": "Identifica el material de tu tapa antes de aplicar cualquier disolvente",
+      "paragraphs": [
+        "El error más caro al intentar quitar una mancha de tinte capilar, autobronceador o esmalte de uñas es aplicar el mismo producto sobre cualquier asiento blanco. En el mercado conviven tres materiales muy distintos: el Duroplast (resina termoestable rígida y fría al tacto, parecida a la cerámica), el polipropileno o ABS (plástico flexible y cálido, que suena hueco al golpearlo) y la madera prensada MDF lacada.",
+        "Mientras el Duroplast soporta bien alcoholes y peróxidos sin perder su brillo vítreo, el polipropileno se ablanda al contacto con disolventes cetónicos como la acetona. Por su parte, las tapas de madera lacada tienen una película fina de poliuretano que se levanta o ampolla con productos alcalinos fuertes o abrasivos."
+      ],
+      "bullets": [
+        "Prueba del sonido: golpea con el nudillo; el Duroplast suena seco y cerámico, el polipropileno suena sordo y plástico.",
+        "Prueba de temperatura: el Duroplast se siente frío al tacto antes de sentarse.",
+        "Prueba en zona oculta: aplica siempre una gota del solvente elegido en la cara inferior trasera del aro antes de tratar la zona visible."
+      ]
+    },
+    {
+      "id": "protocolo-seguro-tinte-pelo-y-autobronceador",
+      "heading": "Protocolo paso a paso para tinte de pelo y autobronceador",
+      "paragraphs": [
+        "Si la mancha es reciente (menos de dos horas), actúa primero con alcohol isopropílico al 70 % o 99 % impregnado en un disco de algodón o paño de microfibra blanco. Realiza movimientos circulares suaves sin frotar con fuerza para no expandir el pigmento por el poro superficial. En tintes semipermanentes o gotas de autobronceador con DHA, el alcohol suele disolver el colorante en un par de pasadas.",
+        "Cuando el tinte lleva días incrustado en la resina, el alcohol ya no alcanza las moléculas oxidadas. En ese caso, aplica agua oxigenada en crema de peluquería (30 o 40 volúmenes, al 9 % o 12 %) directamente sobre la mancha formando una capa de 2 mm. Cubre la zona con papel film transparente de cocina para que no se seque y deja actuar entre 20 y 40 minutos en un lugar iluminado antes de aclarar con agua tibia y jabón neutro."
+      ],
+      "callout": {
+        "label": "Clave Técnica",
+        "text": "Nunca mezcles agua oxigenada con lejía ni amoníaco sobre la tapa del inodoro: además de generar gases tóxicos irritantes, la reacción exotérmica amarillea de forma permanente las resinas ureicas blancas."
+      }
+    },
+    {
+      "id": "como-quitar-esmalte-de-unas-sin-acetona",
+      "heading": "Cómo retirar esmalte de uñas sin derretir el plástico",
+      "paragraphs": [
+        "El esmalte de uñas es especialmente traicionero porque su disolvente natural —la acetona— ataca el polipropileno, el ABS y los barnices acrílicos. Si cae una gota de pintauñas sobre una tapa plástica, deja que se seque por completo durante 15 minutos en lugar de arrastrarla en húmedo, ya que al frotarla fresca pintarás una superficie mucho mayor.",
+        "Una vez seca la gota, levanta el borde suavemente con una tarjeta de plástico rígida (como una tarjeta de fidelización caducada) colocada casi paralela al asiento. Para retirar el cerco residual, utiliza un quitaesmalte sin acetona (basado en acetato de etilo suave) o aceite de oliva templado, aclarando inmediatamente con agua y detergente lavavajillas. Solo en tapas de Duroplast puro puedes dar un toque fugaz de acetona con un bastoncillo y aclarar al segundo."
+      ]
+    },
+    {
+      "id": "pasta-bicarbonato-y-errores-que-opacan-el-brillo",
+      "heading": "Cuándo usar pasta de bicarbonato y qué productos evitar siempre",
+      "paragraphs": [
+        "Para cercos tenues de autobronceador o restos amarillentos superficiales en Duroplast, una pasta espesa de tres partes de bicarbonato sódico y una de agua aplicada con un paño suave ejerce una microabrasión controlada. Sin embargo, evita las esponjas mágicas de melamina en pasadas repetidas sobre tapas brillantes: equivalen a una lija ultrafina de grano 3000 y acaban dejando un parche mate donde luego se agarra más suciedad.",
+        "Descarta también la lejía pura sin diluir, el salfumán o los limpiadores desatascadores con sosa cáustica. Estas sustancias queman el recubrimiento antibacteriano de la tapa y provocan manchas amarillas o violáceas irreversibles en la resina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué la mancha de tinte negro se volvió morada o naranja al echar lejía?",
+      "answer": "La lejía (hipoclorito de sodio) oxida de forma parcial los pigmentos oscuros del tinte capilar y reacciona con los compuestos fenólicos o aminas de la resina del asiento, fijando un tono rosado, naranja o violáceo muy difícil de revertir. Por eso es mejor usar agua oxigenada en crema antes que lejía."
+    },
+    {
+      "question": "¿Sirve el borrador mágico para quitar manchas de tinte en la tapa del váter?",
+      "answer": "Solo como último recurso en tapas de Duroplast y con pasadas muy suaves. La espuma de melamina funciona por abrasión mecánica; si frotas con fuerza sobre plástico brillante o madera lacada, eliminarás la capa protectora y dejarás una zona opaca permanente."
+    },
+    {
+      "question": "¿Qué hago si la tapa quedó mate por culpa de la acetona?",
+      "answer": "Si la acetona disolvió la superficie de una tapa de polipropileno, el daño es físico y ningún limpiador devolverá el color. En tapas de Duroplast con opacidad leve, puedes mejorar el aspecto puliendo a mano con una gota de pulimento fino para carrocería de coche y un paño de microfibra."
+    }
+  ],
+  "relatedSlugs": [
+    "como-medir-taza-inodoro-comprar-tapa-paso-a-paso",
+    "como-quitar-manchas-amarillas-tapa-inodoro-sin-danarla",
+    "por-que-tapa-inodoro-se-vuelve-amarilla-o-morada",
+    "efecto-pluma-aerosol-tirar-cadena-tapa-abierta"
+  ]
+}

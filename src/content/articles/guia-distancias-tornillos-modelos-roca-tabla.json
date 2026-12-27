@@ -1,0 +1,243 @@
+{
+  "id": 200,
+  "slug": "guia-distancias-tornillos-modelos-roca-tabla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tapas-roca",
+  "title": "Tabla Completa de Distancia entre Tornillos en Inodoros Roca (mm)",
+  "metaDescription": "Consulta el intereje exacto (135, 150, 155 y 160 mm) de 25 series Roca para confirmar si una bisagra o tapa compatible encajará.",
+  "primaryKeyword": "distancia entre tornillos inodoros roca",
+  "secondaryKeywords": [
+    "intereje roca victoria",
+    "distancia agujeros roca the gap",
+    "medida bisagras roca"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre distancia entre tornillos inodoros roca orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Bisagras Universales Inox 135-175mm",
+    "Kit Bisagras Roca Original"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Variado Roca (Oval, Forma D, Cuadrado y Envolvente)",
+    "dimensionsCm": "Largo 40.0–47.5 × Ancho 34.0–37.5 cm según serie",
+    "hingeSpacingMm": "135 mm / 150 mm / 155 mm / 160 mm (según modelo)",
+    "fixingType": "Pasante inferior en clásicos / Fijación superior (agujero ciego) en modernos",
+    "materialRecommended": "Supralit / Duroplast / Acero Inox 304 en herrajes",
+    "oemReference": "AI0002400R / AI0001200R / A801B2200B",
+    "keyAlert": "Medir solo el intereje (por ejemplo 160 mm) no garantiza compatibilidad: en series Roca Dama Senso o Hall el contorno y la caída envolvente mandan tanto como los milímetros entre orificios."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1359,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La distancia entre tornillos más habitual en inodoros Roca es de 155 mm a 160 mm (Victoria, Meridian, The Gap, Dama), aunque modelos clásicos como Lucerna o modelos antiguos oscilan entre 135 y 150 mm, y algunas versiones especiales llegan a 165 mm. Si compras una tapa o bisagra compatible regulable de 135 a 175 mm, cubrirás prácticamente todo el catálogo Roca.",
+  "comparisonTable": {
+    "caption": "Tabla maestra de intereje (distancia entre centros de tornillos), forma y tipo de fijación en 16 series Roca",
+    "headers": [
+      "Serie Roca",
+      "Distancia tornillos (mm)",
+      "Forma de taza",
+      "Tipo de fijación habitual"
+    ],
+    "rows": [
+      [
+        "Roca Victoria",
+        "155 – 160 mm",
+        "Ovalada clásica",
+        "Pasante inferior (varilla M6)"
+      ],
+      [
+        "Roca The Gap (Square / Compacto)",
+        "155 mm",
+        "Cuadrada esquinas suaves",
+        "Fijación superior (agujero ciego)"
+      ],
+      [
+        "Roca The Gap Round",
+        "155 mm",
+        "Forma D / Redondeada",
+        "Fijación superior (agujero ciego)"
+      ],
+      [
+        "Roca Meridian / Meridian-N",
+        "160 mm",
+        "Forma D envolvente",
+        "Superior en Meridian-N / Pasante antiguo"
+      ],
+      [
+        "Roca Dama (Clásica / Retro)",
+        "160 mm",
+        "Ovalada / Semicuadrada",
+        "Pasante inferior"
+      ],
+      [
+        "Roca Dama Senso",
+        "160 mm (155–160 mm)",
+        "Cuadrada estilizada",
+        "Pasante o superior según año"
+      ],
+      [
+        "Roca Debba",
+        "155 mm",
+        "Forma D / Cuadrada suave",
+        "Fijación superior / pasante según versión"
+      ],
+      [
+        "Roca Hall",
+        "160 mm",
+        "Rectangular compacta",
+        "Fijación superior"
+      ],
+      [
+        "Roca Inspira (Round / Square / Soft)",
+        "155 mm",
+        "Round / Square / Soft",
+        "Fijación superior integrada"
+      ],
+      [
+        "Roca Gironda / Lucerna / Lorentina",
+        "135 – 150 mm",
+        "Ovalada estrecha clásica",
+        "Pasante inferior"
+      ],
+      [
+        "Roca Civic / Happening / Sidney",
+        "155 – 160 mm",
+        "Forma D / Especial",
+        "Fijación superior (ciega)"
+      ],
+      [
+        "Roca Access / Ona / Beyond",
+        "155 mm",
+        "Forma D / Envolvente",
+        "Fijación superior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit Bisagras Universales Acero Inox 304 (Regulables 135–175 mm)",
+      "badge": "Solución Antirotura Universal",
+      "bestFor": "Sustituir bisagras oxidadas o partidas en tapas Roca Victoria, Debba o asientos compatibles sin cambiar toda la tapa.",
+      "material": "Acero inoxidable AISI 304 con tacos de expansión en goma EPDM y tuercas de latón",
+      "shapeCompatibility": "Orificios cerámicos de Ø 14 a 18 mm con intereje entre 135 y 175 mm",
+      "hingeSpec": "Discos excéntricos rotatorios 360° con fijación superior o pasante",
+      "priceRange": "14–21 € / $16–$24",
+      "keySpecs": [
+        "Rango de regulación excéntrica de 135 mm a 175 mm entre ejes",
+        "Incluye juego dual: tacos expansivos superiores y pernos pasantes inferiores",
+        "Pasadores Quick-Release para desmontar la tapa con un clic",
+        "Base de goma antideslizante para evitar holguras laterales"
+      ],
+      "pros": [
+        "Cubre prácticamente todas las distancias de Roca (135, 150, 155 y 160 mm)",
+        "Acero inoxidable real que no se corroe con la humedad del baño",
+        "Permite corregir hasta ±15 mm de desviación adelante o atrás en la taza"
+      ],
+      "cons": [
+        "No sirve para tapas con amortiguación integrada en la carcasa tipo Roca Original",
+        "Requiere comprobar que el diámetro del agujero de la tapa coincide con el perno (6–8 mm)"
+      ],
+      "analysis": "Cuando una tapa de inodoro empieza a bailar o se parte el tornillo de plástico original, la mayoría de usuarios cambia el asiento entero por desconocer que el problema se resuelve con un juego de bisagras excéntricas. Este kit en acero inoxidable 304 incorpora discos giratorios de 360° que permiten clavar cualquier intereje entre 135 y 175 mm, adaptándose sin holguras a un Roca Lucerna antiguo de 140 mm o a un Meridian de 160 mm. Al incluir tanto tacos de expansión para tazas carenadas como tuercas pasantes tradicionales, evita errores de compra en la ferretería.",
+      "queryES": "kit bisagras universales tapa inodoro acero inoxidable 135 175 mm",
+      "queryUS": "universal stainless steel toilet seat hinges top fix"
+    },
+    {
+      "name": "Kit Bisagras Originales Roca (Ref. AI0002400R / AI0001200R)",
+      "badge": "Repuesto Oficial Roca",
+      "bestFor": "Propietarios de tapas originales Roca Victoria, Dama o Meridian que conservan el aro intacto y solo necesitan el herraje.",
+      "material": "Acero inoxidable cromado y casquillos de nailon técnico",
+      "shapeCompatibility": "Específico para tapas originales Roca (verificar referencia exacta de cada serie)",
+      "hingeSpec": "Fijación estándar o caída amortiguada según referencia de modelo",
+      "priceRange": "18–34 € / $22–$38",
+      "keySpecs": [
+        "Ajuste milimétrico sin holguras en el alojamiento de la tapa Roca",
+        "Disponible en versión normal y versión amortiguada (Soft-Close)",
+        "Incluye embellecedores cromados y topes de goma",
+        "Fijación preparada para los taladros originales de la porcelana"
+      ],
+      "pros": [
+        "Conserva la estética exacta y la caída amortiguada original de fábrica",
+        "Montaje directo sin tener que adaptar diámetros de tetones",
+        "Materiales resistentes a productos de limpieza domésticos"
+      ],
+      "cons": [
+        "Cada serie Roca usa su propia referencia de bisagra; no son intercambiables entre sí",
+        "Precio elevado comparado con un juego de herrajes universal"
+      ],
+      "analysis": "En las tapas originales Roca con caída amortiguada (como The Gap, Meridian-N o Dama Senso), el mecanismo hidráulico va alojado dentro de un cilindro específico que encaja en el lateral del aro y la tapa. Por eso, si se rompe uno de los amortiguadores, una bisagra universal estándar no servirá y deberás acudir al kit de recambio oficial de Roca correspondiente a tu serie. Antes de pedirlo, busca el código grabado en la cara inferior de la tapa o mide tanto el intereje de la taza (155 o 160 mm) como la distancia entre los tetones que entran en el plástico.",
+      "queryES": "kit bisagras originales roca tapa inodoro",
+      "queryUS": "Roca original toilet seat hinge kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-intereje-tornillos-correctamente",
+      "heading": "Cómo medir la distancia entre tornillos sin equivocarte de milímetros",
+      "paragraphs": [
+        "El error más frecuente al medir un inodoro Roca es tomar la distancia desde el borde interior o exterior de los agujeros en lugar de hacerlo de centro a centro. Esos 14 milímetros de diferencia convierten un intereje real de 155 mm en una lectura errónea de 141 mm o 169 mm.",
+        "Levanta la tapa antigua o retírala por completo, coloca el cero de la cinta métrica justo en el centro imaginario del orificio izquierdo y lee la marca en el centro exacto del orificio derecho. Si los tornillos siguen puestos, mide de centro de cabeza a centro de cabeza."
+      ],
+      "bullets": [
+        "Mide siempre en línea recta de centro a centro (intereje).",
+        "Comprueba el diámetro del taladro cerámico (normalmente Ø 14 mm o Ø 16 mm).",
+        "Anota también la distancia desde la línea de los tornillos hasta la punta delantera de la porcelana."
+      ]
+    },
+    {
+      "id": "diferencias-roca-antiguos-y-modernos",
+      "heading": "Por qué los Roca antiguos y modernos varían entre 135 y 160 mm",
+      "paragraphs": [
+        "Durante décadas, las series tradicionales de Roca como Lucerna, Gironda o Lorentina utilizaron moldes más estrechos con un intereje entre 135 y 150 mm y fijación pasante accesible por debajo de la taza. Con la llegada de modelos de mayor volumen como Victoria, Dama y Meridian, el fabricante estandarizó la cota en 155–160 mm.",
+        "En las series actuales como The Gap, Debba, Inspira o Ona, Roca consolidó los 155 mm como medida de referencia, incorporando además carcasas carenadas que obligan a usar tacos expansivos superiores (agujero ciego) en lugar de tuercas inferiores."
+      ],
+      "callout": {
+        "label": "Clave Técnica",
+        "text": "Si tu inodoro Roca tiene forma cuadrada o rectangular (The Gap Square, Dama Senso, Hall), el intereje de 155–160 mm es solo un requisito previo: comprueba el ancho máximo frontal de la porcelana para que la tapa no sobresalga."
+      }
+    },
+    {
+      "id": "fijacion-superior-ciega-vs-pasante",
+      "heading": "Fijación superior (agujero ciego) frente a tornillo pasante inferior",
+      "paragraphs": [
+        "Antes de pedir bisagras nuevas o una tapa compatible, palpa con la mano la parte inferior de la cerámica justo debajo de los agujeros de fijación. Si notas la rosca y una palomilla metálica o plástica al aire, tu taza admite cualquier tornillo pasante.",
+        "Si por el contrario la porcelana es completamente cerrada por los lados y por debajo (tazas adosadas a pared o carenadas), necesitarás obligatoriamente fijación superior con taco expansivo de goma o basculante metálico que se introduce desde arriba."
+      ]
+    },
+    {
+      "id": "solucion-agujeros-desviados-bisagras-excentricas",
+      "heading": "Qué hacer si tu tapa compatible no coincide con los agujeros",
+      "paragraphs": [
+        "Muchos usuarios devuelven una tapa universal porque al presentar los tornillos rectos falta medio centímetro para entrar en la cerámica o porque el aro queda demasiado adelantado. La solución está en girar los discos excéntricos que traen las bisagras regulables.",
+        "Al rotar ambas placas circulares hacia dentro o hacia fuera de forma simétrica, puedes variar la distancia entre pernos desde 115 mm hasta 185 mm en la mayoría de modelos de Duroplast, además de desplazar la tapa hasta 2 cm hacia delante o hacia atrás respecto a la cisterna."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la distancia entre tornillos del Roca Victoria?",
+      "answer": "El Roca Victoria estándar tiene una distancia entre centros de tornillos de 155 a 160 mm (generalmente 158 mm en fabricación). Es compatible tanto con su repuesto original como con la inmensa mayoría de tapas universales ovaladas de 43–44 cm de largo."
+    },
+    {
+      "question": "¿Puedo poner una tapa de 155 mm en un inodoro de 160 mm?",
+      "answer": "Si la tapa tiene bisagras fijas de plástico rígido sin regulación, esos 5 mm impedirán que entren los tornillos. Si cuenta con discos excéntricos giratorios (como las tapas de Duroplast modernas), se ajusta sin ningún problema."
+    },
+    {
+      "question": "¿Cómo sé qué modelo de Roca tengo si no conservo la factura?",
+      "answer": "Busca el logotipo antiguo o moderno de Roca y levanta la tapa de la cisterna: en la cara interior de la cerámica suele venir grabada la fecha de fabricación y un código de molde. También puedes medir el largo total, ancho máximo y forma de la punta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tapas-inodoro-roca-originales-compatibles",
+    "tapa-inodoro-roca-victoria-analisis-medidas",
+    "tapa-inodoro-roca-the-gap-square-round-analisis",
+    "tapa-inodoro-roca-dama-senso-medidas-repuestos"
+  ]
+}

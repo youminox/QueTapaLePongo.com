@@ -1,0 +1,198 @@
+{
+  "id": 124,
+  "slug": "ergonomia-postural-inodoro-angulo-35-grados-taburete",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-mantenimiento-bano",
+  "title": "Ergonomía en el Inodoro (Ángulo de 35°): Qué Dice la Ciencia del Taburete",
+  "metaDescription": "Cómo relaja el músculo puborrectal elevar los pies 18–23 cm frente a la postura sentada a 90° y cómo elegir la altura según tu inodoro.",
+  "primaryKeyword": "postura correcta inodoro angulo 35 grados",
+  "secondaryKeywords": [
+    "beneficios taburete fisiologico",
+    "postura cuclillas wc",
+    "altura ideal banquito baño"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre postura correcta inodoro angulo 35 grados orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Squatty Potty Original 7\"",
+    "Squatty Potty Bambú Plegable"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Compatible con pedestal estándar europeo y americano",
+    "dimensionsCm": "Elevación recomendada: 17,8 cm (7\") o 22,9 cm (9\")",
+    "hingeSpacingMm": "N/A (accesorio ergonómico de suelo alrededor de la base)",
+    "fixingType": "Apoyo estable antideslizante bajo el pedestal de la taza",
+    "materialRecommended": "Polipropileno reforzado o bambú natural antideslizante",
+    "oemReference": "Ángulo tronco-muslo objetivo: ~35°",
+    "keyAlert": "La altura del taburete depende de la altura de tu taza: usa 18 cm (7\") en inodoros estándar de 36–41 cm y 23 cm (9\") en tazas Comfort Height de 43–46 cm."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1282,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elevar los pies entre 18 y 23 cm con un taburete fisiológico reduce el ángulo entre el tronco y los muslos de 90° a unos 35°, lo que relaja el músculo puborrectal, endereza el ángulo anorrectal y disminuye el esfuerzo abdominal necesario durante la evacuación frente al inodoro convencional.",
+  "comparisonTable": {
+    "caption": "Comparativa biomecánica y selección de altura de taburete según altura de la taza",
+    "headers": [
+      "Postura / Altura de taza",
+      "Ángulo tronco-muslo",
+      "Estado músculo puborrectal",
+      "Altura de taburete ideal",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Sentado clásico sin apoyo (taza 40 cm)",
+        "~90°",
+        "Tenso (estrangula parcialmente el recto)",
+        "Sin elevación",
+        "Postura estándar occidental"
+      ],
+      [
+        "Taza estándar (36–41 cm) + taburete 7\"",
+        "~35°–40°",
+        "Relajado (canal recto-anal alineado)",
+        "17,8 cm (7 pulgadas)",
+        "Mayoría de hogares y usuarios adultos"
+      ],
+      [
+        "Taza Comfort Height (43–46 cm) + taburete 9\"",
+        "~35°",
+        "Relajado (compensa la mayor altura)",
+        "22,9 cm (9 pulgadas)",
+        "Inodoros altos ADA o personas con mucha flexibilidad"
+      ],
+      [
+        "Taza suspendida con elevación insuficiente",
+        "~60°–70°",
+        "Relajación parcial",
+        "Subir a modelo de 21–23 cm",
+        "Tazas colgadas instaladas a 42–45 cm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Squatty Potty Original 7\" (18 cm) Taburete Fisiológico para Inodoro",
+      "badge": "Estándar Clínico de 18 cm",
+      "bestFor": "Inodoros convencionales de 36 a 41 cm de altura desde el suelo al aro",
+      "material": "Polipropileno de alta resistencia lavable",
+      "shapeCompatibility": "Curva en U compatible con la mayoría de pies de inodoro estándar",
+      "hingeSpec": "Base con topes de goma antideslizantes (soporta hasta 158 kg)",
+      "priceRange": "24–34 € / $25–$32",
+      "keySpecs": [
+        "Altura fija de 17,8 cm (7 pulgadas) optimizada para tazas estándar",
+        "Diseño ergonómico en arco que se guarda pegado al pedestal",
+        "Superficie texturizada antideslizante para pies descalzos o con calcetines",
+        "Limpieza rápida con agua y detergente neutro"
+      ],
+      "pros": [
+        "Altura más cómoda y natural para quienes se inician en la postura a 35°",
+        "Estructura rígida de una sola pieza sin bisagras que puedan ceder"
+      ],
+      "cons": [
+        "Ocupa espacio fijo delante de la taza en baños muy estrechos",
+        "Puede quedarse algo bajo en inodoros Comfort Height de 45 cm"
+      ],
+      "analysis": "El modelo Original de 7 pulgadas es la referencia práctica para casi cualquier baño residencial con inodoro estándar. Sus 18 cm elevan las rodillas por encima de la cadera sin forzar en exceso la flexión de tobillo o rodilla, facilitando que el tronco se incline ligeramente hacia delante para alcanzar los 35 grados fisiológicos.",
+      "queryES": "squatty potty original 7 taburete inodoro",
+      "queryUS": "squatty potty original 7 inch toilet stool"
+    },
+    {
+      "name": "Squatty Potty Bambú Plegable (7\" / 18 cm)",
+      "badge": "Estética Discreta en Baños Pequeños",
+      "bestFor": "Baños estrechos donde necesitas guardar el taburete junto a la cisterna",
+      "material": "Bambú natural barnizado resistente a la humedad + refuerzo metálico",
+      "shapeCompatibility": "Universal para tazas de suelo y suspendidas",
+      "hingeSpec": "Patas plegables con bloqueo mecánico y tacos de goma en suelo",
+      "priceRange": "38–52 € / $40–$55",
+      "keySpecs": [
+        "Se pliega a un grosor plano de apenas 7 cm para guardarlo lateralmente",
+        "Altura de uso de 18 cm con inclinación ligera hacia el usuario",
+        "Acabado en bambú natural cálido al tacto descalzo",
+        "Patas con bloqueos de seguridad y apoyo antideslizante"
+      ],
+      "pros": [
+        "No estorba al limpiar el suelo ni al usar el inodoro de pie",
+        "Aspecto mucho más integrado que el plástico blanco en baños modernos"
+      ],
+      "cons": [
+        "Requiere desplegarlo antes de cada uso",
+        "Conviene secarlo si recibe salpicaduras directas frecuentes"
+      ],
+      "analysis": "Cuando el inodoro está encajado entre la ducha y el lavabo, un taburete rígido acaba molestando al paso. Esta versión plegable en bambú conserva exactamente los 18 cm de elevación biomecánica y la ligera inclinación de la plataforma, pero permite abatir las patas en dos segundos y ocultarlo entre la taza y la pared.",
+      "queryES": "squatty potty bambu plegable taburete wc",
+      "queryUS": "squatty potty bamboo foldable toilet stool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-del-musculo-puborrectal",
+      "heading": "Qué ocurre con el músculo puborrectal a 90° frente al ángulo de 35°",
+      "paragraphs": [
+        "La continencia fecal depende en gran medida del músculo puborrectal, una banda muscular en forma de cabestrillo que rodea la parte inferior del recto y tira de él hacia delante formando un pliegue llamado ángulo anorrectal. Cuando estás sentado en un inodoro moderno con las caderas y las rodillas a 90 grados, ese cabestrillo permanece parcialmente tenso y mantiene el conducto acodado.",
+        "Al elevar los pies sobre un taburete hasta cerrar el ángulo entre el tronco y los muslos a unos 35 grados —e inclinar suavemente el torso hacia delante—, el músculo puborrectal se distiende. El recto se alinea de forma mucho más vertical hacia el canal anal, reduciendo la resistencia mecánica sin necesidad de realizar maniobras de Valsalva (empujar conteniendo la respiración)."
+      ],
+      "bullets": [
+        "A 90° sentados: el ángulo anorrectal ronda los 100°–110° y exige mayor presión abdominal.",
+        "A 35° con apoyo plantar: el ángulo anorrectal se abre hacia 126°–135°, facilitando el vaciado.",
+        "Menor presión intraabdominal significa menos estrés sobre el suelo pélvico y el plexo hemorroidal."
+      ]
+    },
+    {
+      "id": "que-dice-la-evidencia-clinica",
+      "heading": "Qué dicen los estudios clínicos sobre tiempo de evacuación y esfuerzo",
+      "paragraphs": [
+        "El estudio clásico publicado por Dov Sikirov en 2003 (*Digestive Diseases and Sciences*) midió el tiempo y la percepción de esfuerzo en tres posturas: sentado en inodoro alto (41–42 cm), sentado en inodoro bajo (31–32 cm) y en cuclillas. Los participantes tardaron una media de 51 segundos en cuclillas frente a 130 segundos en la taza alta, reportando una sensación de vaciado más completo.",
+        "Más recientemente, investigaciones específicas con dispositivos deflectores de postura como el taburete fisiológico (Modi et al., 2019, *Journal of Clinical Gastroenterology*) confirmaron en más de mil evacuaciones monitorizadas que el uso del banquito redujo el tiempo de estancia, disminuyó el esfuerzo y aumentó la sensación de vaciado completo en adultos sanos."
+      ],
+      "callout": {
+        "label": "Matiz Clínico",
+        "text": "Un taburete fisiológico no sustituye la hidratación, la fibra ni el diagnóstico médico ante estreñimiento crónico, pero elimina el obstáculo mecánico postural que empeora el pujo diario."
+      }
+    },
+    {
+      "id": "como-elegir-altura-18-o-23-cm",
+      "heading": "Cómo calcular si necesitas un taburete de 7 pulgadas (18 cm) o de 9 pulgadas (23 cm)",
+      "paragraphs": [
+        "El error más frecuente al comprar un banquito de baño es elegir la altura sin medir primero la taza del inodoro. Mide la distancia vertical desde el suelo hasta el borde superior de la porcelana (sin contar la tapa cerrada). Si tu inodoro mide entre 36 y 41 cm —lo habitual en modelos europeos como Roca Victoria o Gala estándar—, el taburete de 7 pulgadas (17,8–18 cm) es el adecuado.",
+        "Si tienes un inodoro alto tipo Comfort Height o ADA (43 a 46 cm) o un inodoro suspendido colocado alto, el modelo de 18 cm apenas elevará las rodillas por encima de la cadera; en ese caso te conviene el de 9 pulgadas (22,9–23 cm). También ten en cuenta tu estatura y movilidad de cadera: personas de baja estatura o con artrosis de rodilla suelen encontrarse más cómodas empezando con 18 cm."
+      ]
+    },
+    {
+      "id": "compatibilidad-con-asiento-y-tapa",
+      "heading": "Consejos de postura, seguridad y compatibilidad con la tapa del WC",
+      "paragraphs": [
+        "Al elevar los pies, el centro de gravedad se desplaza ligeramente hacia atrás y los muslos presionan de forma distinta sobre el aro del asiento. Por ello conviene que el asiento esté firmemente anclado a la porcelana sin juego lateral y que tenga un aro ergonómico sin aristas cortantes en el borde interior.",
+        "Si utilizas además un elevador ortopédico de inodoro tras una cirugía de cadera, no debes usar taburetes fisiológicos altos, ya que cerrar la flexión de cadera por debajo de 90 grados puede estar contraindicado en prótesis recientes. En uso general sano, apoya toda la planta del pie sobre el taburete, mantén la espalda recta al inclinarte unos centímetros hacia delante y evita permanecer sentado más de 5 minutos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura ideal de un taburete fisiológico para inodoro?",
+      "answer": "Para la mayoría de inodoros estándar de 36 a 41 cm de altura, la medida ideal es 7 pulgadas (18 cm). Si tu inodoro es alto (43–46 cm, tipo Comfort Height o suspendido elevado), conviene optar por un taburete de 9 pulgadas (23 cm) para lograr el ángulo de 35°."
+    },
+    {
+      "question": "¿Puedo usar cualquier banquito infantil en lugar de un taburete ergonómico?",
+      "answer": "Un banquito infantil plano sirve como prueba puntual, pero suele ser más inestable, no rodea la base de la taza para guardarse debajo y puede deslizarse si pisas el borde con los pies húmedos. Los modelos específicos en U ofrecen mayor base de apoyo y tacos antideslizantes."
+    },
+    {
+      "question": "¿Tiene contraindicaciones adoptar la postura de 35 grados?",
+      "answer": "En personas sanas es segura, pero quienes hayan pasado recientemente por una cirugía o prótesis de cadera, o sufran lesiones agudas de rodilla, deben evitar flexiones profundas por debajo de 90 grados y consultar antes con su traumatólogo o fisioterapeuta."
+    }
+  ],
+  "relatedSlugs": [
+    "como-medir-taza-inodoro-comprar-tapa-paso-a-paso",
+    "como-quitar-manchas-amarillas-tapa-inodoro-sin-danarla",
+    "por-que-tapa-inodoro-se-vuelve-amarilla-o-morada",
+    "efecto-pluma-aerosol-tirar-cadena-tapa-abierta"
+  ]
+}

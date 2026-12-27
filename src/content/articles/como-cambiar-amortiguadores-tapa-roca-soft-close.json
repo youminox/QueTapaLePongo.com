@@ -1,0 +1,199 @@
+{
+  "id": 213,
+  "slug": "como-cambiar-amortiguadores-tapa-roca-soft-close",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tapas-roca",
+  "title": "Cómo Cambiar los Amortiguadores Soft-Close en una Tapa Roca",
+  "metaDescription": "Identifica si el fallo está en el cartucho izquierdo o derecho de tu tapa Roca y sustitúyelos en 10 minutos sin comprar el asiento entero.",
+  "primaryKeyword": "cambiar amortiguador tapa roca caida amortiguada",
+  "secondaryKeywords": [
+    "reparar caida amortiguada roca",
+    "tapa roca cae rapido",
+    "repuesto damper roca"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre cambiar amortiguador tapa roca caida amortiguada orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Kit Bisagras Caída Amortiguada Roca AI0001200R",
+    "Amortiguadores Repuesto Soft-Close"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Compatible con series Roca (Victoria, Meridian, Dama, The Gap)",
+    "dimensionsCm": "Eje de cartucho 10–15 mm según generación del asiento",
+    "hingeSpacingMm": "150–160 mm entre ejes de porcelana",
+    "fixingType": "Cartucho hidráulico rotativo lateral (Izquierdo / Derecho)",
+    "materialRecommended": "Cuerpo de POM/nylon con aceite siliconado interno",
+    "oemReference": "Roca AI0001200R / AI0002500R (verificar modelo exacto)",
+    "keyAlert": "Nunca fuerces la tapa hacia abajo manualmente para acelerar el cierre: la sobrepresión rompe los retenes de silicona del cartucho en pocos días."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1531,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar los amortiguadores soft-close de una tapa Roca, extrae el asiento tirando verticalmente o pulsando el botón Quick-Release, retira los casquillos laterales de las bisagras con un destornillador plano fino y comprueba cuál de los dos cartuchos gira sin resistencia. Sustituye siempre la pareja (izquierdo y derecho) respetando la marca L/R para evitar torsiones asimétricas.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de fallo y tipo de repuesto según serie Roca",
+    "headers": [
+      "Síntoma del Asiento",
+      "Cartucho Afectado",
+      "Causa Técnica Habitual",
+      "Repuesto Recomendado"
+    ],
+    "rows": [
+      [
+        "La tapa superior cae de golpe pero el aro frena bien",
+        "Cartucho de tapa (habitualmente lado derecho o marcado L/R según serie)",
+        "Fuga de aceite siliconado en el retén del damper superior",
+        "Kit completo de bisagras Roca AI0001200R o par de cartuchos"
+      ],
+      [
+        "El aro cae rápido pero la tapa superior baja despacio",
+        "Cartucho del aro (lado opuesto al de la tapa)",
+        "Desgaste por golpeo o cierre forzado con la mano",
+        "Sustitución del par de amortiguadores hidráulicos"
+      ],
+      [
+        "Tapa y aro caen de golpe simultáneamente",
+        "Ambos cartuchos (izquierdo y derecho)",
+        "Fin de vida útil del fluido viscoso (5–8 años de uso)",
+        "Kit completo Roca OEM con tornillería inox nueva"
+      ],
+      [
+        "La tapa se queda bloqueada a medio recorrido o cruje",
+        "Eje metálico oxidado o casquillo partido",
+        "Acumulación de cal y humedad en el alojamiento plástico",
+        "Limpieza con vinagre + cambio de bisagras completas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roca AI0001200R Kit Bisagras Caída Amortiguada",
+      "badge": "Repuesto Original OEM",
+      "bestFor": "Propietarios de inodoros Roca Victoria, Meridian y Dama con bisagras fatigadas",
+      "material": "Acero Inoxidable + Cartucho POM sellado",
+      "shapeCompatibility": "Series Roca con distancia de pernos 150-160 mm",
+      "hingeSpec": "Kit completo con pernos, tacos expansivos y tapas embellecedoras",
+      "priceRange": "28–42 €",
+      "keySpecs": [
+        "Referencia oficial Roca AI0001200R",
+        "Incluye juego izquierdo y derecho con par de frenado calibrado",
+        "Compatible con fijación superior (agujero ciego)",
+        "Tornillería en acero inoxidable anticorrosión"
+      ],
+      "pros": [
+        "Ajuste exacto sin holguras laterales en el asiento original",
+        "Recupera el cierre silencioso de fábrica por menos de la mitad de una tapa nueva",
+        "Incluye embellecedores cromados de repuesto"
+      ],
+      "cons": [
+        "No sirve para tapas Roca con sistema Slim o bisagra integrada de última generación (como Inspira o The Gap Compact moderno)",
+        "Requiere confirmar la referencia exacta en la etiqueta bajo el asiento"
+      ],
+      "analysis": "Cuando una tapa Roca original de Duroplast o Supralit sigue blanca, sin arañazos ni fisuras, sustituir el conjunto completo por un fallo de amortiguación es un gasto innecesario. El kit Roca AI0001200R incluye los dos mecanismos completos listos para atornillar a la porcelana, garantizando que el par de frenado coincida exactamente con el peso de la tapa original (entre 2,1 y 2,6 kg). Su mayor ventaja frente a cartuchos sueltos genéricos es que renueva también las juntas de goma que evitan el deslizamiento sobre la cerámica.",
+      "queryES": "Roca AI0001200R kit bisagras caida amortiguada",
+      "queryUS": "Roca soft close toilet seat hinge replacement kit"
+    },
+    {
+      "name": "Amortiguadores Repuesto Soft-Close Universales (Par L+R)",
+      "badge": "Alternativa Económica",
+      "bestFor": "Usuarios que solo necesitan reemplazar los cilindros internos de 10-15 mm sin cambiar herrajes",
+      "material": "Nylon técnico reforzado y aceite de silicona de alta viscosidad",
+      "shapeCompatibility": "Alojamientos estándar cilíndricos de 14–15 mm de diámetro",
+      "hingeSpec": "Par hidráulico con eje en D o hexagonal (verificar forma del vástago)",
+      "priceRange": "11–18 €",
+      "keySpecs": [
+        "Incluye 1 cartucho izquierdo y 1 derecho diferenciados por color",
+        "Par de resistencia estándar de 1,8 a 2,5 N·m",
+        "Instalación en seco sin herramientas especiales",
+        "Carcasa sellada resistente a productos de limpieza neutros"
+      ],
+      "pros": [
+        "Solución muy económica si la base metálica sobre la porcelana está intacta",
+        "Montaje en menos de cinco minutos tras extraer el asiento"
+      ],
+      "cons": [
+        "Es imprescindible medir el diámetro del cilindro y la forma del eje (plano, D o cuadrado) antes de pedir",
+        "En tapas muy pesadas de más de 2,8 kg el cierre puede resultar algo más rápido"
+      ],
+      "analysis": "Los cartuchos sueltos universales son la opción más directa cuando la pieza metálica fijada a la taza de porcelana está en buen estado y el problema reside exclusivamente en el cilindro hidráulico interno. Antes de comprarlos, desmonta el cartucho averiado y comprueba tres datos con un calibre o regla: diámetro exterior del cuerpo (normalmente 14 o 15 mm), longitud total en milímetros y geometría del vástago que encaja en el aro o la tapa. Respetar la posición izquierda y derecha es obligatorio porque cada damper frena únicamente en el sentido de bajada.",
+      "queryES": "amortiguadores repuesto tapa wc soft close",
+      "queryUS": "soft close toilet seat damper replacement hinges"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-amortiguador-soft-close-roca",
+      "heading": "Cómo funciona un amortiguador soft-close y por qué deja de frenar",
+      "paragraphs": [
+        "Las tapas de caída amortiguada de Roca no utilizan muelles convencionales, sino dos cartuchos rotativos independientes rellenos de aceite de silicona de alta viscosidad. En su interior, una paleta móvil obliga al fluido a pasar por un orificio calibrado de menos de 0,5 mm cuando la tapa baja, generando la resistencia hidráulica que frena el golpe contra la cerámica. Al subir la tapa, una válvula antirretorno interna abre el paso para que puedas levantarla sin esfuerzo.",
+        "Con el paso de los años, o cuando alguien empuja la tapa hacia abajo con la mano por impaciencia, la presión interna dispara la tensión sobre las juntas tóricas de goma. El retén cede, escapa una pequeña gota de aceite transparente y entra aire en la cámara. A partir de ese instante, la tapa pierde progresivamente su frenado y acaba golpeando la taza en apenas medio segundo."
+      ],
+      "callout": {
+        "label": "Clave Técnica",
+        "text": "Un damper izquierdo y uno derecho no son intercambiables: frena cada uno en un sentido de giro opuesto. Si los inviertes, la tapa frenará al subir y caerá a plomo al bajar."
+      }
+    },
+    {
+      "id": "identificar-cartucho-danado-izquierdo-derecho",
+      "heading": "Cómo identificar si falla el cartucho izquierdo o el derecho",
+      "paragraphs": [
+        "En la mayoría de asientos Roca con caída amortiguada independiente, uno de los lados controla el movimiento de la tapa superior y el otro controla el aro donde te sientas. Para diagnosticar el fallo con precisión, levanta ambos elementos a 90 grados y suelta primero únicamente el aro. Si cae rápido mientras la tapa superior se mantiene o baja despacio, el cartucho dañado corresponde al eje del aro.",
+        "Una vez extraído el asiento del inodoro, observa las marcas grabadas en el plástico de los extremos de las bisagras: suelen indicar L (Left) y R (Right), o bien diferenciar los cilindros por color (gris y blanco, o negro y azul). Al girar cada vástago con los dedos en el sentido de cierre, el amortiguador sano opondrá una resistencia firme y uniforme, mientras que el averiado girará suelto o con saltos irregulares."
+      ],
+      "bullets": [
+        "Prueba individualmente tapa y aro antes de desmontar nada para saber qué mecanismo falla.",
+        "Anota o fotografía la orientación de la ranura del vástago antes de extraer el cilindro viejo.",
+        "Verifica en la cara inferior de la tapa si conserva la pegatina con la referencia de serie Roca."
+      ]
+    },
+    {
+      "id": "paso-a-paso-sustituir-amortiguadores-roca",
+      "heading": "Paso a paso para desmontar y cambiar los amortiguadores en 10 minutos",
+      "paragraphs": [
+        "El primer paso es liberar el asiento de la porcelana. Si tu modelo Roca cuenta con sistema Quick-Release, presiona los dos botones laterales o el botón central trasero y tira verticalmente hacia arriba. En modelos sin botón, abre la tapa y el aro, busca unas pequeñas pestañas o tornillos prisioneros en la base metálica de las bisagras, aflójalos con una llave Allen de 2,5 mm o destornillador plano y extrae el asiento completo.",
+        "Con la tapa boca abajo sobre una toalla para no rayar el Supralit o Duroplast, retira los tapones laterales que cubren el alojamiento de las bisagras haciendo palanca suave con un cuchillo romo o destornillador fino. Extrae los cartuchos antiguos tirando en línea recta. Limpia el interior del hueco con un bastoncillo y alcohol para eliminar restos de cal o grasa vieja antes de insertar los cartuchos nuevos en su posición exacta L y R."
+      ],
+      "bullets": [
+        "Coloca la tapa sobre una superficie acolchada para evitar microfisuras en la bisagra.",
+        "No uses martillo al introducir el cartucho nuevo; alinea el eje en D con el alojamiento y presiona firme.",
+        "Vuelve a encajar el asiento en los pernos de la taza y comprueba el cierre sin forzarlo con la mano."
+      ]
+    },
+    {
+      "id": "cuando-cambiar-bisagras-vs-tapa-completa",
+      "heading": "Cuándo compensa cambiar solo los cartuchos y cuándo renovar la tapa entera",
+      "paragraphs": [
+        "Sustituir únicamente los amortiguadores o el kit de bisagras Roca tiene sentido económico siempre que el cuerpo de la tapa esté íntegro, sin amarilleamiento por lejía ni grietas alrededor de los orificios de giro. Si el repuesto original cuesta entre 25 y 40 euros y una tapa Roca nueva supera los 75–110 euros, el ahorro ronda el 60 % manteniendo la misma porcelana y encaje estético.",
+        "Por el contrario, si detectas fisuras capilares junto al alojamiento del cartucho, si los tacos expansivos de la taza giran locos por óxido o si el plástico está rayado y opaco, cambiar solo el damper será un parche temporal. En esos casos, optar por una tapa completa de Duroplast nueva con bisagras Quick-Release de acero inoxidable resulta más higiénico y duradero."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede reparar un amortiguador soft-close rellenándolo con aceite?",
+      "answer": "No es viable de forma duradera. Los cartuchos Roca vienen termosellados en fábrica con aceite de silicona de viscosidad específica (entre 50,000 y 100,000 cSt). Si han perdido fluido, el retén interno ya está deformado o rasgado, por lo que cualquier aceite añadido volverá a fugarse en pocas semanas."
+    },
+    {
+      "question": "¿Puedo cambiar solo el amortiguador que falla y dejar el otro viejo?",
+      "answer": "Aunque técnicamente es posible si encuentras un único cartucho compatible, los fabricantes venden siempre la pareja porque el segundo amortiguador acumula exactamente los mismos ciclos de apertura. Cambiar ambos a la vez evita que a los pocos meses tengas que volver a desmontar la tapa por el lado contrario."
+    },
+    {
+      "question": "¿Sirven las bisagras Roca AI0001200R para todos los inodoros Roca?",
+      "answer": "No para todos. La referencia AI0001200R encaja en series clásicas muy extendidas como Victoria, Meridian o Dama con fijación tradicional, pero modelos modernos como Inspira, Beyond o The Gap Slim emplean bisagras de perfil extrafino con anclaje específico. Revisa siempre el código de tu asiento antes de pedir."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tapas-inodoro-roca-originales-compatibles",
+    "tapa-inodoro-roca-victoria-analisis-medidas",
+    "tapa-inodoro-roca-the-gap-square-round-analisis",
+    "tapa-inodoro-roca-dama-senso-medidas-repuestos"
+  ]
+}

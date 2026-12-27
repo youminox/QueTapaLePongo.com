@@ -1,0 +1,204 @@
+{
+  "id": 33,
+  "slug": "diferencia-tapa-envolvente-solapada-ultra-slim",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tapas-universales-materiales",
+  "title": "Tapa Envolvente (Wrap-Over) vs Solapada vs Ultra-Slim: Qué Cambia",
+  "metaDescription": "Ventajas estéticas, higiénicas y de resistencia mecánica de cada perfil de tapa para baños modernos y clásicos.",
+  "primaryKeyword": "tapa envolvente vs slim inodoro",
+  "secondaryKeywords": [
+    "que es tapa envolvente wc",
+    "tapa sandwich inodoro",
+    "estetica asiento extrafino"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre tapa envolvente vs slim inodoro orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Roca The Gap Envolvente",
+    "Wenko Samos Ultra-Slim"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Forma D / Forma O / Square (según taza)",
+    "dimensionsCm": "Perfil lateral 2,2–2,8 cm (Slim) vs 4,2–5,5 cm (Envolvente)",
+    "hingeSpacingMm": "135–175 mm regulable (estándar europeo 155 mm)",
+    "fixingType": "Fijación superior o pasante según taza",
+    "materialRecommended": "Duroplast / Urea-formaldehído o Supralit",
+    "oemReference": "Roca A801732004 (The Gap) / Universal Slim",
+    "keyAlert": "Una tapa envolvente muy curvada puede chocar contra cisternas bajas o inclinadas si no verificas el avance de la bisagra."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1447,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tapa envolvente (wrap-over) cae por los laterales ocultando por completo el aro del asiento al cerrarse, ofreciendo un bloque visual limpio y sólido. La solapada o tipo sándwich deja ver el perfil escalonado entre tapa y aro, facilitando abrirla sin tocar la zona inferior. La ultra-slim reduce el grosor del conjunto a unos 22–28 mm en Duroplast rígido.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de perfiles de tapa de inodoro: envolvente, solapada y ultra-slim",
+    "headers": [
+      "Perfil de tapa",
+      "Grosor cerrado (mm)",
+      "Estética lateral",
+      "Higiene y agarre",
+      "Compatibilidad cisterna"
+    ],
+    "rows": [
+      [
+        "Envolvente (Wrap-Over)",
+        "42 – 55 mm",
+        "Oculta el aro por completo; línea continua",
+        "Borde exterior amplio; menor contacto con aro interno",
+        "Requiere mínimo 4 cm tras los orificios por su faldón"
+      ],
+      [
+        "Solapada / Sándwich",
+        "38 – 48 mm",
+        "Se ven dos capas superpuestas (tapa + aro)",
+        "Fácil de levantar por el escalón del aro",
+        "Alta; muy tolerante con cisternas cercanas"
+      ],
+      [
+        "Ultra-Slim (Extrafina)",
+        "22 – 28 mm",
+        "Minimalista y plana; estética contemporánea",
+        "Menos recovecos si lleva Quick-Release",
+        "Excelente; apenas ocupa fondo al quedar abierta"
+      ],
+      [
+        "Semicurva clásica (PP)",
+        "35 – 45 mm",
+        "Borde redondeado tradicional",
+        "Más propensa a flexar si el plástico es fino",
+        "Universal en tazas Forma O estándar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roca The Gap Tapa Envolvente Supralit (A801732004)",
+      "badge": "Referencia Envolvente OEM",
+      "bestFor": "Inodoros Roca The Gap compactos o adosados a pared que buscan estética original envolvente",
+      "material": "Supralit (resina termoendurecida antibacteriana de alta densidad)",
+      "shapeCompatibility": "Roca The Gap Square / Compacto (35 × 41–44 cm según versión)",
+      "hingeSpec": "Acero inoxidable con caída amortiguada Soft-Close y fijación superior",
+      "priceRange": "55–78 € / $62–$85",
+      "keySpecs": [
+        "Diseño wrap-over que cubre el aro completamente",
+        "Superficie no porosa Supralit antibacteriana",
+        "Bisagras de acero inoxidable con amortiguador",
+        "Carga estática certificada hasta 150 kg"
+      ],
+      "pros": [
+        "Acabado cerámico indistinguible de la porcelana del inodoro",
+        "Faldón envolvente rígido sin holguras ni torsión lateral",
+        "Fácil limpieza gracias a sus ángulos suaves sin nervios"
+      ],
+      "cons": [
+        "Solo encaja en la geometría específica de la serie The Gap",
+        "Precio superior al de una tapa universal estándar"
+      ],
+      "analysis": "La tapa envolvente original de Roca The Gap demuestra por qué el diseño wrap-over exige precisión milimétrica. Al descender el faldón exterior unos 20 mm por debajo del plano del aro, cualquier desajuste de 5 mm en el ancho o en el radio frontal haría que la tapa apoyara mal sobre la porcelana. Fabricada en Supralit, mantiene una rigidez estructural muy superior al polipropileno, evitando que el faldón lateral ceda cuando alguien se sienta sobre la tapa cerrada. Sus bisagras con caída amortiguada absorben el peso extra del contorno envolvente sin golpes.",
+      "queryES": "Roca The Gap tapa envolvente A801732004",
+      "queryUS": "Roca The Gap wrap over toilet seat"
+    },
+    {
+      "name": "Wenko Samos Ultra-Slim Duroplast",
+      "badge": "Mejor Perfil Extrafino",
+      "bestFor": "Baños modernos con tazas en Forma D o cisternas muy adelantadas donde una tapa gruesa resta espacio",
+      "material": "Duroplast antibacteriano ultradelgado",
+      "shapeCompatibility": "Forma D universal (largo 42,5–45,5 cm × ancho 35,5–36,5 cm)",
+      "hingeSpec": "Inox Fix-Clip 1 botón, fijación superior e inferior regulable 110–175 mm",
+      "priceRange": "36–49 € / $40–$54",
+      "keySpecs": [
+        "Perfil extrafino de apenas 24 mm cerrada",
+        "Desmontaje rápido Fix-Clip con un solo botón central",
+        "Cierre amortiguado Easy-Close silencioso",
+        "Incluye topes antideslizantes integrados en el aro"
+      ],
+      "pros": [
+        "Aspecto ligero y minimalista ideal para sanitarios suspendidos",
+        "El botón único de extracción facilita desinfectar las bisagras en segundos",
+        "Duroplast rígido que no amarillea con limpiadores domésticos"
+      ],
+      "cons": [
+        "El aro fino resulta algo menos mullido en usos prolongados que un perfil grueso",
+        "Requiere apretar bien las excéntricas para que no se desplace lateralmente"
+      ],
+      "analysis": "La Wenko Samos ejemplifica la transición hacia los asientos ultra-slim en Duroplast. Con poco más de dos centímetros de altura total, logra transmitir la sensación de un inodoro de diseño arquitectónico sin cambiar la porcelana. Aunque su sección es fina, el curado termoestable del Duroplast soporta cargas de hasta 150 kg sin combarse. Al carecer de faldón envolvente profundo, deja libre el acceso lateral para levantar únicamente la tapa o el aro, y al abrirse ocupa menos fondo contra la cisterna o el pulsador empotrado.",
+      "queryES": "Wenko Samos tapa wc ultra slim",
+      "queryUS": "Wenko Samos slim Duroplast toilet seat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-tapa-envolvente-wrap-over",
+      "heading": "Qué es una tapa envolvente (wrap-over) y cuándo conviene",
+      "paragraphs": [
+        "Una tapa envolvente, conocida en catálogos europeos como wrap-over, incorpora un faldón perimetral que desciende entre 18 y 25 mm desde la cara superior hasta quedar prácticamente enrasado con el borde de la porcelana. Cuando está cerrada, el aro interior desaparece por completo de la vista, generando un volumen limpio y monolítico muy habitual en series de diseño como Roca The Gap, Ideal Standard Tesi o Duravit Starck 3.",
+        "Desde el punto de vista mecánico, ese faldón aporta rigidez torsional al conjunto y protege los topes de goma del aro frente al polvo y las salpicaduras externas. Sin embargo, exige que la geometría de la tapa coincida con exactitud con la taza: si la tapa sobresale o queda corta más de 5 mm, el faldón apoya de forma irregular sobre los extremos y puede provocar balanceo o fracturas por fatiga en las bisagras."
+      ],
+      "bullets": [
+        "Oculta totalmente el aro blanco cuando el inodoro permanece cerrado.",
+        "Ofrece un borde lateral amplio para levantar la tapa sin rozar el aro.",
+        "Aumenta el espesor visual hasta 42–55 mm, lo que conviene equilibrar en tazas compactas."
+      ]
+    },
+    {
+      "id": "tapa-solapada-o-sandwich-ventajas",
+      "heading": "La tapa solapada o tipo sándwich: el clásico funcional",
+      "paragraphs": [
+        "En una tapa solapada o tipo sándwich, la cubierta superior descansa directamente sobre el aro con un borde plano o biselado, dejando visible la línea de separación entre ambas piezas. Es el formato predominante en tapas universales de recambio, asientos de polipropileno económicos y modelos anatómicos tradicionales porque admite pequeñas tolerancias de contorno respecto a la cerámica.",
+        "Su principal ventaja práctica radica en la ergonomía de apertura: la hendidura perimetral entre la tapa y el aro permite introducir los dedos con naturalidad para elevar solo la tapa o el conjunto completo. Además, al carecer de faldón descendente, resulta mucho menos propensa a golpear la parte frontal de la cisterna cuando se abate hacia atrás en inodoros con poca distancia entre los taladros de fijación y el tanque."
+      ],
+      "callout": {
+        "label": "Clave Técnica",
+        "text": "En inodoros con distancia inferior a 3,5 cm desde el centro de los agujeros hasta la cisterna, una tapa solapada o ultra-slim evita que la cubierta caiga sola hacia delante por falta de ángulo de apertura."
+      }
+    },
+    {
+      "id": "perfil-ultra-slim-estetica-y-resistencia",
+      "heading": "Perfil ultra-slim: estética extrafina y exigencia de material",
+      "paragraphs": [
+        "Las tapas ultra-slim reducen la altura total del conjunto cerrado a un rango de entre 22 y 28 mm, prácticamente la mitad que una envolvente convencional. Para conseguir esa delgadez sin que el asiento se deforme ni cruja al sentarse, los fabricantes descartan el polipropileno blando y recurren casi en exclusiva al Duroplast (resina urea-formaldehído prensada a alta temperatura) o a resinas técnicas equivalentes como el Supralit.",
+        "Al tener menor masa, la tapa ultra-slim transmite menos carga inercial a los amortiguadores del cierre suave, alargando la vida útil de los cartuchos hidráulicos internos. En baños pequeños o inodoros suspendidos con placa de accionamiento baja, esos 2 cm que ahorra el perfil plano marcan la diferencia para que la tapa abierta quede vertical sin tapar los botones de descarga."
+      ]
+    },
+    {
+      "id": "higiene-limpieza-y-mantenimiento-diario",
+      "heading": "Higiene y limpieza: dónde se acumula menos suciedad",
+      "paragraphs": [
+        "La diferencia higiénica entre los tres perfiles depende más del sistema de desmontaje que de la silueta exterior, aunque la geometría influye en las zonas ocultas. En una tapa envolvente sin extracción rápida, el hueco interno entre el faldón y el aro acumula condensación y restos de limpieza difíciles de alcanzar. En cambio, en una tapa solapada o ultra-slim con sistema Quick-Release (de un botón o dos pulsadores laterales), puedes retirar todo el asiento en tres segundos y limpiar la porcelana sin obstáculos.",
+        "También conviene revisar los topes amortiguadores bajo el aro: los modelos slim actuales integran tacos planos de elastómero termoplástico (TPE) que apenas dejan ranuras, mientras que las tapas sándwich antiguas emplean tacos insertados a presión donde suele filtrarse humedad con el paso de los años."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una tapa envolvente sirve para cualquier inodoro universal?",
+      "answer": "No siempre. Aunque existen tapas envolventes universales en Forma O y Forma D, su faldón lateral requiere que la curvatura y el ancho de la taza coincidan con bastante precisión (margen de ±4 mm). Si tu inodoro tiene un borde muy ancho o irregular, una tapa solapada o ultra-slim se adaptará mejor sin apoyar en falso."
+    },
+    {
+      "question": "¿Las tapas ultra-slim se rompen con más facilidad que las gruesas?",
+      "answer": "No si están fabricadas en Duroplast o Supralit de calidad. Aunque miden solo 22–28 mm de grosor cerrado, el Duroplast es una resina termoestable muy rígida que supera ensayos de carga de 150 kg. Las que sí flexan y se rajan con facilidad son las tapas finas fabricadas en polipropileno barato."
+    },
+    {
+      "question": "¿Qué perfil ocupa menos espacio cuando la tapa está levantada?",
+      "answer": "El perfil ultra-slim es el que menos espacio roba tanto en profundidad como en altura al quedar abatido. En inodoros con cisterna baja o pulsador empotrado muy próximo a los taladros, elegir una tapa extrafina evita que la tapa abierta tape parcialmente los botones de descarga o quede demasiado vertical."
+    },
+    {
+      "question": "¿Qué es exactamente una tapa tipo sándwich?",
+      "answer": "Es la forma coloquial de llamar a las tapas solapadas tradicionales en las que la tapa superior apoya plana sobre el aro sin cubrir sus laterales. Vistas de perfil parecen dos capas superpuestas. Son las más fáciles de abrir con una sola mano y las menos exigentes con el contorno de la cerámica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tapas-inodoro-universales-cierre-amortiguado",
+    "mejores-tapas-wc-duroplast-antibacteriano",
+    "mejores-tapas-inodoro-forma-d-cierre-amortiguado",
+    "mejores-tapas-inodoro-cuadradas-fijacion-superior"
+  ]
+}

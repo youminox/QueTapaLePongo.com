@@ -1,0 +1,208 @@
+{
+  "id": 173,
+  "slug": "donde-esta-referencia-serie-inodoro-roca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tapas-roca",
+  "title": "Dónde Está Grabado el Código de Referencia en un Inodoro Roca",
+  "metaDescription": "Localiza la etiqueta o sello cerámico dentro de la cisterna, bajo la tapa del tanque o en el interior de la tapa para acertar con tu A801.",
+  "primaryKeyword": "donde esta el codigo de modelo inodoro roca",
+  "secondaryKeywords": [
+    "codigo a801 roca",
+    "numero serie cisterna roca",
+    "buscar modelo roca"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre donde esta el codigo de modelo inodoro roca orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Roca Victoria A801E50001",
+    "Roca Debba A8019D200B"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Variable según serie (Victoria O / Debba Square-D / Dama Senso D)",
+    "dimensionsCm": "Referencia de tapa OEM siempre empieza por A801 (10 caracteres)",
+    "hingeSpacingMm": "155–160 mm en la mayoría de series Roca actuales",
+    "fixingType": "Pasante inferior en series clásicas / Fijación superior en carenados",
+    "materialRecommended": "Supralit antibacteriano o resina termoestable original Roca",
+    "oemReference": "Porcelana: A342 / A341 — Tapa original: A801XXXXXX",
+    "keyAlert": "No confundas la referencia del mecanismo de descarga (ej. A822...) con la referencia de la porcelana (A341/A342) o la tapa (A801)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1500,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El código de modelo de un inodoro Roca suele encontrarse en cuatro puntos: impreso en tinta cerámica o etiqueta adhesiva bajo la tapa de porcelana de la cisterna (serie A341), estampado en la pared interior del tanque por encima del nivel del agua, grabado en relieve junto a las bisagras de la tapa antigua (código A801) o en el lateral trasero oculto de la taza.",
+  "comparisonTable": {
+    "caption": "Mapa de localización y estructura de códigos de referencia en sanitarios Roca",
+    "headers": [
+      "Ubicación física",
+      "Formato del código",
+      "Qué identifica",
+      "Fiabilidad para comprar tapa"
+    ],
+    "rows": [
+      [
+        "Cara inferior de la tapa de cisterna",
+        "A341XXXXXX / Sello cerámico",
+        "Modelo exacto del tanque y serie",
+        "Muy alta (permite cruzar serie y año)"
+      ],
+      [
+        "Interior pared trasera del tanque",
+        "341XXXXXX + fecha de cocción",
+        "Referencia de porcelana de cisterna",
+        "Alta (atención a versiones Compact)"
+      ],
+      [
+        "Reverso del aro o tapa del asiento",
+        "A801XXXXXX o molde plástico",
+        "Referencia exacta del asiento OEM",
+        "Máxima (repuesto 100% directo)"
+      ],
+      [
+        "Lateral o parte trasera de la taza",
+        "A342XXXXXX (bajo esmalte)",
+        "Modelo específico de la taza cerám.",
+        "Máxima (distingue versiones adosadas)"
+      ],
+      [
+        "Interior del pulsador / flotador",
+        "A822XXXXXX / D1D / D2D",
+        "Mecanismo de descarga de agua",
+        "Nula (no identifica la forma de la taza)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roca Victoria A801E50001",
+      "badge": "Repuesto Original Más Buscado",
+      "bestFor": "Inodoros Roca Victoria de pie (identificados con cisterna A34139 o taza A34239)",
+      "material": "Supralit antibacteriano con bisagras de acero inoxidable",
+      "shapeCompatibility": "Roca Victoria Forma O (Largo 43.0 cm × Ancho 35.5 cm)",
+      "hingeSpec": "Bisagra metálica inoxidable con caída amortiguada Soft-Close, intereje 155 mm",
+      "priceRange": "45–62 €",
+      "keySpecs": [
+        "Referencia oficial Roca A801E50001 en color Blanco",
+        "Resina Supralit exclusiva de Roca no porosa y resistente a químicos",
+        "Cierre amortiguado silencioso tanto en el aro como en la tapa",
+        "Compatible con todas las generaciones de taza Roca Victoria estándar",
+        "Incluye juego de fijación completo original de fábrica"
+      ],
+      "pros": [
+        "Encaje milimétrico con la curvatura clásica del inodoro Roca Victoria",
+        "Las bisagras amortiguadas evitan golpes sobre la loza y holguras prematuras",
+        "Superficie antibacteriana que no amarillea con el paso de los años"
+      ],
+      "cons": [
+        "No incluye sistema de extracción rápida por botón en esta variante",
+        "Incompatible con modelos muy similares visualmente como Roca Gironda o Lorena"
+      ],
+      "analysis": "La referencia A801E50001 es la versión actualizada con caída amortiguada para el inodoro más vendido en España, el Roca Victoria. Si al levantar la tapa de tu cisterna encuentras el sello 34139 o mides una taza ovalada clásica de 43 × 35,5 cm con 155 mm entre taladros, este repuesto original garantiza el mismo perfil frontal y apoyo exacto de los tacos sobre la porcelana que el asiento de fábrica.",
+      "queryES": "Roca Victoria A801E50001 tapa inodoro caída amortiguada",
+      "queryUS": "Roca Victoria A801E50001 toilet seat"
+    },
+    {
+      "name": "Roca Debba A8019D200B",
+      "badge": "Original Serie Debba",
+      "bestFor": "Inodoros Roca Debba estándar y adosados a pared (A34299...)",
+      "material": "Supralit antibacteriano de alta densidad",
+      "shapeCompatibility": "Roca Debba Forma D / Semi-Square (Largo 42.5 cm × Ancho 35.5 cm)",
+      "hingeSpec": "Acero Inoxidable fijación superior / pasante, caída amortiguada, intereje 160 mm",
+      "priceRange": "58–78 €",
+      "keySpecs": [
+        "Referencia oficial Roca A8019D200B con caída amortiguada",
+        "Contorno en D con esquinas ligeramente suavizadas específico de Debba",
+        "Material Supralit de porosidad reducida y fácil limpieza",
+        "Bisagras de acero inoxidable resistentes a la corrosión húmeda",
+        "Apto para versión de tanque bajo estándar y adosado a pared"
+      ],
+      "pros": [
+        "Respeta exactamente las aristas rectas traseras de la porcelana Debba",
+        "Mecanismo de cierre suave calibrado para no perder fuerza a medio recorrido",
+        "Fijación sólida sin cabeceos laterales gracias a los casquillos originales"
+      ],
+      "cons": [
+        "Precio superior al de tapas universales genéricas en Forma D",
+        "No sirve para versiones Roca Debba Round ni para la serie The Gap"
+      ],
+      "analysis": "Muchos usuarios confunden las series Roca Debba y Roca The Gap Square porque ambas comparten líneas rectas contemporáneas. Localizar el código A34199 o A34299 dentro de la cisterna te confirma que necesitas el asiento original A8019D200B. Su silueta en D compensa la anchura trasera de la taza y sus bisagras de acero inoxidable soportan tanto el montaje estándar como el acceso superior en inodoros pegados a la pared.",
+      "queryES": "Roca Debba A8019D200B tapa inodoro original",
+      "queryUS": "Roca Debba A8019D200B toilet seat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bajo-la-tapa-de-la-cisterna",
+      "heading": "Primer punto de búsqueda: bajo la tapa de porcelana de la cisterna",
+      "paragraphs": [
+        "El lugar más rápido y limpio para identificar un inodoro Roca antiguo o moderno es la cara inferior de la tapa cerámica del tanque. Para retirarla sin dañar el mecanismo, desenrosca primero el embellecedor cromado del pulsador doble (o tira suavemente del botón en modelos antiguos) y levanta la tapa en vertical con ambas manos.",
+        "Al darle la vuelta, busca una etiqueta adhesiva blanca con código de barras o un tampón impreso directamente sobre la loza en tinta azul o negra. Allí suele figurar una referencia de diez dígitos que empieza por A341 (o simplemente 341 seguido de seis dígitos), acompañada de la fecha de fabricación en el horno. Ese código identifica exactamente la serie de la cisterna (por ejemplo, 34139 corresponde a Victoria, 34147 a Dama Senso o 34173 a The Gap)."
+      ],
+      "bullets": [
+        "Si el pulsador es de botón doble, gira el anillo exterior en sentido antihorario para liberarlo.",
+        "No fuerces la tapa si notas resistencia: algunos modelos llevan un clip central plástico bajo el botón.",
+        "Haz una foto con flash al sello antes de volver a montar el tanque para consultarlo con calma."
+      ]
+    },
+    {
+      "id": "interior-del-tanque-y-error-del-pulsador",
+      "heading": "Pared interior del tanque y cómo evitar el error del código A822",
+      "paragraphs": [
+        "Si la cara inferior de la tapa de la cisterna está completamente lisa o la etiqueta se ha despegado por la condensación, ilumina con una linterna las paredes interiores del tanque, justo por encima de la línea máxima del agua. Roca suele estampar bajo el esmalte o en la cerámica cruda el molde de la pieza (341...) y un código de lote de planta.",
+        "Un fallo muy habitual al buscar repuestos es anotar la referencia grabada en el plástico del mecanismo de descarga o del grifo flotador (códigos que empiezan por A822..., D1D o D2D). Esos códigos pertenecen a los recambios hidráulicos internos, que son universales para decenas de modelos distintos y no sirven en absoluto para saber qué tapa de asiento necesitas."
+      ],
+      "callout": {
+        "label": "Consejo de Fontanero",
+        "text": "Si tu inodoro lleva cisterna empotrada en la pared (modelos suspendidos o Back-to-Wall), no hay tanque cerámico visible. En ese caso, busca el código A346... o A342... en la parte inferior oculta de la taza usando la cámara frontal del móvil."
+      }
+    },
+    {
+      "id": "como-leer-codigo-a801-en-tapa-vieja",
+      "heading": "Cómo localizar el código A801 directamente en la tapa de asiento vieja",
+      "paragraphs": [
+        "Cuando la tapa instalada actualmente en el baño es original de Roca, la solución más directa está en el propio plástico del asiento. Levanta tanto la tapa superior como el aro de asiento y revisa la cara inferior de ambos, especialmente en la zona plana cercana a las bisagras metálicas o en el centro del respaldo.",
+        "En modelos fabricados durante los últimos quince años suele venir grabado en relieve o mediante láser un código del tipo A801XXXXXX (diez caracteres, por ejemplo A801E50001 o A801732004), o bien una marca del molde con el nombre de la serie. Si solo ves el logotipo de Roca sin numeración A801, revisa si el eje de la bisagra tiene una pestaña plástica que oculte una pequeña pegatina técnica."
+      ]
+    },
+    {
+      "id": "que-hacer-si-el-codigo-se-ha-borrado",
+      "heading": "Qué hacer si el sello cerámico se ha borrado o no es legible",
+      "paragraphs": [
+        "En sanitarios con más de veinte años o sometidos a limpiezas agresivas dentro del tanque, la tinta cerámica puede haberse disuelto y la tapa vieja quizá ya fue sustituida por una genérica sin marca. En esa situación, identificar el modelo Roca por intuición visual es arriesgado porque series como Victoria, Gironda y Lorena —o Meridian y Meridian-N— parecen idénticas a simple vista pero difieren entre 15 y 25 mm en la caída frontal.",
+        "Para no fallar, combina dos comprobaciones: toma una fotografía cenital (desde arriba en perpendicular) de la taza sin tapa y mide las tres cotas fundamentales sobre la porcelana desnuda (largo desde el centro de los agujeros hasta el borde frontal, ancho máximo exterior y distancia entre centros de los dos tornillos). Con esos tres datos en milímetros podrás confirmar si encaja en una serie clásica o si te conviene una tapa compatible de bisagra regulable."
+      ],
+      "bullets": [
+        "Cota A (Largo): 43,0 cm en Victoria estándar frente a 41,0 cm en versiones Compact.",
+        "Cota C (Intereje): 155–160 mm en la gran mayoría de modelos Roca de tanque bajo.",
+        "Forma del reborde: comprueba si los laterales traseros hacen esquina recta (Debba/The Gap) o curva continua (Victoria/Meridian)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre un código Roca A341, A342 y A801?",
+      "answer": "Roca utiliza prefijos distintos según el componente del sanitario. El prefijo A341 identifica cisternas de porcelana, A342 corresponde a las tazas de inodoro de suelo o suspendidas, y A801 designa exclusivamente las tapas y asientos completos. Si encuentras el código A341 o A342, te sirve para saber la serie y buscar su tapa A801 equivalente."
+    },
+    {
+      "question": "¿Basta con saber el nombre de la serie Roca (por ejemplo, Dama o The Gap) para comprar la tapa?",
+      "answer": "No siempre es suficiente, porque varias colecciones de Roca tienen submodelos con medidas distintas. Por ejemplo, Dama no tiene las mismas dimensiones que Dama Senso o Dama-N, y The Gap existe en versión Square, Round y Compact. Verifica siempre el código completo o confirma las cotas de largo y ancho antes de pedir el repuesto."
+    },
+    {
+      "question": "¿Dónde está la referencia si tengo un inodoro Roca suspendido con cisterna oculta?",
+      "answer": "Al no existir cisterna cerámica accesible, el código de serie (normalmente A346... para tazas suspendidas) se encuentra grabado en la zona inferior o trasera de la loza, cerca del desagüe o de los puntos de fijación a la pared. Puedes localizarlo colocando el teléfono móvil debajo con la cámara en modo vídeo y el flash encendido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tapas-inodoro-roca-originales-compatibles",
+    "tapa-inodoro-roca-victoria-analisis-medidas",
+    "tapa-inodoro-roca-the-gap-square-round-analisis",
+    "tapa-inodoro-roca-dama-senso-medidas-repuestos"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": 102,
+  "slug": "repuestos-sanitarios-sangra-unisan-bellavista-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tapas-gala-europeas",
+  "title": "Sanitarios Antiguos Sangrá, Unisan y Bellavista: Guía de Repuestos",
+  "metaDescription": "Cómo tomar una plantilla milimétrica exacta para sanitarios ibéricos históricos que cerraron fábrica o fueron absorbidos por otros grupos.",
+  "primaryKeyword": "tapa inodoro sangra unisan descatalogado",
+  "secondaryKeywords": [
+    "tapa wc sangra",
+    "inodoro unisan repuestos",
+    "plantilla papel inodoro antiguo"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre tapa inodoro sangra unisan descatalogado orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Compatible Bellavista Stylo",
+    "Wenko Universal Duroplast"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Variada según época (Forma O alargada, D compacta o diseños noventeros)",
+    "dimensionsCm": "Variable: 41.0–46.5 cm largo × 34.5–37.5 cm ancho (medir con plantilla)",
+    "hingeSpacingMm": "130–175 mm (algunos modelos antiguos usan 140–160 mm)",
+    "fixingType": "Fijación pasante inferior (tuerca de palomilla bajo la cerámica)",
+    "materialRecommended": "Duroplast adaptable o compatible específico de fabricante auxiliar",
+    "oemReference": "Descatalogadas OEM (requiere compatible por medidas o plantilla)",
+    "keyAlert": "Nunca compres una tapa solo por el nombre de la marca: Sangrá, Unisan y Bellavista fabricaron decenas de series muy distintas; sin las tres cotas (largo, ancho y distancia entre ejes) devolverás el pedido."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1314,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las marcas españolas históricas Sangrá, Unisan y Bellavista dejaron de fabricar muchos modelos o fueron absorbidas, por lo que no existen repuestos originales en ferreterías convencionales. Para acertar con la tapa nueva debes sacar una plantilla en papel del contorno exacto de la taza, medir la distancia entre agujeros y elegir un compatible específico o un modelo universal regulable de Duroplast.",
+  "comparisonTable": {
+    "caption": "Estado actual y estrategia de recambio para marcas cerámicas ibéricas antiguas",
+    "headers": [
+      "Marca histórica",
+      "Situación industrial",
+      "Series más comunes",
+      "Estrategia de repuesto"
+    ],
+    "rows": [
+      [
+        "Sangrá",
+        "Cerrada / Descatalogada",
+        "Domo, Bahía, Alfa, Siena, Europa",
+        "Compatible por serie o plantilla + universal"
+      ],
+      [
+        "Unisan",
+        "Absorbida (grupo Sanindusa/otros)",
+        "Proa, Nerea, Alondra, Brisa",
+        "Compatible específico o Duroplast ajustable"
+      ],
+      [
+        "Bellavista",
+        "Integrada en grupo Roca",
+        "Stylo, Nexo, Victoria-clásica, Via",
+        "Compatibles dedicados aún disponibles online"
+      ],
+      [
+        "Porsan / Valadares",
+        "Descatalogados antiguos / Activa",
+        "Clásico, Europa, Venecia",
+        "Medición de 3 cotas + bisagra excéntrica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tapa Compatible Bellavista Stylo en Duroplast",
+      "badge": "Compatible Dedicado",
+      "bestFor": "Inodoros Bellavista Stylo antiguos que necesitan encaje exacto sin holguras",
+      "material": "Duroplast antibacteriano de alta densidad",
+      "shapeCompatibility": "Perfil específico Bellavista Stylo (43.5 × 36.5 cm aprox.)",
+      "hingeSpec": "Bisagras de acero inoxidable regulables con fijación inferior pasante",
+      "priceRange": "38–55 € / $42–$60",
+      "keySpecs": [
+        "Molde adaptado a la curvatura característica de Bellavista Stylo",
+        "Opciones con caída normal o amortiguada Soft-Close",
+        "Herrajes inoxidables incluidos para tazas con acceso inferior",
+        "Acabado blanco europeo compatible con porcelana clásica"
+      ],
+      "pros": [
+        "Evita que el aro sobresalga en las esquinas traseras de la Stylo",
+        "Material rígido duradero muy superior a las tapas de PVC baratas",
+        "Instalación sencilla con tuercas de apriete manual"
+      ],
+      "cons": [
+        "Solo sirve para la serie Stylo, no para otros modelos de Bellavista",
+        "El tono blanco puro puede verse ligeramente más frío que cerámicas de 1995"
+      ],
+      "analysis": "Bellavista Stylo fue uno de los sanitarios más instalados en promociones de viviendas españolas entre finales de los años noventa y la década de 2000. Al tener una forma ligeramente acampanada hacia atrás, las tapas universales ovaladas suelen dejar parte del borde cerámico al descubierto. Optar por una tapa compatible cortada o moldeada para el perfil Stylo garantiza que los topes apoyen donde deben y recupera la estética original del baño.",
+      "queryES": "tapa inodoro compatible Bellavista Stylo",
+      "queryUS": "Bellavista Stylo compatible toilet seat"
+    },
+    {
+      "name": "Wenko Universal Duroplast Bisagra Regulable",
+      "badge": "Mejor Universal Regulable",
+      "bestFor": "Modelos Sangrá o Unisan descatalogados con forma ovalada estándar (Forma O)",
+      "material": "Duroplast antibacteriano",
+      "shapeCompatibility": "Tazas Forma O (Largo 40.5–45.0 cm × Ancho 36.0–37.5 cm)",
+      "hingeSpec": "Bisagras excéntricas Fix-Clip acero inox ajustables 115–175 mm",
+      "priceRange": "34–48 € / $37–$52",
+      "keySpecs": [
+        "Amplio rango de ajuste entre tornillos (11.5 a 17.5 cm)",
+        "Desplazamiento longitudinal de hasta 4 cm para cuadrar el frente",
+        "Cierre amortiguado Easy-Close y botón de extracción rápida",
+        "Incluye juego de fijación inferior y tacos para agujero ciego"
+      ],
+      "pros": [
+        "Resuelve la mayoría de inodoros Sangrá y Unisan de forma ovalada clásica",
+        "Permite corregir pequeñas diferencias de profundidad gracias a las excéntricas",
+        "Duroplast resistente a golpes y productos de limpieza"
+      ],
+      "cons": [
+        "No encaja bien en modelos Sangrá antiguos de forma muy cuadrada o en D corta",
+        "Conviene verificar que la anchura de la taza no baje de 35 cm"
+      ],
+      "analysis": "Cuando tu inodoro es un Sangrá o un Unisan sin referencia visible y no encuentras un molde compatible dedicado, una tapa universal de Duroplast con bisagras excéntricas amplias es la solución más práctica. El margen de regulación entre 115 y 175 mm cubre prácticamente todas las distancias de perforación utilizadas en la cerámica española de los años ochenta y noventa, permitiendo adelantar o retrasar el aro para enrasarlo con el borde frontal.",
+      "queryES": "Wenko tapa wc universal duroplast bisagra regulable",
+      "queryUS": "Wenko universal Duroplast toilet seat adjustable hinges"
+    }
+  ],
+  "sections": [
+    {
+      "id": "historia-y-problemas-repuestos-sangra-unisan-bellavista",
+      "heading": "Por qué cuesta tanto encontrar tapas para Sangrá, Unisan y Bellavista",
+      "paragraphs": [
+        "Durante décadas, el parque de viviendas en España estuvo repartido entre marcas nacionales como Roca, Gala, Sangrá, Unisan y Bellavista. Tras el cierre de Sangrá, la absorción industrial de Unisan y la integración de Bellavista en grandes grupos, cientos de moldes cerámicos dejaron de producirse. Aunque la porcelana aguanta 40 años intacta, las tapas de plástico o madera esmaltada se rompen o amarillean mucho antes.",
+        "El problema surge porque cada una de estas firmas diseñó curvaturas traseras y anchuras propias que no siempre coinciden con el estándar actual. Comprar a ciegas una tapa universal de supermercado suele acabar en devolución: o bien sobra tapa por los lados, o bien los agujeros quedan demasiado cerca de la cisterna."
+      ]
+    },
+    {
+      "id": "como-hacer-plantilla-papel-paso-a-paso",
+      "heading": "Cómo sacar una plantilla milimétrica en papel para no equivocarte",
+      "paragraphs": [
+        "Si necesitas pedir un compatible a medida o verificar si un modelo universal te sirve, dedica cinco minutos a crear una plantilla exacta. Retira la tapa vieja por completo y limpia el borde superior de la porcelana. Coloca un pliego grande de papel continuo, papel de estraza o dos folios A3 pegados con cinta adhesiva cubriendo toda la taza.",
+        "Presiona con el dedo alrededor de todo el borde exterior de la porcelana para marcar el pliegue sobre el papel y repásalo con un rotulador fino manteniendo el trazo completamente vertical. Después, localiza los dos agujeros de fijación palpando el papel y perfora su centro exacto con un bolígrafo. Con esa plantilla plana sobre la mesa podrás medir con precisión milimétrica sin que las curvas del inodoro engañen al metro."
+      ],
+      "bullets": [
+        "Cota A (Distancia entre ejes): mide de centro a centro entre los dos agujeros de fijación (lo habitual son 140–160 mm).",
+        "Cota B (Largo útil): mide desde la línea recta que une ambos agujeros hasta el punto más lejano del borde frontal.",
+        "Cota C (Ancho máximo): mide la anchura exterior de la taza en su parte más ancha.",
+        "Distancia a cisterna: comprueba cuántos centímetros libres quedan desde los agujeros hacia atrás hasta tocar el tanque."
+      ]
+    },
+    {
+      "id": "elegir-color-blanco-o-pergamon-en-ceramica-antigua",
+      "heading": "El detalle olvidado: blanco puro frente a blanco antiguo o Pergamon",
+      "paragraphs": [
+        "En los baños de los años ochenta y noventa eran muy habituales los sanitarios Bellavista y Sangrá en tonos crema, visón, azul cielo o un blanco ligeramente cálido (conocido como Pergamon o Bahama Beige). Si colocas una tapa blanca moderna de Duroplast blanco alpino sobre una porcelana de tono hueso, el contraste visual será evidente.",
+        "Para comprobar si tu taza es blanco puro o blanco antiguo, apoya un folio de papel blanco estándar junto al borde de la cerámica bajo buena luz natural. Si la porcelana se ve amarillenta o grisácea frente al folio, busca un compatible en tono Pergamon o marfil; si se ve igual de blanca, el blanco estándar encajará sin problema."
+      ],
+      "callout": {
+        "label": "Consejo de Fontanero",
+        "text": "Antes de tirar la tapa vieja, revisa la cara inferior cerca de las bisagras o la parte interna de la tapa de la cisterna: muchas piezas de Unisan y Bellavista llevan ahí estampado el nombre de la serie o un código numérico."
+      }
+    },
+    {
+      "id": "fijacion-pasante-y-tornillos-oxidados",
+      "heading": "Cuidado con los tornillos metálicos oxidados en sanitarios antiguos",
+      "paragraphs": [
+        "Casi todos los inodoros Sangrá, Unisan y Bellavista anteriores a 2010 utilizan fijación pasante inferior mediante tuercas metálicas o palomillas plásticas bajo la cerámica. Tras veinte años de humedad, las varillas de latón o acero común suelen estar gripadas por el óxido y giran en vacío o se parten.",
+        "Ten a mano un poco de aceite aflojatodo antes de desmontar la tapa vieja. Cuando instales el repuesto nuevo, exige que los pernos sean de acero inoxidable 304 o latón cromado con arandelas de goma nuevas; evitarás manchas de óxido sobre la porcelana y podrás reapretar la tapa en el futuro sin complicaciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dónde puedo ver qué modelo exacto es mi inodoro Sangrá o Unisan?",
+      "answer": "Levanta la tapa de la cisterna y busca en la cara interior de la cerámica o en los laterales internos del tanque: muchos fabricantes grababan el nombre de la serie (como Alfa, Domo o Proa) o el año de fabricación. También suele aparecer un sello en la parte trasera inferior de la taza."
+    },
+    {
+      "question": "¿Puedo montar una tapa con caída amortiguada en un inodoro Bellavista o Sangrá antiguo?",
+      "answer": "Sí, sin ningún problema. La caída amortiguada depende exclusivamente de los cartuchos integrados en las bisagras de la tapa nueva, no de la porcelana. Solo asegúrate de que la tapa elegida coincide en las tres medidas principales (largo, ancho y distancia entre agujeros)."
+    },
+    {
+      "question": "¿Qué hago si la distancia entre agujeros de mi taza antigua es de 12 cm o de 18 cm?",
+      "answer": "Los modelos estándar modernos suelen regular entre 13.5 y 17.5 cm. Si tu taza antigua tiene una separación fuera de ese rango, busca específicamente bisagras con placa deslizante ampliada (100–200 mm) o encargando un compatible a medida con tu plantilla de papel."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tapas-inodoro-gala-compatibles-originales",
+    "tapa-inodoro-gala-marina-pre-post-2007",
+    "tapa-inodoro-duravit-starck-3-softclose-analisis",
+    "tapa-inodoro-gala-emma-square-medidas"
+  ]
+}

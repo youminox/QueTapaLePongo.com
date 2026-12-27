@@ -1,0 +1,195 @@
+{
+  "id": 98,
+  "slug": "tapa-soft-close-baja-muy-lento-invierno-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bisagras-herrajes-repuestos",
+  "title": "Por Qué la Tapa Soft-Close Baja Muy Lento en Invierno y Cómo Revisarla",
+  "metaDescription": "Efecto de la temperatura en el aceite de silicona del cartucho, limpieza de ejes con cal acumulada y cuándo es señal de agarrotamiento.",
+  "primaryKeyword": "tapa inodoro cierre suave baja muy lento frio",
+  "secondaryKeywords": [
+    "tapa wc se queda a medias",
+    "lubricar bisagra soft close",
+    "cierre suave atascado"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre tapa inodoro cierre suave baja muy lento frio orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Kit Bisagras Soft-Close",
+    "Lubricante de Silicona Pura"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Universal (aplicable a tapas O, D, Square y americanas con amortiguador)",
+    "dimensionsCm": "Cartuchos cilíndricos estándar de Ø 10–14 mm × 35–48 mm de largo",
+    "hingeSpacingMm": "135–175 mm (ejes estándar de Ø 6 mm o Ø 8 mm con chaveta)",
+    "fixingType": "Cartucho hidráulico rotativo interno en eje de bisagra",
+    "materialRecommended": "Aceite de silicona de alta viscosidad (10,000–30,000 cSt) y acero inox 304",
+    "oemReference": "Cartuchos tipo Roca / Wirquin / Hettich / Bemis",
+    "keyAlert": "Nunca fuerces la tapa hacia abajo con la mano cuando va lenta por el frío: sobrepresionas las juntas tóricas del cartucho y provocarás fugas de silicona irreversibles."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1412,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una tapa soft-close baja muy lento en invierno porque el frío aumenta drásticamente la viscosidad del aceite de silicona interno del cartucho hidráulico. Si el baño está por debajo de 14 °C, el fluido tarda el doble en atravesar las válvulas de paso. No es una avería, pero forzarla con la mano sí puede reventar los retenes.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el comportamiento de la bisagra amortiguada",
+    "headers": [
+      "Síntoma observado",
+      "Causa física probable",
+      "¿Requiere recambio?",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Baja muy lento solo con frío (<15 °C)",
+        "Aumento de viscosidad del aceite de silicona",
+        "No",
+        "Dejar cerrar sola; nunca empujar hacia abajo"
+      ],
+      [
+        "Se queda atascada a 45° todo el año",
+        "Cal o sarro en el alojamiento del eje",
+        "No (salvo eje roto)",
+        "Extraer tapa, desincrustar con vinagre y lubricar"
+      ],
+      [
+        "Cae de golpe sin freno",
+        "Fuga de silicona o rotura de leva interna",
+        "Sí",
+        "Sustituir cartucho o kit de bisagras completo"
+      ],
+      [
+        "Cruje o da tirones al bajar",
+        "Sequedad en el casquillo plástico exterior",
+        "No",
+        "Aplicar spray de silicona pura en el pivote"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit Bisagras Soft-Close Universales Acero Inox 304",
+      "badge": "Repuesto Recomendado",
+      "bestFor": "Sustituir cartuchos agarrotados o rotos sin cambiar la tapa completa de Duroplast",
+      "material": "Acero inoxidable 304 y carcasa interna de nailon PA66",
+      "shapeCompatibility": "Compatible con la mayoría de tapas con eje de 6 mm u 8 mm y tornillería superior",
+      "hingeSpec": "Fijación superior con tacos expansivos Ø 14 mm y ajuste 130–180 mm",
+      "priceRange": "14–22 € / $16–$24",
+      "keySpecs": [
+        "Par de amortiguadores hidráulicos independientes (izquierdo y derecho)",
+        "Tornillería de fijación superior para agujeros ciegos",
+        "Botón de extracción rápida Quick-Release integrado",
+        "Cuerpo inoxidable resistente a humedad y productos de limpieza"
+      ],
+      "pros": [
+        "Recupera el cierre suave en tapas caras de Duroplast por una fracción del precio",
+        "Incluye juego de tacos nuevos por si los antiguos están cedidos",
+        "Montaje en 10 minutos con un destornillador de estrella"
+      ],
+      "cons": [
+        "No es compatible con tapas cuyo cartucho va embutido dentro del propio plástico moldeado",
+        "Conviene medir el diámetro del perno antes de pedir"
+      ],
+      "analysis": "Cuando una tapa de Duroplast de calidad pierde el freno o se queda bloqueada de forma permanente por rotura interna de la leva, cambiar el kit de bisagras es mucho más rentable que comprar un asiento nuevo. Este juego universal en acero inoxidable 304 sustituye tanto los pivotes exteriores como los tacos expansivos del inodoro, resolviendo a la vez las holguras laterales. Antes de comprarlo, asegúrate de que tu tapa actual utiliza bisagras desmontables atornilladas o de inserción estándar y no cartuchos internos sellados de fábrica sin acceso.",
+      "queryES": "kit bisagras tapa wc caida amortiguada acero inoxidable",
+      "queryUS": "universal soft close toilet seat hinges replacement stainless"
+    },
+    {
+      "name": "Lubricante de Silicona Pura en Spray WD-40 Specialist",
+      "badge": "Mantenimiento Preventivo",
+      "bestFor": "Eliminar rozamientos externos, chirridos y restos de cal en los ejes sin dañar plásticos",
+      "material": "Aceite de silicona 100 % libre de disolventes agresivos",
+      "shapeCompatibility": "Apto para Duroplast, polipropileno, caucho y acero inoxidable",
+      "hingeSpec": "Aplicador de cánula fina para juntas de pivotes y botones Quick-Release",
+      "priceRange": "8–12 € / $9–$14",
+      "keySpecs": [
+        "No reseca ni agrieta plásticos técnicos ni gomas tóricas",
+        "Repele la humedad y frena la adherencia de cal",
+        "Soporta temperaturas de -35 °C a +200 °C",
+        "Cánula de precisión para no manchar la porcelana"
+      ],
+      "pros": [
+        "Seguro para resinas como Duroplast, Supralit o ABS",
+        "Desbloquea botones de extracción rápida endurecidos por la cal",
+        "No atrae polvo ni deja manchas amarillas"
+      ],
+      "cons": [
+        "No repara un cartucho que ya ha perdido su aceite interno",
+        "Debe limpiarse el exceso de la porcelana para evitar resbalones"
+      ],
+      "analysis": "Muchos usuarios aplican aceites multiusos convencionales o grasas derivadas del petróleo en las bisagras del baño, lo que acaba hinchando las juntas de goma internas y degradando el plástico del asiento. Un spray de silicona pura es químicamente inerte frente a los polímeros del inodoro y crea una película hidrófuga alrededor del eje exterior. Aplicarlo una vez al año tras limpiar la zona evita que los cristales de cal y los restos de limpiadores ácidos gripen el pivote de giro.",
+      "queryES": "WD-40 Specialist lubricante silicona spray",
+      "queryUS": "WD-40 Specialist Silicone Lubricant spray"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-aceite-de-silicona-y-frio",
+      "heading": "Por qué el frío frena el cartucho hidráulico de tu tapa",
+      "paragraphs": [
+        "Las tapas con cierre amortiguado (soft-close) no funcionan con muelles mecánicos simples, sino mediante pequeños amortiguadores rotativos rellenos de aceite de silicona de muy alta viscosidad, habitualmente entre 10,000 y 30,000 centistokes (cSt). En el interior del cilindro, una leva con microcanales gira impulsada por el peso de la tapa y obliga al fluido a pasar de una cámara a otra.",
+        "Cuando la temperatura del cuarto de baño cae por debajo de los 14 °C —algo habitual en baños sin calefacción nocturna o con ventana abierta en invierno—, la viscosidad de ese aceite aumenta de forma exponencial. Al volverse más espeso, el fluido tarda mucho más en cruzar los orificios calibrados del pistón. Como resultado, un cierre que en verano dura 6 segundos puede alargarse a 25 o 40 segundos, o incluso detenerse cerca de los 20 grados de inclinación hasta que el ambiente se templa."
+      ],
+      "callout": {
+        "label": "Advertencia de Fontanero",
+        "text": "Empujar la tapa hacia abajo para acelerar el cierre multiplica la presión hidráulica dentro del cartucho. Si lo haces repetidamente en invierno, reventarás el retén de goma y la tapa pasará de bajar lento a caer de golpe."
+      }
+    },
+    {
+      "id": "diferenciar-frio-de-cal-y-agarrotamiento",
+      "heading": "Cómo distinguir el efecto del frío de un eje agarrotado por cal",
+      "paragraphs": [
+        "Para saber si el problema es térmico o mecánico basta una prueba sencilla: cierra la puerta del baño, pon la calefacción o deja correr agua caliente en la ducha durante cinco minutos hasta subir la temperatura ambiente por encima de los 20 °C. Si tras unos minutos la tapa recupera su velocidad normal de 5 a 8 segundos, el cartucho está sano y solo respondía al frío.",
+        "Si la tapa sigue yendo a tirones, cruje o se queda clavada a mitad de recorrido incluso con el baño caldeado, el problema está en el exterior del eje. Las salpicaduras de agua dura y los limpiadores con lejía forman costras de carbonato cálcico entre el perno metálico y el casquillo plástico donde encaja la tapa, generando una fricción mecánica que vence al peso del aro."
+      ],
+      "bullets": [
+        "Comprueba si el aro y la tapa superior bajan a distinta velocidad: suelen llevar cartuchos independientes (uno a la izquierda y otro a la derecha).",
+        "Pulsa el botón Quick-Release para retirar la tapa y observar si el perno tiene polvo blanco o verde de oxidación.",
+        "Gira el perno con unos alicates protegidos con un paño: debe ofrecer una resistencia suave y uniforme, nunca escalones bruscos."
+      ]
+    },
+    {
+      "id": "limpieza-y-lubricacion-paso-a-paso",
+      "heading": "Limpieza segura de ejes y lubricación sin dañar el plástico",
+      "paragraphs": [
+        "Si detectas suciedad o cal en los alojamientos de la bisagra, desmonta la tapa pulsando los botones de extracción rápida o soltando los tornillos prisioneros inferiores. Envuelve los pivotes metálicos fijados a la taza con papel absorbente empapado en vinagre blanco de limpieza o un desincrustante cítrico suave durante 15 minutos, y cepilla después con un cepillo de dientes viejo.",
+        "Una vez secos los ejes y el hueco interior de la tapa, aplica una pulverización breve de lubricante de silicona pura en la unión móvil exterior. Limpia el sobrante con un paño de microfibra antes de volver a encajar la tapa. Evita siempre aceites penetrantes multiusos tradicionales o vaselina, ya que atacan los elastómeros de los topes y pueden manchar el Duroplast blanco."
+      ]
+    },
+    {
+      "id": "cuando-toca-cambiar-cartucho-o-tapa",
+      "heading": "Cuándo es señal de avería y toca sustituir el cartucho",
+      "paragraphs": [
+        "Existen dos escenarios donde la limpieza ya no resuelve el fallo. El primero es la fuga de aceite: si ves un residuo transparente, pegajoso y muy denso saliendo por la junta de la bisagra, el retén ha cedido y ese cartucho perderá el freno por completo en pocas semanas. El segundo es el agarrotamiento interno por corrosión si entró agua clorada dentro del cilindro.",
+        "En marcas como Roca, Gala, Duravit o Wenko es posible comprar únicamente el juego de bisagras de recambio si el fabricante ofrece despiece (por ejemplo, referencias con pernos extraíbles). Sin embargo, en tapas económicas de polipropileno con cartuchos sellados dentro del propio molde, la reparación no es viable y conviene reemplazar el conjunto completo por un modelo con bisagra metálica desmontable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo abrir el cartucho soft-close para rellenarlo con aceite menos espeso?",
+      "answer": "No es recomendable. Los cartuchos vienen sellados a presión en fábrica con aceite de silicona calibrado y juntas tóricas muy delicadas. Al abrirlos suelen deformarse las pestañas de retención, lo que provoca fugas inmediatas al volver a montarlos y hace que la tapa caiga de golpe sobre la porcelana."
+    },
+    {
+      "question": "¿Por qué en invierno baja lento solo la tapa superior y el aro baja normal?",
+      "answer": "Porque la mayoría de tapas modernas separan los dos amortiguadores: el cartucho derecho frena la tapa superior y el izquierdo frena el aro de asiento (o viceversa). Además, el aro suele ser más pesado que la cubierta superior y genera mayor par de giro, venciendo mejor la viscosidad del aceite frío."
+    },
+    {
+      "question": "¿El aceite multiusos tipo WD-40 clásico estropea la tapa del inodoro?",
+      "answer": "El aerosol multiusos clásico contiene disolventes derivados del petróleo que pueden resecar y agrietar los plásticos técnicos como el ABS o el polipropileno con el tiempo. Si necesitas lubricar el eje exterior o el botón de extracción rápida, utiliza exclusivamente spray de silicona pura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bisagras-universales-acero-inoxidable-wc",
+    "mejores-tacos-tornillos-agujeros-ciegos-inodoro",
+    "como-instalar-tapa-inodoro-agujeros-ciegos-paso-a-paso",
+    "como-quitar-tapa-inodoro-tornillos-oxidados-gripados"
+  ]
+}

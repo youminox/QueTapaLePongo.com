@@ -1,0 +1,210 @@
+{
+  "id": 43,
+  "slug": "por-que-tapa-inodoro-se-vuelve-amarilla-o-morada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-mantenimiento-bano",
+  "title": "Por Qué la Tapa del Inodoro Se Pone Amarilla, Rosada o Morada por Debajo",
+  "metaDescription": "Explicación científica de las manchas amarillas por vapores de cloro, el biofilm rosado Serratia marcescens y las misteriosas manchas moradas.",
+  "primaryKeyword": "por que la tapa del inodoro se pone morada o amarilla",
+  "secondaryKeywords": [
+    "tapa wc azul morada embarazo",
+    "bacteria rosa baño",
+    "vapores lejia amarillean tapa"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre por que la tapa del inodoro se pone morada o amarilla orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Roca Supralit A801E50001",
+    "Wenko Duroplast Antibacteriano"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Universal (Duroplast, Supralit, PP y recubrimientos antibacterianos)",
+    "dimensionsCm": "Diagnóstico por color: Amarillo / Rosa-Naranja / Azul-Morado",
+    "hingeSpacingMm": "Extracción Quick-Release recomendada para higiene del reverso",
+    "fixingType": "Recomendado asiento no poroso antibacteriano",
+    "materialRecommended": "Supralit (Roca) o Duroplast de alta densidad",
+    "oemReference": "Reacción química / Biofilm Serratia / Cromhidrosis",
+    "keyAlert": "Las manchas moradas o azuladas repentinas en tapas blancas no son un fallo de fabricación ni moho tóxico: suelen deberse a reacciones con estrógenos/embarazo, tintes textiles o fármacos."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1418,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cada color en la tapa del inodoro tiene un origen distinto: el amarillo surge por vapores de lejía o degradación UV del plástico; el tono rosado o anaranjado es un biofilm bacteriano inocuo llamado Serratia marcescens que crece en humedad; y las manchas moradas o azuladas aparecen por reacción de ciertos plásticos con cambios hormonales (como el embarazo), medicamentos o tintes de ropa.",
+  "comparisonTable": {
+    "caption": "Diagnóstico científico de manchas según el color en la tapa del inodoro",
+    "headers": [
+      "Color de la mancha",
+      "Causa principal",
+      "¿Se quita limpiando?",
+      "Riesgo sanitario",
+      "Prevención clave"
+    ],
+    "rows": [
+      [
+        "Amarillo (reverso o topes)",
+        "Vapores de lejía/ácidos, orina seca o envejecimiento UV",
+        "Solo si es superficial (con peróxido); si es interno, no",
+        "Nulo",
+        "Cerrar tapa al echar lejía; usar Duroplast"
+      ],
+      [
+        "Rosado / Anaranjado",
+        "Bacteria Serratia marcescens alimentada de humedad y jabón",
+        "Sí, sale fácilmente con desinfectante suave",
+        "Muy bajo en personas sanas (limpiar en inmunodeprimidos)",
+        "Ventilar el baño y secar bordes semanales"
+      ],
+      [
+        "Morado / Azul violáceo",
+        "Cromhidrosis (embarazo/hormonas), fármacos o tinte textil",
+        "Difícil: suele teñir el poro del polímero",
+        "Nulo (fenómeno físico-químico inofensivo)",
+        "Cambiar a resina no porosa (Supralit/Duroplast)"
+      ],
+      [
+        "Negro en puntos",
+        "Moho fúngico (Aspergillus / Cladosporium) por condensación",
+        "Sí, con limpiador fungicida suave",
+        "Moderado (alérgenos respiratorios)",
+        "Extractor de aire y limpieza de bisagras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roca Supralit A801E50001 Tapa Original",
+      "badge": "Máxima Porosidad Cero",
+      "bestFor": "Evitar biofilm rosado y tinciones en inodoros Roca compatibles",
+      "material": "Supralit (resina termoendurecible antibacteriana exclusiva de Roca)",
+      "shapeCompatibility": "Según modelo Roca (ejemplo Victoria/Meridian/Gap)",
+      "hingeSpec": "Acero inoxidable AISI 304 con caída amortiguada",
+      "priceRange": "55–85 € / $60–$95",
+      "keySpecs": [
+        "Superficie con porosidad reducida que impide la adhesión de bacterias",
+        "Tratamiento antibacteriano integrado en la masa del material",
+        "Ángulos redondeados sin aristas vivas donde se acumule humedad",
+        "Alta resistencia a la decoloración por luz y limpiadores neutros"
+      ],
+      "pros": [
+        "Reduce drásticamente la aparición de biofilm rosado y cercos amarillos",
+        "No absorbe tintes ni compuestos liposolubles de la piel",
+        "Acabado de larga duración con repuesto exacto para porcelana Roca"
+      ],
+      "cons": [
+        "Precio superior al de tapas universales genéricas",
+        "Es imprescindible verificar la serie exacta de la taza Roca antes de pedir"
+      ],
+      "analysis": "Cuando una tapa económica se mancha de forma recurrente —ya sea por el biofilm rosado o por misteriosas sombras azuladas—, el culpable suele ser la microporosidad del polímero o de su recubrimiento plástico. El material Supralit patentado por Roca resuelve este problema de raíz al reducir al mínimo los poros microscópicos de la superficie e integrar un agente antibacteriano en toda la resina. Al no haber micro-cavidades donde aniden bacterias ni pigmentos, la limpieza semanal vuelve a ser instantánea.",
+      "queryES": "Roca Supralit tapa inodoro original",
+      "queryUS": "Roca Supralit toilet seat"
+    },
+    {
+      "name": "Wenko Duroplast Antibacteriano Universal",
+      "badge": "Alternativa Universal",
+      "bestFor": "Cualquier sanitario estándar que sufre decoloración o humedad constante",
+      "material": "Duroplast antibacteriano de alta densidad",
+      "shapeCompatibility": "Universal Forma O (42–45 cm × 36–37,5 cm)",
+      "hingeSpec": "Acero inoxidable Fix-Clip con extracción rápida",
+      "priceRange": "32–44 € / $35–$48",
+      "keySpecs": [
+        "Resina termoendurecible rígida inmune a la degradación térmica",
+        "Superficie certificada antibacteriana fácil de desinfectar",
+        "Botón central o lateral Quick-Release para lavar por separado",
+        "Topes amortiguadores intercambiables en la base"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio frente a recambios OEM caros",
+        "Desmontaje rápido para secar el reverso tras limpiar el baño",
+        "No amarillea bajo iluminación LED o solar indirecta"
+      ],
+      "cons": [
+        "No encaja en tazas cuadradas o de forma D muy estrecha",
+        "El botón de extracción requiere pulsar con firmeza las primeras veces"
+      ],
+      "analysis": "Si tu inodoro no es de una serie específica de Roca o buscas una solución universal asequible, el Duroplast antibacteriano de Wenko ofrece una barrera química muy superior al polipropileno común. Su sistema de extracción rápida permite retirar el asiento en dos segundos para ventilar y secar la parte inferior, cortando de raíz el ambiente húmedo que necesitan las bacterias como Serratia marcescens para colonizar el reborde.",
+      "queryES": "Wenko tapa wc duroplast antibacteriano",
+      "queryUS": "Wenko duroplast antibacterial toilet seat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "manchas-amarillas-vapores-cloro-y-uv",
+      "heading": "Por qué se vuelve amarilla por debajo: vapores de lejía y degradación química",
+      "paragraphs": [
+        "El amarilleamiento localizado en la cara inferior de la tapa tiene casi siempre un culpable doméstico: cerrar la tapa justo después de verter lejía, salfumán o pastillas de cloro activo dentro de la taza. Los gases clorados ascienden confinados en esa cámara cerrada, atacan los estabilizadores del plástico y oxidan la superficie, tiñéndola de amarillo en cuestión de semanas.",
+        "La segunda causa es el ácido úrico seco de micro-salpicaduras que no se aclaran por debajo del aro, y la tercera es la radiación ultravioleta (luz solar directa desde una ventana del baño), que rompe los enlaces del ABS y del polipropileno barato con el paso de los años."
+      ]
+    },
+    {
+      "id": "manchas-rosadas-bacteria-serratia-marcescens",
+      "heading": "El cerco rosado o naranja: el biofilm de Serratia marcescens",
+      "paragraphs": [
+        "Si ves aparecer una película viscosa de color rosa salmón o anaranjado en los topes de goma, en la base de las bisagras o justo en el borde interno de la tapa, no es óxido ni moho común. Se trata de colonias de Serratia marcescens, una bacteria ambiental presente en el polvo y en el agua corriente que produce un pigmento rojizo llamado prodigiosina.",
+        "Esta bacteria prospera en cuartos de baño cálidos y poco ventilados, alimentándose de los restos microscópicos de jabón, champú y humedad condensada. Aunque rara vez supone un riesgo en personas sanas, conviene eliminarla de inmediato con una bayeta húmeda y un limpiador desinfectante suave, y mantener el baño bien ventilado tras la ducha para que no vuelva a reproducirse."
+      ],
+      "callout": {
+        "label": "Por qué vuelve a salir el rosa",
+        "text": "Si solo pasas un paño por encima sin desmontar la tapa, las esporas y el biofilm sobreviven debajo de las bisagras y reaparecen en 48 horas. Usa el botón Quick-Release para limpiar alrededor de los pernos."
+      }
+    },
+    {
+      "id": "misterio-de-las-manchas-moradas-y-azules",
+      "heading": "El misterio de las manchas moradas o azuladas en tapas blancas",
+      "paragraphs": [
+        "Uno de los fenómenos más desconcertantes para los usuarios ocurre cuando una tapa blanca impecable desarrolla de la noche a la mañana dos manchas simétricas de color azul violáceo o morado en la zona donde apoyan los muslos. No es un defecto de fábrica del plástico ni un hongo peligroso.",
+        "La explicación científica combina dos factores: por un lado, ciertas tapas con recubrimientos antibacterianos o plásticos blandos reaccionan químicamente con cambios en el pH y las secreciones lipídicas de la piel (conocido como pseudocromhidrosis). Es extraordinariamente frecuente durante el embarazo debido a los picos de estrógenos y progesterona, así como al tomar ciertos suplementos vitamínicos o medicamentos.",
+        "Por otro lado, los tintes de pantalones vaqueros nuevos, mallas oscuras o lociones corporales con autobronceadores se transfieren al asiento con el calor corporal y tiñen el poro superficial del polímero."
+      ],
+      "bullets": [
+        "Las manchas moradas por embarazo suelen desaparecer espontáneamente semanas después del parto al estabilizarse las hormonas.",
+        "Si el tinte proviene de ropa nueva, lava las prendas antes de usarlas y limpia la tapa con alcohol isopropílico al 70 % inmediatamente."
+      ]
+    },
+    {
+      "id": "como-prevenir-cualquier-tincion",
+      "heading": "Cómo prevenir de forma definitiva los cambios de color en el WC",
+      "paragraphs": [
+        "Para evitar el triángulo de manchas (amarillo, rosa y morado), la combinación más eficaz es sustituir las tapas de polipropileno poroso por resina termoendurecible (Duroplast o Supralit) y adoptar tres hábitos sencillos: ventilar tras la ducha, no dejar nunca lejía actuando con la tapa bajada y limpiar el asiento semanalmente con jabón neutro en lugar de químicos agresivos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué material elegir si tu tapa actual cambia de color",
+    "paragraphs": [
+      "No todos los plásticos reaccionan igual. El polipropileno (PP) es flexible y barato, pero su estructura absorbe con facilidad tintes textiles, aceites corporales y vapores ácidos. La madera prensada (MDF) pintada acaba desconchándose en los bordes y dejando entrar humedad que genera moho negro.",
+      "Si buscas estabilidad cromática real, invierte en Duroplast (resina de urea-formaldehído termoendurecida) o en Supralit si tienes un inodoro Roca. Su superficie vitrificada y densa actúa como un escudo frente a bacterias, luz solar y cambios de pH cutáneo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es peligroso que la tapa del inodoro se ponga morada durante el embarazo?",
+      "answer": "No, es totalmente inofensivo tanto para la madre como para el bebé. Se debe a una reacción física y química benigna entre las secreciones naturales de la piel alteradas por las hormonas del embarazo y ciertos plásticos o recubrimientos de la tapa. No indica ninguna enfermedad."
+    },
+    {
+      "question": "¿La bacteria rosa del baño (Serratia marcescens) es contagiosa?",
+      "answer": "En personas con un sistema inmunitario sano no suele causar problemas, aunque conviene evitar que entre en contacto con heridas abiertas, ojos o pacientes inmunodeprimidos. Basta con limpiarla regularmente con agua, jabón o un desinfectante doméstico suave."
+    },
+    {
+      "question": "¿Por qué se pone amarilla solo la parte de abajo de la tapa y no la de arriba?",
+      "answer": "Porque la cara inferior queda encerrada sobre el agua del sifón y recibe directamente los vapores concentrados de lejía, pastillas cloradas de cisterna y limpiadores ácidos cuando cierras el asiento, además de sufrir micro-salpicaduras de orina."
+    },
+    {
+      "question": "¿Se puede quitar una mancha morada de una tapa de plástico?",
+      "answer": "Si la mancha es reciente por tinte de ropa, el alcohol isopropílico o una pasta de bicarbonato suelen atenuarla. Si se trata de una reacción química profunda con secreciones cutáneas o estabilizadores del plástico, el pigmento queda fijado dentro del polímero y no suele salir por completo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-medir-taza-inodoro-comprar-tapa-paso-a-paso",
+    "como-quitar-manchas-amarillas-tapa-inodoro-sin-danarla",
+    "efecto-pluma-aerosol-tirar-cadena-tapa-abierta",
+    "mejores-tapas-inodoro-roca-originales-compatibles"
+  ]
+}

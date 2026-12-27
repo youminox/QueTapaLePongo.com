@@ -1,0 +1,204 @@
+{
+  "id": 66,
+  "slug": "como-ajustar-bisagras-excentricas-360-tapa-wc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bisagras-herrajes-repuestos",
+  "title": "Cómo Ajustar Bisagras Excéntricas 360° cuando la Tapa Queda Adelantada",
+  "metaDescription": "Aprende a girar los discos excéntricos para ganar hasta ±20 mm en largo y centrar el contorno de la tapa al ras de la cerámica.",
+  "primaryKeyword": "como regular bisagras excentricas tapa inodoro",
+  "secondaryKeywords": [
+    "tapa inodoro sobresale delante",
+    "centrar asiento wc",
+    "ajuste excentrico bisagra"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre como regular bisagras excentricas tapa inodoro orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Kit Bisagras Excéntricas Inox 304",
+    "Wenko Bergamo Duroplast"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Universal (Forma O, Forma D y Square según tapa)",
+    "dimensionsCm": "Rango de ajuste longitudinal ±15 a ±22 mm",
+    "hingeSpacingMm": "105–205 mm mediante rotación excéntrica 360°",
+    "fixingType": "Tornillo descentrado sobre disco base giratorio (superior o inferior)",
+    "materialRecommended": "Acero Inoxidable AISI 304 con arandela antideslizante EPDM",
+    "oemReference": "Estándar universal pin Ø 6–8 mm",
+    "keyAlert": "Nunca fuerces la tapa estando atornillada: afloja 2 vueltas ambos tornillos antes de rotar los discos excéntricos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1684,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para corregir una tapa que sobresale por delante o queda torcida, retira las tapas embellecedoras metálicas, afloja dos vueltas los tornillos de fijación sin sacarlos del todo y gira ambos discos excéntricos hacia atrás (hacia la cisterna) en espejo. Este giro 360° desplaza los pernos hasta ±20 mm en largo y adapta la distancia entre ejes de 110 a 200 mm.",
+  "comparisonTable": {
+    "caption": "Posición del disco excéntrico y efecto geométrico sobre el asiento WC",
+    "headers": [
+      "Orientación del perno en el disco",
+      "Desplazamiento en largo",
+      "Variación entre ejes",
+      "Caso de uso recomendado"
+    ],
+    "rows": [
+      [
+        "12 en punto (hacia cisterna)",
+        "-10 a -20 mm (atrasa tapa)",
+        "Mantiene eje nominal (~155 mm)",
+        "Tapa que sobresale por el frente de la taza"
+      ],
+      [
+        "6 en punto (hacia el frente)",
+        "+10 a +20 mm (adelanta tapa)",
+        "Mantiene eje nominal (~155 mm)",
+        "Asiento que choca con la cisterna al abrir"
+      ],
+      [
+        "9 y 3 en punto (hacia fuera)",
+        "Posición neutra (0 mm)",
+        "Amplía hasta 190–205 mm",
+        "Tazas con taladros muy separados (Roca Meridian antiguo)"
+      ],
+      [
+        "3 y 9 en punto (hacia dentro)",
+        "Posición neutra (0 mm)",
+        "Reduce hasta 105–125 mm",
+        "Tazas estrechas o modelos infantiles/compactos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit Bisagras Excéntricas Inox 304 Universal con Tacos Expansión",
+      "badge": "Repuesto Técnico Recomendado",
+      "bestFor": "Sustituir herrajes de plástico vencidos o ganar ±18 mm de retroceso",
+      "material": "Acero Inoxidable 304 + casquillo caucho EPDM",
+      "shapeCompatibility": "Universal taladros Ø 14–16 mm (distancia 110–195 mm)",
+      "hingeSpec": "Discos excéntricos 360° de 40 mm Ø con perno M6 de 7 mm",
+      "priceRange": "12–18 € / $14–$20",
+      "keySpecs": [
+        "Rotación continua de 360 grados con excentricidad de 10 mm por radio",
+        "Incluye juego dual: tacos ciegos de caucho y tuercas inferiores",
+        "Juntas de silicona antideslizantes de 2 mm para evitar giro involuntario",
+        "Embellecedores de acero cepillado de 45 mm de diámetro"
+      ],
+      "pros": [
+        "Corrige desviaciones laterales y longitudinales sin cambiar la tapa",
+        "Acero 304 resistente a la humedad y productos de limpieza ácidos",
+        "Compatible con bisagras de caída amortiguada de pin estándar"
+      ],
+      "cons": [
+        "El diámetro del pin debe coincidir (6 u 8 mm) con el orificio de tu aro",
+        "Requiere medir la altura del tetón para que encaje el botón Quick-Release"
+      ],
+      "analysis": "Cuando una tapa nueva queda 1,5 centímetros por delante del borde de la porcelana, el problema casi nunca es la talla del asiento sino la posición de los taladros de la cerámica respecto a la cisterna. Este kit de bisagras excéntricas en acero inoxidable 304 permite resolver ese desfase en cinco minutos. Sus discos base llevan el orificio del tornillo descentrado 10 mm respecto al perno vertical donde encaja el asiento. Al girarlos hacia la cisterna, atrasas toda la estructura sin forzar los tacos de goma. Además, la base de goma EPDM genera fricción directa contra el esmalte vítreo para que el asiento no se mueva al sentarse lateralmente.",
+      "queryES": "kit bisagras excentricas tapa inodoro acero inoxidable",
+      "queryUS": "eccentric toilet seat hinges stainless steel replacement"
+    },
+    {
+      "name": "Wenko Bergamo Tapa WC Duroplast con Bisagra Fix-Clip Excéntrica",
+      "badge": "Tapa Completa con Ajuste 360°",
+      "bestFor": "Inodoros ovalados estándar con taladros asimétricos o fuera de medida",
+      "material": "Duroplast antibacteriano de alta densidad",
+      "shapeCompatibility": "Forma O universal (37,5 × 44,5 cm, ajuste 115–175 mm)",
+      "hingeSpec": "Sistema Fix-Clip acero inox con placa excéntrica 360°",
+      "priceRange": "36–46 € / $40–$52",
+      "keySpecs": [
+        "Placa excéntrica oculta bajo embellecedor cromado",
+        "Cierre amortiguado Soft-Close testado a 15.000 ciclos",
+        "Desmontaje vertical de un clic para limpieza profunda",
+        "Tope amortiguador inferior de TPU integrado"
+      ],
+      "pros": [
+        "Permite adelantar o atrasar el aro hasta 15 mm respecto a los agujeros",
+        "Su fijación Fix-Clip evita que la tapa baile con el uso diario",
+        "Material duroplast rígido que no se deforma ni amarillea"
+      ],
+      "cons": [
+        "Su contorno ovalado no encaja bien en tazas cuadradas o en D recta",
+        "Si los agujeros están a más de 175 mm necesitarás bisagras largas aparte"
+      ],
+      "analysis": "La Wenko Bergamo destaca frente a tapas económicas porque incorpora de fábrica placas excéntricas metálicas con diente antideslizante bajo los embellecedores. Esto es especialmente útil en inodoros europeos antiguos donde los taladros cerámicos no guardan simetría perfecta o están demasiado cerca del borde delantero. Gracias al sistema Fix-Clip, puedes dejar los discos preapretados, presentar el asiento sobre la cerámica para comprobar que el borde frontal queda exactamente al ras, retirar la tapa con el botón central y dar el apriete definitivo con destornillador sin que nada se mueva de su sitio.",
+      "queryES": "Wenko Bergamo tapa wc duroplast fix clip",
+      "queryUS": "Wenko Bergamo Duroplast toilet seat soft close"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-mecanismo-excentrico-360",
+      "heading": "Cómo funciona la geometría de un disco excéntrico 360°",
+      "paragraphs": [
+        "Una bisagra excéntrica sustituye la pletina fija tradicional por un disco circular metálico o plástico que tiene dos puntos clave no concéntricos: por un lado, la ranura o agujero donde pasa el tornillo de anclaje hacia la taza; por otro, el perno vertical o tetón donde se inserta el aro de la tapa. La distancia entre ambos puntos suele oscilar entre 8 mm y 12 mm.",
+        "Al girar ese disco alrededor del tornillo fijo, el perno vertical describe una circunferencia completa de 360 grados. Esto genera un rango total de desplazamiento de hasta 20 mm en profundidad (eje adelante-atrás) y hasta 90 mm en anchura combinada entre ambas bisagras. Así es posible corregir tanto una tapa que sobresale por delante como unos orificios cerámicos que miden 130 mm o 185 mm en lugar de los 155 mm habituales."
+      ],
+      "bullets": [
+        "Excentricidad radial típica: 8 a 11 mm por disco.",
+        "Rango estándar de distancia entre ejes: 105 mm mínimo a 205 mm máximo.",
+        "Compatibilidad de taladro cerámico: Ø 13 mm a 16 mm (agujero pasante o ciego)."
+      ]
+    },
+    {
+      "id": "paso-a-paso-retrasar-tapa-adelantada",
+      "heading": "Paso a paso para retrasar una tapa que sobresale por delante",
+      "paragraphs": [
+        "Cuando el aro y la tapa quedan adelantados 1 o 2 centímetros respecto al labio frontal de la cerámica, existe riesgo de rotura por palanca al sentarse en el borde. Para corregirlo, empieza desmontando el asiento pulsando el botón central Quick-Release o levantando las pestañas de bloqueo. Si tu modelo no es extraíble, basta con retirar los embellecedores metálicos haciendo palanca suave con un destornillador plano envuelto en cinta de carrocero para no rayar el cromado.",
+        "Afloja los dos tornillos superiores exactamente dos vueltas completas en sentido antihorario. No los saques del todo o perderás la tuerca inferior dentro del hueco de la taza si es de fijación pasante. Con los discos libres pero sujetos, gíralos en espejo hasta orientar los pernos verticales hacia la parte trasera (posición de las 12 en punto mirando desde arriba). Coloca de nuevo el asiento provisionalmente para verificar que el borde delantero coincide al ras con la porcelana y que la tapa abierta no golpea la cisterna."
+      ],
+      "callout": {
+        "label": "Clave Técnica",
+        "text": "Deja siempre un margen mínimo de 5 mm entre el respaldo de la tapa abierta y la tapa de la cisterna; si queda demasiado justa, la tapa se caerá sola hacia delante al intentar usarla de pie."
+      }
+    },
+    {
+      "id": "ajustar-holgura-lateral-y-descuadre",
+      "heading": "Cómo corregir una tapa torcida o descentrada lateralmente",
+      "paragraphs": [
+        "A veces el largo es correcto, pero el asiento queda desplazado hacia la izquierda o la derecha de la taza. Esto ocurre cuando los dos discos excéntricos se han montado con ángulos distintos o cuando uno de los tornillos ha cedido por sentarse de lado al transferir peso. Para nivelarlo, retira el asiento y comprueba que las arandelas de goma negra EPDM estén limpias, secas y sin restos de cal o jabón.",
+        "Gira ambos discos exactamente hacia el lado contrario al que se desvía la tapa (por ejemplo, ambos pernos orientados hacia las 2 en punto si necesitas mover el asiento hacia la derecha y ligeramente atrás). Vuelve a encajar la tapa, cierra el aro sobre la cerámica y alinea visualmente el contorno exterior hasta que el borde de la porcelana asome de forma uniforme unos 2 o 3 mm por todo el perímetro. Retira la tapa verticalmente sin mover los discos y aprieta los tornillos de forma alterna (media vuelta cada uno) hasta que la goma haga tope firme."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-regular-bisagras",
+      "heading": "Errores que provocan que la bisagra vuelva a moverse",
+      "paragraphs": [
+        "El fallo más habitual tras regular una bisagra excéntrica es apretar el tornillo sobre cerámica húmeda o con restos de detergente. La película de humedad actúa como lubricante entre la junta de goma inferior y el esmalte vítreo, haciendo que en pocos días el disco gire de nuevo bajo el peso del usuario. Antes de dar el apriete final, levanta ligeramente el disco, seca la zona de contacto con alcohol isopropílico o un paño seco y asienta la junta de caucho.",
+        "Otro error frecuente es confundir el ajuste excéntrico con la holgura del perno. Si el disco está bien apretado pero el aro sigue bailando lateralmente sobre los tetones metálicos, el problema está en los casquillos plásticos internos del propio asiento o en que la goma tórica del perno se ha desgastado. En ese caso, sustituir la tórica de goma o cambiar el juego de bisagras por uno con doble arandela dentada de acero resolverá el juego definitivamente."
+      ],
+      "bullets": [
+        "No uses fijatornillos químicos agresivos cerca de plásticos ABS o Duroplast, ya que los agrietan.",
+        "Evita apretar en exceso los tacos ciegos de goma expansiva: un par excesivo puede fisurar la porcelana del taladro.",
+        "Comprueba el nivel de caída amortiguada tras cada ajuste; un perno mal alineado frena los amortiguadores hidráulicos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos centímetros puedo ganar girando unas bisagras excéntricas?",
+      "answer": "La mayoría de los discos excéntricos estándar ofrecen una excentricidad de 8 a 11 mm por radio, lo que equivale a un margen total de ajuste longitudinal de entre 16 y 22 mm (aproximadamente ±1 cm desde el punto central). Si la tapa sobresale más de 2,5 cm por delante, la talla del asiento es incorrecta para tu taza y necesitarás un modelo compacto o corto."
+    },
+    {
+      "question": "¿Sirven las bisagras excéntricas para tapas con caída amortiguada Soft-Close?",
+      "answer": "Sí, pero debes asegurarte de que el diámetro del perno vertical (normalmente 6 mm u 8 mm) y la altura del tetón coincidan con los cartuchos amortiguadores de tu tapa. Muchas tapas Soft-Close de marcas como Roca o Gala usan pernos específicos con muesca de retención; en esos casos, solo puedes usar el disco excéntrico si el juego es compatible con esa muesca."
+    },
+    {
+      "question": "¿Por qué se gira sola la bisagra aunque apriete fuerte el tornillo?",
+      "answer": "Ocurre por dos motivos: falta la arandela de goma EPDM entre el disco metálico y la porcelana, o la superficie de la taza tenía humedad o restos de producto antical al apretar. Limpia y seca bien el esmalte alrededor de los agujeros y sustituye la junta si está cristalizada o plana."
+    },
+    {
+      "question": "¿Qué hago si mi tapa tiene bisagras fijas de plástico sin disco excéntrico?",
+      "answer": "Si las bisagras son pletinas rectangulares fijas o tacos de plástico sin margen de giro, no podrás retrasar la tapa. La solución más económica es comprar un kit universal de bisagras excéntricas en acero inoxidable 304 (12–18 €), comprobando antes que el diámetro de los pernos coincida con los orificios de tu asiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bisagras-universales-acero-inoxidable-wc",
+    "mejores-tacos-tornillos-agujeros-ciegos-inodoro",
+    "como-instalar-tapa-inodoro-agujeros-ciegos-paso-a-paso",
+    "como-quitar-tapa-inodoro-tornillos-oxidados-gripados"
+  ]
+}

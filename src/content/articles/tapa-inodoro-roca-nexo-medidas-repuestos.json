@@ -1,0 +1,233 @@
+{
+  "id": 117,
+  "slug": "tapa-inodoro-roca-nexo-medidas-repuestos",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tapas-roca",
+  "title": "Tapa Inodoro Roca Nexo (A80164A004): Medidas y Mejores Repuestos",
+  "metaDescription": "Guía práctica para comprar la tapa Roca Nexo (contorno frontal cónico, 160 mm entre ejes) en versión original y compatible.",
+  "primaryKeyword": "tapa inodoro roca nexo",
+  "secondaryKeywords": [
+    "asiento roca nexo caida amortiguada",
+    "medidas roca nexo",
+    "tapa wc nexo"
+  ],
+  "searchIntentSummary": "Comparativa comercial en español enfocada en tapa inodoro roca nexo con modelos reales en Amazon.",
+  "amazonBrandsModels": [
+    "Roca Nexo A80164A004",
+    "Roca Nexo A801640004",
+    "Compatible Duroplast Roca Nexo"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Contorno geométrico cónico / trapecio suavizado",
+    "dimensionsCm": "Largo 43.0–44.0 × Ancho 35.5–36.0 cm",
+    "hingeSpacingMm": "160 mm fijos entre centros de orificio",
+    "fixingType": "Fijación superior (taco expansivo) en versión adosada / pasante en estándar",
+    "materialRecommended": "Supralit antibacteriano (original) o Duroplast",
+    "oemReference": "A80164A004 (amortiguada) / A801640004 (normal)",
+    "keyAlert": "El inodoro Roca Nexo se estrecha hacia la parte delantera; una tapa universal ovalada estándar deja las esquinas frontales de la porcelana al descubierto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "9 min de lectura",
+  "wordCount": 1751,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tapa original para el inodoro Roca Nexo es la referencia A80164A004 (con caída amortiguada en Supralit) o A801640004 (caída normal), ambas con distancia entre ejes de 160 mm y un característico contorno frontal ligeramente cónico. Si buscas ahorrar, existen repuestos compatibles fabricados a medida en Duroplast macizo que replican exactamente ese perfil trapecial.",
+  "comparisonTable": {
+    "caption": "Comparativa de repuestos originales y compatibles para Roca Nexo",
+    "headers": [
+      "Modelo / Referencia",
+      "Material",
+      "Caída amortiguada",
+      "Distancia bisagras",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "Roca Nexo Original A80164A004",
+        "Supralit (resina antibacteriana)",
+        "Sí (Soft-Close)",
+        "160 mm exactos",
+        "78–95 €"
+      ],
+      [
+        "Roca Nexo Original A801640004",
+        "Supralit (resina antibacteriana)",
+        "No (caída libre)",
+        "160 mm exactos",
+        "52–65 €"
+      ],
+      [
+        "Compatible a medida Roca Nexo Duroplast",
+        "Duroplast (Urea formaldehído)",
+        "Sí (Soft-Close + Quick Release)",
+        "Regulable 150–170 mm",
+        "39–52 €"
+      ],
+      [
+        "Compatible Polipropileno Económica Nexo",
+        "Polipropileno (PP)",
+        "Sí (en modelos seleccionados)",
+        "Regulable 145–175 mm",
+        "28–36 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roca Nexo Original Caída Amortiguada (Ref. A80164A004)",
+      "badge": "Repuesto Original OEM",
+      "bestFor": "Quienes buscan ajuste milimétrico, máxima durabilidad y acabado idéntico de fábrica",
+      "material": "Supralit antibacteriano",
+      "shapeCompatibility": "Específica Roca Nexo (tanque bajo, suspendido y adosado)",
+      "hingeSpec": "Bisagras acero inox con amortiguación integrada (160 mm)",
+      "priceRange": "78–95 €",
+      "keySpecs": [
+        "Referencia oficial Roca A80164A004 en color blanco",
+        "Resina exclusiva Supralit no porosa y resistente al amarilleo",
+        "Bisagras de acero inoxidable con cierre progresivo silencioso",
+        "Sistema de fijación adaptable a taza con acceso inferior o ciego"
+      ],
+      "pros": [
+        "Enrase perfecto con el perfil cónico de la porcelana Nexo sin escalones",
+        "Material mucho más rígido, higiénico y resistente a arañazos que el plástico común",
+        "Bisagras duraderas que no pierden el frenado tras pocos meses"
+      ],
+      "cons": [
+        "Precio elevado frente a alternativas compatibles de Duroplast",
+        "Los embellecedores originales requieren cuidado al limpiar para no rayar el cromado"
+      ],
+      "analysis": "La referencia A80164A004 es el recambio oficial de Roca para toda la serie Nexo, una colección muy extendida en viviendas construidas desde 2010 en España. Su mayor baza frente a cualquier copia es el Supralit, una resina fenólica formulada por la marca con porosidad casi nula que frena la proliferación bacteriana y evita que la superficie coja tono amarillento con el paso del tiempo. Además, la geometría trasera de la tapa envuelve la zona de los pernos con total exactitud. Si tu prioridad es olvidarte de holguras laterales y mantener el valor estético original del baño, es la compra más segura.",
+      "queryES": "tapa inodoro roca nexo A80164A004 original",
+      "queryUS": "roca nexo toilet seat A80164A004 soft close"
+    },
+    {
+      "name": "Roca Nexo Original Caída Normal (Ref. A801640004)",
+      "badge": "Original Económica",
+      "bestFor": "Baños secundarios, viviendas de alquiler o usuarios que prefieren bisagra clásica sin retención",
+      "material": "Supralit antibacteriano",
+      "shapeCompatibility": "Específica Roca Nexo (160 mm entre ejes)",
+      "hingeSpec": "Bisagras acero inoxidable estándar sin freno hidráulico",
+      "priceRange": "52–65 €",
+      "keySpecs": [
+        "Referencia oficial Roca A801640004 (sustituye a antiguas A801640004)",
+        "Mismo molde y material Supralit que la versión amortiguada",
+        "Bisagra mecánica simple de larga vida útil sin cartuchos de aceite",
+        "Fácil montaje con tornillería inoxidable incluida"
+      ],
+      "pros": [
+        "Ahorra entre 25 y 30 € manteniendo la porcelana y la estética 100 % originales",
+        "No sufre averías en el mecanismo hidráulico de caída lenta",
+        "Peso y rigidez idénticos al modelo superior"
+      ],
+      "cons": [
+        "Golpea contra la taza si se suelta sin acompañar con la mano",
+        "Carece de botón de extracción rápida en algunas tiradas"
+      ],
+      "analysis": "Muchos compradores desconocen que Roca comercializa exactamente el mismo molde de la serie Nexo sin el sistema de caída amortiguada bajo el código A801640004. Comparte el cuerpo en Supralit, las medidas de 43,5 × 35,5 cm y el tacto cálido de cerámica sólida. Al prescindir de los cartuchos de silicona en las bisagras, resulta especialmente recomendable para pisos de alquiler o baños de invitados donde se busca un repuesto indestructible sin pagar el sobrecoste del cierre Soft-Close.",
+      "queryES": "tapa inodoro roca nexo A801640004 caida normal",
+      "queryUS": "roca nexo toilet seat A801640004"
+    },
+    {
+      "name": "Tapa Compatible a Medida para Roca Nexo en Duroplast",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Quienes quieren caída amortiguada y desmontaje rápido a mitad de precio",
+      "material": "Duroplast macizo (Urea formaldehído)",
+      "shapeCompatibility": "Molde específico compatible con Roca Nexo",
+      "hingeSpec": "Acero Inox 304 regulable con sistema Quick-Release y Soft-Close",
+      "priceRange": "39–52 €",
+      "keySpecs": [
+        "Fabricada en Duroplast rígido de alta densidad (2,2 kg aprox.)",
+        "Botón central o doble pulsador para retirar la tapa al limpiar",
+        "Pletinas excéntricas en acero inoxidable adaptables de 150 a 170 mm",
+        "Incluye tacos expansivos para inodoros pegados a pared"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que la A80164A004 con prestaciones muy similares",
+        "Incluye desenganche rápido para higienizar los orificios de fijación",
+        "Tacos expansivos superiores incluidos de serie"
+      ],
+      "cons": [
+        "El tono blanco puede variar un matiz mínimo respecto al blanco Roca",
+        "Los topes inferiores de apoyo pueden ser algo más finos que los originales"
+      ],
+      "analysis": "Si el presupuesto manda pero no quieres renunciar a la caída lenta ni al tacto sólido tipo cerámica, las tapas compatibles moldeadas específicamente para Roca Nexo en Duroplast son la alternativa más equilibrada de Amazon. A diferencia de las tapas universales ovaladas, estas copian el ancho trasero de 35,5 cm y el estrechamiento frontal del vaso Nexo. Incorporan bisagras con Quick-Release en acero 304 y tacos de goma expansivos, por lo que sirven tanto para el Nexo clásico de suelo como para las versiones BTW adosadas a pared o suspendidas.",
+      "queryES": "tapa compatible roca nexo duroplast amortiguada",
+      "queryUS": "roca nexo compatible soft close toilet seat duroplast"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-exactas-y-forma-roca-nexo",
+      "heading": "Medidas exactas y silueta del inodoro Roca Nexo: por qué no vale una tapa ovalada",
+      "paragraphs": [
+        "El modelo Roca Nexo destaca por un diseño arquitectónico de líneas limpias que no es ni puramente redondo ni un cuadrado estricto. Su contorno parte de una parte trasera recta de unos 35,5 cm de ancho y se va estrechando suavemente hacia el frente, formando una silueta ligeramente cónica o en U afilada. Su longitud total desde el centro de los orificios de fijación hasta el borde delantero oscila entre 43,0 y 44,0 cm, mientras que la distancia entre ejes de los dos agujeros es de 160 mm exactos.",
+        "Este detalle geométrico explica por qué tantas compras de tapas universales acaban en devolución. Si montas una tapa universal estándar en forma O, las curvas laterales no coincidirán con el borde cerámico de la taza: quedará un saliente incómodo en la zona media y falta de apoyo en el frontal. Antes de pedir, mide con metro rígido desde la línea imaginaria entre los dos tornillos hasta la punta delantera de la porcelana."
+      ],
+      "bullets": [
+        "Ancho máximo de la taza: 35,5 – 36,0 cm.",
+        "Largo desde los agujeros al frente: 43,0 – 44,0 cm.",
+        "Distancia entre centros de orificios: 160 mm.",
+        "Comprueba si tu taza Nexo es versión suspendida/compacta (adosada a pared) para asegurarte de necesitar fijación superior."
+      ]
+    },
+    {
+      "id": "diferencias-a80164a004-vs-a801640004-vs-compatible",
+      "heading": "Diferencias reales entre la A80164A004, la A801640004 y las copias de Duroplast",
+      "paragraphs": [
+        "Dentro del catálogo oficial de Roca existen dos referencias vigentes para el Nexo: la A80164A004 (con bisagras de caída amortiguada) y la A801640004 (con bisagra de caída normal). Ambas emplean Supralit, un material patentado que reduce la porosidad superficial frente al Duroplast convencional y resiste mejor los limpiadores domésticos sin perder brillo. Visualmente cerradas son idénticas, cambiando únicamente el mecanismo interno de la bisagra.",
+        "Por su parte, las tapas compatibles de gama media-alta fabricadas en Duroplast replican el molde con un margen de tolerancia de apenas 1 o 2 milímetros. La ventaja práctica de muchas compatibles de Amazon frente a la versión original es que integran de serie un botón Quick-Release para sacar la tapa con un clic y limpiar a fondo, además de traer un kit de fijación mixto válido para cualquier versión de la taza Nexo."
+      ],
+      "callout": {
+        "label": "Consejo de Fontanero",
+        "text": "Si tu antigua tapa Roca Nexo tiene las bisagras rotas pero el asiento está perfecto, puedes comprar únicamente el juego de bisagras de repuesto original Roca (ref. AI0002500R para caída normal o AI0002600R para amortiguada) y ahorrar más de 40 €."
+      }
+    },
+    {
+      "id": "instalacion-fijacion-superior-o-inferior",
+      "heading": "Cómo instalar la tapa en un Roca Nexo (versión estándar y versión adosada a pared)",
+      "paragraphs": [
+        "La serie Nexo se vendió tanto en formato de tanque bajo tradicional (con hueco abierto por detrás para meter la mano y apretar las tuercas) como en versión BTW adosada a pared y suspendida, donde los orificios son ciegos y no hay acceso inferior. Si tienes la versión adosada, es obligatorio instalar mediante tacos expansivos de goma o latón desde arriba.",
+        "Para montarla sin que se mueva al sentarse, retira primero los restos de los tacos antiguos —si cayeron dentro de la porcelana ciega no pasa nada, no obstruyen el desagüe— y limpia bien la zona con alcohol. Inserta los nuevos tacos expansivos, presenta las pletinas metálicas ajustándolas a 160 mm y aprieta los tornillos hasta notar firmeza, dejando un ligero juego para centrar la tapa sobre el borde de la taza antes del apriete final."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave para acertar al comprar tu repuesto Roca Nexo",
+    "paragraphs": [
+      "Lo primero que debes confirmar es que tu inodoro sea efectivamente un Roca Nexo y no un Roca Meridian o The Gap, ya que comparten época y estética rectilínea. Para salir de dudas, levanta la tapa de la cisterna y busca el sello de porcelana en el interior o el código grabado en la parte trasera baja de la taza, o mide el ancho frontal: el Nexo se estrecha visiblemente hacia la punta, mientras que The Gap mantiene los laterales casi paralelos.",
+      "En segundo lugar, evalúa el uso del baño. Para el baño principal de uso diario, invertir en la original A80164A004 o en una compatible de Duroplast con Soft-Close evita golpes nocturnos y protege la porcelana frente a fisuras por impacto. Evita las tapas baratas de polipropileno fino (menos de 1,3 kg), porque flexionan al sentarse y acaban descentrando los herrajes en pocos meses.",
+      "Por último, revisa el tipo de fijación incluido en el paquete antes de confirmar la compra. Si tu Nexo está pegado a la pared sin acceso lateral, asegúrate de que el anuncio especifique 'fijación superior' o 'tacos expansivos', ya que algunos lotes antiguos solo traían palomillas roscadas para apretar por debajo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la misma tapa para el Roca Nexo de suelo y el Roca Nexo suspendido?",
+      "answer": "Sí, tanto el inodoro Roca Nexo de tanque bajo, el adosado a pared (BTW) como el suspendido comparten exactamente las mismas dimensiones de vaso y la distancia de 160 mm entre orificios. Lo único que cambia es el tornillo necesario: en los modelos adosados o suspendidos debes usar fijación superior con taco expansivo."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre las referencias A80164A004 y A801640004 de Roca?",
+      "answer": "Ambas son tapas originales Roca Nexo fabricadas en material Supralit blanco. La referencia A80164A004 incorpora bisagras con sistema de caída amortiguada (cierre suave silencioso), mientras que la A801640004 lleva bisagras estándar de caída libre sin retención hidráulica."
+    },
+    {
+      "question": "¿Se pueden comprar solo las bisagras si se ha roto la caída amortiguada del Nexo?",
+      "answer": "Sí. Si el aro y la tapa de Supralit están en buen estado, Roca comercializa kits de bisagras de recambio específicos para la serie Nexo (referencia AI0002600R para caída amortiguada). Sustituirlas lleva unos 10 minutos con un destornillador y una llave Allen pequeña."
+    },
+    {
+      "question": "¿Por qué la tapa compatible tiene algo de holgura lateral tras instalarla?",
+      "answer": "Casi siempre se debe a que el taco expansivo superior no se apretó lo suficiente antes de encajar la tapa, o a que falta la arandela de goma antideslizante bajo la pletina metálica. Saca la tapa, limpia la porcelana para quitar restos de jabón y aprieta los tornillos de las bases con fuerza firme."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tapas-inodoro-roca-originales-compatibles",
+    "tapa-inodoro-roca-victoria-analisis-medidas",
+    "tapa-inodoro-roca-the-gap-square-round-analisis",
+    "como-saber-que-modelo-inodoro-roca-tengo"
+  ]
+}

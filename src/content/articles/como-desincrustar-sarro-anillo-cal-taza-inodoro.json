@@ -1,0 +1,200 @@
+{
+  "id": 108,
+  "slug": "como-desincrustar-sarro-anillo-cal-taza-inodoro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-mantenimiento-bano",
+  "title": "Cómo Desincrustar el Sarro y el Anillo de Cal del WC sin Rayar el Esmalte",
+  "metaDescription": "Método seguro con ácido cítrico y piedra pómez húmeda para dejar la cerámica reluciente el mismo día que estrenas tapa nueva.",
+  "primaryKeyword": "quitar sarro y anillo de cal taza inodoro",
+  "secondaryKeywords": [
+    "quitar cal fondo inodoro",
+    "mancha marron agua dura wc",
+    "piedra pomez raya porcelana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre quitar sarro y anillo de cal taza inodoro orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Piedra Pómez con Mango WC",
+    "Joseph Joseph Flex Escobilla"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Compatible con cualquier taza de porcelana vitrificada",
+    "dimensionsCm": "Limpieza de sifón, línea de flotación y brida superior",
+    "hingeSpacingMm": "N/A (Mantenimiento cerámico)",
+    "fixingType": "Recomendado desmontar la tapa (Quick-Release) antes de limpiar",
+    "materialRecommended": "Ácido cítrico anhidro + Piedra pómez natural húmeda",
+    "oemReference": "N/A (Higiene y desincrustación)",
+    "keyAlert": "Mantén la piedra pómez y la cerámica empapadas en agua en todo momento y nunca la uses sobre la tapa de plástico o Duroplast: rayaría la resina irreversiblemente."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1428,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar el sarro y el anillo marrón de cal de la taza sin dañar el esmalte vítreo, vacía primero parte del agua del sifón, aplica una solución caliente de ácido cítrico (3 cucharadas por litro) durante toda la noche y remata los restos duros frotando suavemente con una piedra pómez específica para WC siempre bien mojada. Desmonta la tapa antes de empezar para evitar que los vapores dañen las bisagras.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos desincrustantes para eliminar sarro y anillo de cal en el inodoro",
+    "headers": [
+      "Método / Producto",
+      "Eficacia en cal vieja",
+      "Riesgo para el esmalte",
+      "Seguridad para la tapa",
+      "Coste aproximado"
+    ],
+    "rows": [
+      [
+        "Ácido cítrico en polvo + agua tibia",
+        "Muy alta (disuelve carbonatos)",
+        "Nulo en porcelana",
+        "Segura (sin vapores tóxicos)",
+        "4–8 € (rinde varios meses)"
+      ],
+      [
+        "Piedra pómez natural húmeda",
+        "Extrema en anillos petrificados",
+        "Muy bajo si se usa empapada",
+        "No usar sobre la tapa nunca",
+        "6–12 € con mango largo"
+      ],
+      [
+        "Vinagre blanco caliente (8-10 %)",
+        "Media (requiere varias horas)",
+        "Nulo en porcelana",
+        "Segura con tapa levantada",
+        "2–3 € por botella"
+      ],
+      [
+        "Salfumán / Ácido clorhídrico",
+        "Alta",
+        "Alto (apaga el brillo vítreo)",
+        "Peligrosa (oxida bisagras inox)",
+        "3–5 € (desaconsejado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Piedra Pómez con Mango para Inodoro",
+      "badge": "Más Eficaz en Anillo Petrificado",
+      "bestFor": "Anillos de cal duros en la línea del agua y manchas marrones de agua dura",
+      "material": "Piedra pómez natural de grano fino con mango ergonómico de PP",
+      "shapeCompatibility": "Apta para porcelana cerámica vitrificada (taza y lavabo)",
+      "hingeSpec": "N/A (herramienta de limpieza con mango de 25-35 cm)",
+      "priceRange": "8–14 €",
+      "keySpecs": [
+        "Más blanda en la escala de Mohs (aprox. 5,5) que el esmalte cerámico (7)",
+        "Mango largo que evita meter la mano en el agua del sifón",
+        "Elimina sarro calcificado y marcas de óxido sin químicos agresivos",
+        "Se desgasta progresivamente adaptándose a la curva de la taza"
+      ],
+      "pros": [
+        "Resultado instantáneo en anillos de cal que llevan años incrustados",
+        "Sin olores fuertes ni vapores irritantes",
+        "Permite limpiar justo al estrenar una tapa de inodoro nueva"
+      ],
+      "cons": [
+        "Se desgasta con el uso y hay que renovarla tras varias limpiezas profundas",
+        "Nunca debe frotarse en seco ni utilizarse sobre tapas, acrílico o metal"
+      ],
+      "analysis": "Cuando la cal lleva meses o años acumulándose en la línea de flotación del sifón, los limpiadores líquidos convencionales resbalan por la pared sin ablandar la costra. Una piedra pómez específica para WC con mango resuelve el problema en cinco minutos gracias a la física básica: la piedra pómez tiene una dureza inferior a la del esmalte vítreo de la porcelana, por lo que desmenuza el carbonato cálcico petrificado sin arañar el brillo cerámico, siempre que trabajes con ambas superficies bien mojadas y sin apretar en exceso.",
+      "queryES": "piedra pomez con mango limpiar inodoro cal",
+      "queryUS": "pumice stone toilet bowl cleaner with handle"
+    },
+    {
+      "name": "Joseph Joseph Flex Escobilla de Silicona",
+      "badge": "Mejor Mantenimiento Preventivo",
+      "bestFor": "Evitar que la cal y los residuos vuelvan a fijarse bajo la brida",
+      "material": "Cabezal flexible de polímero/silicona hidrofóbica + soporte ventilado",
+      "shapeCompatibility": "Especialmente eficaz en tazas Rimless y curvas cerradas",
+      "hingeSpec": "N/A (escobilla sanitaria antigoteo)",
+      "priceRange": "20–28 €",
+      "keySpecs": [
+        "Cabezal en forma de D flexible que llega debajo del borde superior",
+        "Cerdas anchas espaciadas que no retienen suciedad ni gotean",
+        "Material no absorbente mucho más duradero que el nailon clásico",
+        "Diseño compacto ventilado para evitar malos olores"
+      ],
+      "pros": [
+        "Alcanza la zona oculta donde nace el anillo de sarro",
+        "No salpica al introducirla ni gotea al devolverla al soporte",
+        "Muy fácil de enjuagar con la propia descarga de la cisterna"
+      ],
+      "cons": [
+        "Precio superior al de una escobilla convencional",
+        "Al ser de silicona suave, no sirve para rascar sarro ya petrificado (para eso usar piedra pómez antes)"
+      ],
+      "analysis": "Una vez hayas dejado la porcelana como nueva, mantenerla sin sarro depende de limpiar semanalmente debajo del borde por donde cae el agua. Las escobillas tradicionales de cerdas rígidas acumulan humedad y apenas entran en el canal superior. El cabezal plano y flexible de la Joseph Joseph Flex se dobla con facilidad para barrer el interior de la brida y la zona del sifón, impidiendo que la película mineral inicial se convierta en una costra marrón.",
+      "queryES": "Joseph Joseph Flex escobilla wc silicona",
+      "queryUS": "Joseph Joseph Flex toilet brush"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sale-el-anillo-marron-y-sarro",
+      "heading": "Por qué se forma el anillo de cal y por qué parece mancha de suciedad",
+      "paragraphs": [
+        "El cerco marrón o grisáceo que aparece en la línea donde termina el agua del inodoro no es necesariamente falta de higiene, sino una reacción química natural en zonas de agua dura. El agua de la red contiene bicarbonato cálcico y magnesio disueltos; cuando el agua permanece quieta en el sifón, los minerales precipitan y forman una capa porosa y áspera de carbonato cálcico adherida al esmalte.",
+        "Al ser porosa, esa costra blanca inicial atrapa con facilidad partículas de óxido de las tuberías, restos orgánicos y pigmentos, adquiriendo un color marrón oscuro o negruzco imposible de quitar con lejía. De hecho, aplicar lejía sobre el sarro solo lo blanquea superficialmente durante un par de días, pero deja la textura rugosa intacta para que vuelva a ensuciarse enseguida."
+      ]
+    },
+    {
+      "id": "metodo-acido-citrico-noche-sin-vapores",
+      "heading": "Método del ácido cítrico nocturno: cómo disolver la cal del fondo del sifón",
+      "paragraphs": [
+        "Antes de frotar nada, el paso más inteligente es atacar la cal químicamente sin dañar el esmalte ni respirar vapores tóxicos. Para lograr la máxima concentración en el fondo del sifón y en el anillo de flotación, empuja el agua hacia abajo dando dos o tres golpes rápidos con la escobilla o una fregona vieja hasta bajar el nivel del agua al mínimo.",
+        "A continuación, disuelve tres o cuatro cucharadas soperas de ácido cítrico en polvo en un litro de agua caliente (a unos 50-60 °C, sin que hierva para no provocar choque térmico en la porcelana). Vierte la mezcla lentamente por todo el perímetro del anillo y hacia el fondo del sifón. Deja actuar toda la noche (entre 6 y 8 horas) con la tapa retirada o levantada. Por la mañana, gran parte de la costra se habrá desprendido en placas blandas que salen con un simple cepillado."
+      ],
+      "bullets": [
+        "Desmonta primero la tapa si tiene Quick-Release para trabajar cómodo y proteger bisagras.",
+        "Nunca mezcles ácido cítrico ni vinagre con lejía: libera gas cloro peligroso.",
+        "Si no tienes ácido cítrico, usa 500 ml de vinagre de limpieza concentrado al 8-10 %."
+      ]
+    },
+    {
+      "id": "uso-seguro-piedra-pomez-sin-rayar",
+      "heading": "Cómo usar la piedra pómez húmeda sin rayar la porcelana del inodoro",
+      "paragraphs": [
+        "Mucha gente teme usar piedra pómez por miedo a dejar marcas grises permanentes en el sanitario. El secreto está en dos reglas innegociables: comprobar que tu taza es de porcelana vitrificada estándar (no plástico acrílico de caravana ni porcelana con recubrimiento mate delicado) y mantener tanto la piedra como la pared de la taza completamente mojadas durante todo el proceso.",
+        "Sumerge la piedra pómez en el agua del WC durante diez segundos antes de empezar y deslízala con suavidad en pasadas cortas sobre el anillo de cal, sin hacer fuerza excesiva. La propia piedra irá soltando una pasta grisácea fina que actúa como pulimento suave mientras deshace el sarro. En cuanto notes que el tacto bajo la piedra vuelve a ser liso, tira de la cadena para enjuagar y comprueba el resultado."
+      ],
+      "callout": {
+        "label": "Precaución Fundamental",
+        "text": "No apoyes ni frotes jamás la piedra pómez sobre el aro o la tapa del inodoro, ni sobre las placas metálicas de las bisagras: los plásticos (Duroplast, PP, ABS) son mucho más blandos que la piedra y quedarían rayados al instante."
+      }
+    },
+    {
+      "id": "aprovechar-cambio-de-tapa-limpieza-brida",
+      "heading": "El momento ideal para desincrustar: el día que cambias la tapa del WC",
+      "paragraphs": [
+        "No hay mejor ocasión para hacer una desincrustación completa que cuando retiras la tapa vieja del inodoro para instalar una nueva. Con la superficie cerámica totalmente despejada, puedes limpiar las manchas amarillas alrededor de los agujeros traseros de fijación con papel empapado en ácido cítrico, evitando que el nuevo herraje asiente sobre restos de cal irregulares que luego hacen que el asiento baile.",
+        "Una vez que la taza esté limpia, seca y libre de sarro, instala el nuevo asiento y adopta una rutina sencilla: vierte un vaso de vinagre blanco o dos cucharadas de ácido cítrico en el sifón una vez cada tres semanas antes de irte a dormir. Mantendrás la porcelana brillante sin volver a recurrir a abrasivos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La piedra pómez raya realmente la porcelana del inodoro?",
+      "answer": "No raya la porcelana vitrificada tradicional siempre que se utilice empapada en agua y con presión moderada, ya que el esmalte cerámico es más duro que la piedra pómez natural. Sin embargo, sí puede rayar sanitarios acrílicos, plásticos de caravana o acabados cerámicos mate especiales."
+    },
+    {
+      "question": "¿Por qué no funciona la lejía para quitar el anillo marrón del WC?",
+      "answer": "La lejía es un compuesto alcalino diseñado para desinfectar y blanquear materia orgánica, pero no tiene capacidad química para disolver minerales como el carbonato cálcico (sarro). Para deshacer la cal hace falta un agente ácido seguro como el ácido cítrico o el vinagre blanco."
+    },
+    {
+      "question": "¿Es malo echar salfumán o agua fuerte en la taza?",
+      "answer": "Sí, es muy desaconsejable para uso doméstico frecuente. El ácido clorhídrico puede atacar el brillo del esmalte cerámico con el tiempo dejando la superficie más porosa (lo que hace que la cal vuelva antes), además de oxidar las bisagras metálicas de la tapa por sus vapores corrosivos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-medir-taza-inodoro-comprar-tapa-paso-a-paso",
+    "como-quitar-manchas-amarillas-tapa-inodoro-sin-danarla",
+    "por-que-tapa-inodoro-se-vuelve-amarilla-o-morada",
+    "efecto-pluma-aerosol-tirar-cadena-tapa-abierta"
+  ]
+}

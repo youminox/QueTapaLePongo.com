@@ -1,0 +1,197 @@
+{
+  "id": 31,
+  "slug": "que-es-inodoro-curva-francesa-incompatibilidad-tapas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tapas-americanas-latam",
+  "title": "Qué Es un Inodoro de Curva Francesa y Qué Tapas o Bidés Encajan",
+  "metaDescription": "Por qué modelos de una pieza como Kohler San Souci o Rialto rechazan tapas bidé y asientos traseros gruesos, y cómo medir el hueco libre.",
+  "primaryKeyword": "inodoro curva francesa tapa compatible",
+  "secondaryKeywords": [
+    "french curve toilet seat",
+    "inodoro una pieza tapa bide",
+    "espacio tanque y tornillos"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre inodoro curva francesa tapa compatible orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Kohler San Souci Replacement Seat",
+    "Kohler Cachet K-4636-0"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "One-Piece Curva Francesa (Elongated o Round)",
+    "dimensionsCm": "Espacio trasero limitado (< 3.8 cm planos tras pernos)",
+    "hingeSpacingMm": "140 mm (5.5 pulgadas estándar americano)",
+    "fixingType": "Fijación superior Quick-Attach obligatoria (taza cerrada)",
+    "materialRecommended": "Polipropileno perfil bajo / Termoplástico específico",
+    "oemReference": "Kohler K-4713-0 (French Curve) / K-4636-0",
+    "keyAlert": "La rampa curva ascendente hacia el tanque choca con casi todos los bidés electrónicos estándar y con tapas de bisagra trasera gruesa."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1349,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un inodoro de curva francesa (French Curve) es un sanitario de una sola pieza donde la porcelana trasera sube en una rampa cóncava pronunciada justo detrás de los orificios del asiento. Este diseño impide instalar casi cualquier tapa bidé electrónica o asiento con bisagra trasera gruesa, exigiendo modelos específicos de perfil bajo y fijación superior.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de asientos y bidés en inodoros de curva francesa (una pieza)",
+    "headers": [
+      "Modelo de inodoro",
+      "Tipo de curva trasera",
+      "¿Admite bidé eléctrico estándar?",
+      "Asiento recomendado"
+    ],
+    "rows": [
+      [
+        "Kohler San Souci (K-4007)",
+        "Curva francesa pronunciada",
+        "No (choca módulo trasero)",
+        "Kohler French Curve K-4713-0 / K-4636-0 según lote"
+      ],
+      [
+        "Kohler Rialto (K-3386)",
+        "Curva francesa compacta (Round)",
+        "No (espacio < 3.5 cm)",
+        "Kohler Brevia / French Curve Round"
+      ],
+      [
+        "Kohler Santa Rosa (K-3810)",
+        "Transición suave de una pieza",
+        "Solo bidés ultracompactos con adaptador",
+        "Kohler Cachet K-4636-0 (Elongated)"
+      ],
+      [
+        "Toto Ultramax (MS854114S)",
+        "Una pieza con repisa plana",
+        "Sí (admite Toto Washlet)",
+        "Toto SoftClose SS114 / Washlet"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kohler French Curve Toilet Seat K-4713-0",
+      "badge": "Diseño Específico Curva Francesa",
+      "bestFor": "Inodoros de una pieza Kohler San Souci, Rialto o similares con rampa cóncava pegada a los pernos",
+      "material": "Polipropileno moldeado de perfil bajo",
+      "shapeCompatibility": "Elongated 18.5\" con recorte trasero adaptado a curva francesa",
+      "hingeSpec": "Quick-Attach instalación superior y Quiet-Close",
+      "priceRange": "$45–$65 / 50–70 €",
+      "keySpecs": [
+        "Parte trasera contorneada para no golpear la rampa de tanques de una pieza",
+        "Fijación superior mediante anclajes de expansión (no requiere acceso por debajo)",
+        "Cierre amortiguado Quiet-Close integrado",
+        "Intereje estándar de 5.5 pulgadas (140 mm)",
+        "Topes Grip-Tight para estabilizar el aro sobre porcelana curva"
+      ],
+      "pros": [
+        "Permite que la tapa permanezca abierta sin caerse hacia delante por choque con el tanque",
+        "Instalación limpia desde arriba en inodoros carenados sin acceso inferior",
+        "Acabado estético continuo que respeta la línea baja del sanitario"
+      ],
+      "cons": [
+        "Precio superior al de un asiento estándar de dos piezas",
+        "No añade función de bidé ni es compatible con tazas Round cortas"
+      ],
+      "analysis": "El Kohler K-4713-0 (junto con sus variantes OEM para San Souci) existe por una razón puramente geométrica: en los inodoros de curva francesa, la pared del tanque comienza a subir apenas 2.5 a 3.5 cm detrás de los agujeros de fijación. Un asiento convencional tiene una bisagra recta que tropieza con esa pendiente, impidiendo que la tapa abra a más de 80 grados y provocando que se cierre sola. Este modelo retrasa y bisela el eje de giro para librar la cerámica sin rozar.",
+      "queryES": "Kohler K-4713-0 asiento curva francesa",
+      "queryUS": "Kohler K-4713-0 French Curve Toilet Seat"
+    },
+    {
+      "name": "Kohler Cachet K-4636-0",
+      "badge": "Alternativa en Modelos Recientes",
+      "bestFor": "Sanitarios de una pieza con curva suave (como Santa Rosa o generaciones nuevas de San Souci) con al menos 4 cm libres",
+      "material": "Polipropileno de alta resistencia",
+      "shapeCompatibility": "Elongated 18.5\" (47 cm), intereje 5.5\" (140 mm)",
+      "hingeSpec": "Quick-Attach fijación superior con Quiet-Close y Quick-Release",
+      "priceRange": "$38–$55 / 42–58 €",
+      "keySpecs": [
+        "Bisagras compactas de perfil bajo con fijación superior",
+        "Desmontaje rápido Quick-Release para limpieza",
+        "Topes Grip-Tight antideslizantes",
+        "Requiere un mínimo de 3.8 a 4.0 cm libres detrás de los pernos",
+        "Cierre lento silencioso"
+      ],
+      "pros": [
+        "Mucho más económico y fácil de conseguir que los repuestos de curva francesa puros",
+        "Fijación superior válida para tazas cerradas de una pieza",
+        "Excelente estabilidad lateral"
+      ],
+      "cons": [
+        "En modelos antiguos de Kohler Rialto o San Souci muy cerrados puede rozar al abrir la tapa",
+        "No sirve para inodoros Round de 16.5 pulgadas"
+      ],
+      "analysis": "Muchos usuarios de inodoros de una pieza descubren que, si su modelo tiene una transición ligeramente más suave (como el Kohler Santa Rosa o versiones actualizadas del San Souci), el Kohler Cachet K-4636-0 encaja gracias a que sus bisagras son más estrechas que las de marcas como Bemis o madera moldeada. Antes de comprarlo, es imprescindible medir el hueco libre desde el centro de los pernos hasta el inicio de la curva ascendente del tanque.",
+      "queryES": "Kohler Cachet K-4636-0 asiento inodoro",
+      "queryUS": "Kohler K-4636-0 Cachet Elongated Toilet Seat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-un-inodoro-de-curva-francesa",
+      "heading": "Qué es exactamente un inodoro de curva francesa (French Curve)",
+      "paragraphs": [
+        "El término 'curva francesa' describe una familia de inodoros de una sola pieza (one-piece) de perfil bajo muy populares en Estados Unidos, México y residencias de gama media-alta en Latinoamérica. A diferencia de los sanitarios de dos piezas —donde el tanque se atornilla sobre una plataforma horizontal plana detrás de la taza—, en un inodoro de curva francesa la porcelana forma una sola escultura continua.",
+        "Visualmente, si miras el inodoro de perfil, verás que justo detrás de los tornillos del asiento la cerámica no sigue plana, sino que describe una rampa cóncava ascendente hacia la tapa de la cisterna. Modelos icónicos como el Kohler San Souci, el Kohler Rialto o ciertas líneas antiguas de American Standard presentan esta arquitectura estética que facilita la limpieza exterior, pero complica enormemente la elección de la tapa."
+      ],
+      "bullets": [
+        "Construcción monolítica de una sola pieza sin juntas entre taza y tanque.",
+        "Perfil bajo: el tanque suele ser más bajo y ancho que en un dos piezas.",
+        "Orificios frecuentemente ciegos (sin acceso por debajo para poner tuercas)."
+      ]
+    },
+    {
+      "id": "por-que-rechazan-tapas-bide-y-asientos-gruesos",
+      "heading": "Por qué rechazan tapas bidé electrónicas y asientos traseros gruesos",
+      "paragraphs": [
+        "La razón por la que un bidé electrónico (como un Toto Washlet o un Bio Bidet) no encaja en un inodoro de curva francesa es la falta de plataforma plana trasera. Las tapas bidé alojan en su parte posterior la resistencia de agua caliente, la bomba de presión y las válvulas, lo que genera un bloque de entre 7 y 11 cm de grosor que necesita apoyarse sobre cerámica plana detrás de los pernos.",
+        "Al intentar montar ese bloque sobre la rampa cóncava de un San Souci o Rialto, la parte trasera del bidé choca contra la pared ascendente del tanque antes de que los pernos lleguen a los agujeros. El resultado es un bidé desplazado hacia adelante que sobresale del borde frontal, o directamente imposible de atornillar."
+      ],
+      "callout": {
+        "label": "Dato Clave para Bidés",
+        "text": "Si quieres instalar un bidé electrónico en un inodoro de curva francesa, necesitas al menos 4.5 cm (1.75 pulgadas) de superficie plana desde el centro de los agujeros hasta donde empieza a subir la curva del tanque."
+      }
+    },
+    {
+      "id": "como-medir-el-hueco-libre-trasero",
+      "heading": "Cómo medir el hueco libre (clearance) antes de comprar tu repuesto",
+      "paragraphs": [
+        "Para no devolver el asiento por choque con el tanque, toma una regla rígida o una tarjeta de crédito y apóyala plana detrás de los dos agujeros de fijación. Mide la distancia en línea recta desde el centro de los orificios hasta el punto exacto donde la regla empieza a despegarse hacia arriba por culpa de la curva cerámica.",
+        "Si tienes menos de 3.8 cm (1.5 pulgadas) de zona plana, descarta por completo los asientos de madera moldeada, las tapas envolventes gruesas y los bidés eléctricos convencionales. En ese escenario debes buscar un asiento de perfil bajo específico para curva francesa (como el Kohler K-4713-0) o un accesorio de bidé ultrafino tipo placa metálica bajo bisagra si la llave de paso lo permite."
+      ]
+    },
+    {
+      "id": "fijacion-superior-en-tazas-de-una-pieza",
+      "heading": "El segundo requisito obligatorio: fijación superior (Quick-Attach)",
+      "paragraphs": [
+        "Además de la curva trasera, muchos sanitarios de curva francesa tienen el cuerpo lateral completamente carenado hasta el suelo o sin huecos traseros para meter la mano. Si compras un asiento barato con pernos pasantes largos y tuerca inferior tradicional, te resultará físicamente imposible enroscar la tuerca por debajo.",
+        "Asegúrate siempre de que la caja del asiento especifique montaje superior (Top-Mount o Quick-Attach). Este sistema utiliza unos tacos expansivos de goma con rosca metálica interna que se introducen desde arriba en los orificios de 14 mm y se expanden al apretar el tornillo con un destornillador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Existe algún bidé electrónico compatible con un inodoro de curva francesa?",
+      "answer": "Muy pocos, y depende de lo cerrada que sea la curva. Modelos como el Kohler San Souci de última generación tienen algo más de margen que un Rialto antiguo, permitiendo en ocasiones bidés de perfil delgado o el asiento bidé específico Kohler Puretide manual. En curvas muy cerradas, los bidés eléctricos estándar no caben."
+    },
+    {
+      "question": "¿Cómo sé si mi inodoro es de curva francesa mirando solo el tanque?",
+      "answer": "Fíjate en la unión entre la taza y la cisterna: si no existe una línea o junta horizontal donde se atornilla el tanque (es una sola pieza cerámica) y la porcelana detrás de los pernos sube inclinada formando una 'L' redondeada hacia arriba en lugar de una repisa plana, tienes un inodoro de curva francesa."
+    },
+    {
+      "question": "¿Qué pasa si instalo un asiento normal de madera en un San Souci?",
+      "answer": "Dos problemas inmediatos: primero, las bisagras de los asientos de madera suelen ser gruesas y chocarán contra la rampa trasera, impidiendo que la tapa se quede levantada por sí sola. Segundo, la mayoría de asientos de madera usan tuerca inferior STA-TITE, imposible de apretar si tu taza es cerrada por debajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-asientos-inodoro-estandar-americano-slow-close",
+    "kohler-cachet-k4636-analisis-opiniones",
+    "toto-softclose-ss114-analisis-medidas",
+    "diferencia-inodoro-round-y-elongated-como-medir"
+  ]
+}

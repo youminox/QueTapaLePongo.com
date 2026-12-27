@@ -1,0 +1,196 @@
+{
+  "id": 177,
+  "slug": "como-llevar-enchufe-inodoro-sin-obra-mayor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tapas-bide-inteligentes",
+  "title": "Cómo Llevar una Toma Eléctrica Segura junto al Inodoro sin Obra Mayor",
+  "metaDescription": "Opciones limpias y legales (canaleta estanca desde el lavabo, derivación desde caja de registro) para alimentar un Washlet sin picar azulejos.",
+  "primaryKeyword": "poner enchufe cerca inodoro sin obra",
+  "secondaryKeywords": [
+    "instalar enchufe wc sin picar pared",
+    "alargador para bide es seguro",
+    "preinstalacion smart toilet"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre poner enchufe cerca inodoro sin obra orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "TOTO Washlet K300",
+    "Brondell Swash SE400"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Preinstalación eléctrica para tapas bidé electrónicas (Washlet / Smart Seat)",
+    "dimensionsCm": "Distancia mínima normativa: ≥ 60 cm de la ducha o bañera (Volumen 3)",
+    "hingeSpacingMm": "Cable de alimentación habitual del bidé: 1.2 a 1.5 metros (lado izquierdo)",
+    "fixingType": "Base de enchufe de superficie IP44 / IP55 con toma de tierra y diferencial 30 mA",
+    "materialRecommended": "Canaleta PVC blanca adhesiva o cable manguera 3×2.5 mm²",
+    "oemReference": "Normativa REBT ITC-BT-27 (España) / NEC GFCI (América)",
+    "keyAlert": "Nunca conectes un bidé eléctrico de 1.200–1.600 W mediante un ladrón múltiple ni con un alargador apoyado en el suelo húmedo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1508,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La forma más limpia, segura y conforme a reglamento de alimentar un inodoro japonés sin picar azulejos es derivar una línea de 2.5 mm² con toma de tierra desde la caja de registro del baño o desde el enchufe del lavabo mediante una microcanaleta adhesiva de PVC por el rodapié, rematando junto al WC con una base de superficie estanca IP44/IP55 protegida por diferencial de 30 mA.",
+  "comparisonTable": {
+    "caption": "Opciones de alimentación eléctrica para bidé electrónico sin hacer rozas",
+    "headers": [
+      "Método de Instalación",
+      "Seguridad Eléctrica",
+      "Estética / Obra",
+      "Coste Orientativo"
+    ],
+    "rows": [
+      [
+        "Canaleta PVC por rodapié desde caja/lavabo + base IP44",
+        "Muy alta (circuito protegido 16 A + tierra)",
+        "Limpia, sin picar azulejo ni polvo",
+        "35–75 € (bricolaje) / 120 € electricista"
+      ],
+      [
+        "Pasamuros desde habitación contigua",
+        "Muy alta (toma directa empotrada)",
+        "Casi invisible, solo 1 taladro en tabique",
+        "60–140 €"
+      ],
+      [
+        "Alargador con protección diferencial portátil (PRCD)",
+        "Media-Alta (solo solución provisional)",
+        "Cable visible hasta el lavabo",
+        "25–40 €"
+      ],
+      [
+        "Regleta múltiple o alargador fino en el suelo",
+        "Nula (riesgo de electrocución y sobrecarga)",
+        "Peligrosa y fuera de normativa",
+        "No recomendada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOTO Washlet K300 Bidé Electrónico",
+      "badge": "Referencia Smart Seat 1.400 W",
+      "bestFor": "Usuarios que planifican una toma estanca junto al inodoro para lavado con agua caliente instantánea",
+      "material": "Polipropileno antibacteriano de alta densidad",
+      "shapeCompatibility": "Elongated americano (18.5\") / Verificar versión voltaje 230 V en Europa",
+      "hingeSpec": "Placa de anclaje rápido + latiguillo T + cable de red de 1.2 metros",
+      "priceRange": "580–690 $ / 650–780 €",
+      "keySpecs": [
+        "Potencia máxima instantánea de ~1.400 W al calentar agua al instante",
+        "Cable de alimentación de 1.2 metros con salida por el lateral izquierdo (visto de frente)",
+        "Requiere toma con puesta a tierra real y protección diferencial de 30 mA",
+        "Sistema de autolimpieza EWATER+ antes y después de cada uso"
+      ],
+      "pros": [
+        "Agua caliente ilimitada sin depósito térmico voluminoso",
+        "Consumo en reposo muy bajo gracias al modo ahorro energético"
+      ],
+      "cons": [
+        "El pico de 1.400 W exige cable de sección 2.5 mm² y no tolera regletas baratas",
+        "El cable de 1.2 m obliga a colocar el enchufe cerca del lateral izquierdo del WC"
+      ],
+      "analysis": "El TOTO Washlet K300 ilustra exactamente por qué la preinstalación eléctrica importa tanto como la toma de agua. Al incorporar calentador instantáneo cerámico en lugar de depósito, su demanda puntual alcanza los 1.400 W (unos 6 A en red europea de 230 V o 12 A en red americana de 120 V). Su cable mide 1.2 metros y sale por el lado izquierdo mirando el inodoro de frente, por lo que situar la base de superficie IP44 en ese mismo flanco y a unos 30–40 cm del suelo evita tensiones, cables colgantes o la tentación de usar ladrones inseguros.",
+      "queryES": "TOTO Washlet K300 bide electronico",
+      "queryUS": "TOTO Washlet K300 electronic bidet"
+    },
+    {
+      "name": "Brondell Swash SE400 Asiento Bidé Eléctrico",
+      "badge": "Alternativa 660 W Bajo Pico",
+      "bestFor": "Baños con instalación eléctrica compartida con el enchufe del lavabo",
+      "material": "Polipropileno sólido antibacteriano",
+      "shapeCompatibility": "Disponible en Round y Elongated con placa ajustable",
+      "hingeSpec": "Fijación superior rápida con placa deslizante y cable de 1.2 m",
+      "priceRange": "320–390 $ / 360–440 €",
+      "keySpecs": [
+        "Depósito térmico integrado con consumo máximo moderado (~660 W)",
+        "Boquilla de acero inoxidable autolimpiable y luz nocturna LED",
+        "Secador de aire templado y asiento calefactado regulable",
+        "Control lateral intuitivo sin necesidad de mando en la pared"
+      ],
+      "pros": [
+        "Menor demanda de potencia instantánea, ideal para derivaciones desde el lavabo",
+        "Disponible en versión corta Round para inodoros más compactos"
+      ],
+      "cons": [
+        "El agua caliente continua dura unos 45 segundos antes de enfriarse",
+        "Sigue requiriendo toma de tierra y protección diferencial obligatoria"
+      ],
+      "analysis": "Para viviendas antiguas donde el circuito de enchufes del baño comparte línea con otros puntos de fuerza, el Brondell Swash SE400 resulta más amable con la instalación al limitar su potencia máxima alrededor de los 660 W gracias a su pequeño depósito térmico. Aun así, no debe enchufarse nunca en una regleta tirada por el suelo. Su cable de alimentación estándar permite llegar con holgura a una toma de superficie instalada junto a la llave de escuadra del inodoro.",
+      "queryES": "Brondell Swash SE400 bide electronico",
+      "queryUS": "Brondell Swash SE400 bidet seat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-zonas-seguridad-bano",
+      "heading": "Qué exige la normativa eléctrica en el baño (REBT ITC-BT-27 y GFCI)",
+      "paragraphs": [
+        "Antes de tirar un solo metro de cable, conviene entender las zonas de seguridad de un cuarto de baño. En España, la instrucción ITC-BT-27 del Reglamento Electrotécnico de Baja Tensión prohíbe instalar bases de enchufe dentro de los volúmenes 0, 1 y 2 (es decir, el interior de la bañera o plato de ducha y la franja de 60 centímetros horizontales que los rodea). El inodoro suele quedar fuera de ese perímetro, en el volumen 3, donde sí está permitido colocar un enchufe siempre que el circuito esté protegido por un interruptor diferencial de alta sensibilidad (30 mA) y cuente con conductor de tierra verde-amarillo.",
+        "En países de América (bajo norma NEC), el requisito equivalente exige que la toma disponga de protección GFCI (Ground Fault Circuit Interrupter) integrada en el propio enchufe o en el cuadro eléctrico. En ambos casos, instalar una base de superficie con tapa abatible y grado de estanqueidad IP44 o IP55 protege frente a salpicaduras accidentales durante la limpieza del sanitario o condensación por vapor de ducha."
+      ],
+      "callout": {
+        "label": "Seguridad Crítica",
+        "text": "Comprueba que la toma del baño tenga cable de tierra real. En edificios anteriores a 1980, muchos enchufes de lavabo solo tienen dos hilos (fase y neutro) y no son seguros para un bidé eléctrico."
+      }
+    },
+    {
+      "id": "opcion-1-canaleta-estanca-desde-lavabo",
+      "heading": "Opción 1: Derivación limpia con microcanaleta adhesiva desde el lavabo",
+      "paragraphs": [
+        "Es la solución favorita de los instaladores cuando el lavabo está en la misma pared o en la pared adyacente al inodoro. Consiste en sacar una derivación desde la caja del enchufe existente del lavabo (siempre usando cable de 2.5 mm² en tres colores: azul, marrón/negro y amarillo-verde) y conducirla por encima del zócalo o rodapié mediante una canaleta blanca autoadhesiva de PVC de 16×10 mm.",
+        "Para lograr un acabado discreto sobre el azulejo, sella los encuentros de la canaleta con un cordón fino de silicona blanca neutra y fija al final una base de enchufe estanca IP44/IP55 con tornillos y tacos para cerámica (usando broca de widia o diamante sin percusión para no rajar el esmalte). Sitúa la caja a unos 35 cm del suelo y en el lateral izquierdo del inodoro si tu bidé tiene la salida de cable en ese lado."
+      ],
+      "bullets": [
+        "Corta siempre el magnetotérmico general en el cuadro eléctrico antes de abrir el mecanismo del lavabo.",
+        "Utiliza regletas de conexión rápida tipo Wago 221 dentro de la caja del lavabo para derivar de forma segura."
+      ]
+    },
+    {
+      "id": "opcion-2-pasamuros-habitacion-contigua",
+      "heading": "Opción 2: Toma pasamuros desde el dormitorio o pasillo contiguo",
+      "paragraphs": [
+        "Si la pared trasera o lateral del inodoro linda con un dormitorio, un pasillo o la cocina, puedes evitar por completo ver canaletas sobre los azulejos del baño. Basta con localizar un enchufe de fuerza en esa habitación contigua, perforar el tabique con una broca larga de 14–16 mm justo detrás de la posición deseada junto al WC y pasar una manguera eléctrica de 3×2.5 mm².",
+        "En el lado del baño se atornilla directamente la base estanca IP44 cubriendo el orificio de entrada por la parte posterior de la propia caja, de modo que no queda ni un centímetro de cable ni de canaleta a la vista. Si el circuito del dormitorio no comparte diferencial con el baño, verifica en el cuadro que también disponga de protección de 30 mA."
+      ]
+    },
+    {
+      "id": "por-que-no-usar-alargadores-ni-regletas",
+      "heading": "El peligro real de los alargadores convencionales y ladrones múltiples",
+      "paragraphs": [
+        "Colocar una regleta blanca de ordenador en el suelo junto al inodoro o tirar un alargador fino de 0.75 mm² desde el espejo del lavabo es la causa más frecuente de cortocircuitos en instalaciones improvisadas de bidés. Al fregar el suelo o ante una pequeña fuga del latiguillo de agua, el agua penetra en las tomas múltiples generando derivaciones peligrosas.",
+        "Además, los bidés con calentamiento instantáneo superan con facilidad los 1.200–1.500 W. Un cable alargador fino se recalienta y puede fundir el enchufe. Si necesitas una solución temporal durante unos días mientras viene el electricista, utiliza exclusivamente un cable grueso de goma (H07RN-F 3G1.5 o 3G2.5) con clavija estanca y diferencial portátil PRCD integrado, manteniéndolo elevado del suelo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede enchufar un bidé eléctrico al circuito de iluminación del espejo del baño?",
+      "answer": "No es recomendable ni cumple la normativa. El circuito de alumbrado suele usar cable fino de 1.5 mm² protegido con magnetotérmico de 10 A y a menudo carece de toma de tierra en la caja del espejo. Un bidé instantáneo de 1.400 W debe conectarse a un circuito de tomas de fuerza de 2.5 mm² y 16 A."
+    },
+    {
+      "question": "¿A qué altura y en qué lado debo poner el enchufe junto al inodoro?",
+      "answer": "La posición estándar más cómoda está entre 30 y 40 cm del suelo y a unos 15–20 cm del lateral izquierdo de la taza (mirando el inodoro de frente), ya que la inmensa mayoría de tapas bidé como TOTO Washlet o Brondell sacan su cable de 1.2 metros por el lado izquierdo."
+    },
+    {
+      "question": "¿Qué grado de protección IP necesita un enchufe instalado al lado del WC?",
+      "answer": "Debe tener como mínimo grado IP44 (protegido contra salpicaduras de agua desde cualquier dirección y con tapa protectora). Si está muy cerca del área de ducha o en un baño muy pequeño con mucha condensación, conviene optar por una base IP55."
+    },
+    {
+      "question": "¿Qué pasa si compro un TOTO Washlet en Amazon Estados Unidos para usarlo en España?",
+      "answer": "Los modelos vendidos para EE. UU., México o Perú funcionan a 110–120 V y 60 Hz. En España y la mayoría de países europeos la red es de 230 V y 50 Hz, por lo que enchufarlo directamente quemaría la placa electrónica. Para Europa debes comprar específicamente la versión 220–240 V."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tapas-wc-bide-electronico-smart-seat",
+    "mejores-bides-acoplables-sin-electricidad",
+    "toto-washlet-c5-analisis-compatibilidad",
+    "bio-bidet-bliss-bb2000-analisis-opiniones"
+  ]
+}

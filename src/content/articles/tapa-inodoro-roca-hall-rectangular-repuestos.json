@@ -1,0 +1,237 @@
+{
+  "id": 77,
+  "slug": "tapa-inodoro-roca-hall-rectangular-repuestos",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tapas-roca",
+  "title": "Tapa Inodoro Roca Hall: Referencia A801622004 y Compatibles",
+  "metaDescription": "Análisis de la tapa rectangular angulosa Roca Hall (42 × 35.5 cm): original Supralit Soft-Close frente a compatibles en Duroplast.",
+  "primaryKeyword": "tapa inodoro roca hall",
+  "secondaryKeywords": [
+    "asiento roca hall caida amortiguada",
+    "medidas inodoro roca hall",
+    "recambio tapa hall"
+  ],
+  "searchIntentSummary": "Comparativa comercial en español enfocada en tapa inodoro roca hall con modelos reales en Amazon.",
+  "amazonBrandsModels": [
+    "Roca Hall A801622004",
+    "Roca Hall A801620004",
+    "Compatible Duroplast Roca Hall"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Rectangular angulosa con esquinas biseladas (serie Roca Hall)",
+    "dimensionsCm": "Largo 41.5–42.0 × Ancho 35.5 cm (tapa muy compacta)",
+    "hingeSpacingMm": "155–160 mm (fijación superior específica)",
+    "fixingType": "Fijación superior en acero inoxidable (agujeros ciegos en taza Hall)",
+    "materialRecommended": "Supralit original Roca o Duroplast de alta densidad",
+    "oemReference": "A801622004 (caída amortiguada) / A801620004 (caída normal)",
+    "keyAlert": "No confundas Roca Hall con Roca The Gap Square: la Hall es más corta (42 cm frente a 44 cm) y tiene el frente plano con esquinas más marcadas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1598,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El recambio original para el inodoro rectangular compacto Roca Hall es la referencia A801622004 (Supralit con caída amortiguada) o la A801620004 (cierre normal), ambas de 42 × 35,5 cm y distancia entre bisagras de 155–160 mm. Si buscas ahorrar, existen tapas compatibles en Duroplast a medida, pero evita modelos universales ovalados porque sobresalen por las esquinas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de repuestos originales y compatibles para Roca Hall",
+    "headers": [
+      "Modelo / Referencia",
+      "Material",
+      "Cierre amortiguado",
+      "Medidas aprox.",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Roca Hall Original A801622004",
+        "Supralit antibacteriano",
+        "Sí (Soft-Close)",
+        "42.0 × 35.5 cm",
+        "85–115 €"
+      ],
+      [
+        "Roca Hall Original A801620004",
+        "Supralit antibacteriano",
+        "No (caída libre)",
+        "42.0 × 35.5 cm",
+        "60–80 €"
+      ],
+      [
+        "Tapa Compatible Duroplast Roca Hall",
+        "Duroplast termoendurecible",
+        "Sí (Soft-Close + Quick-Release)",
+        "41.8 × 35.5 cm",
+        "45–65 €"
+      ],
+      [
+        "Tapa Compatible MDF Lacado Hall",
+        "Madera MDF prensada",
+        "Opcional según fabricante",
+        "42.0 × 35.5 cm",
+        "32–45 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roca Hall Original A801622004 (Supralit Soft-Close)",
+      "badge": "Repuesto Original Recomendado",
+      "bestFor": "Propietarios de inodoro Roca Hall que buscan ajuste milimétrico, silencio y máxima durabilidad",
+      "material": "Supralit (resina termoendurecible antibacteriana de porosidad mínima)",
+      "shapeCompatibility": "100 % específica para toda la serie Roca Hall (suspendido, tanque bajo y compacto)",
+      "hingeSpec": "Bisagras originales de acero inoxidable con fijación superior y caída amortiguada",
+      "priceRange": "85–115 €",
+      "keySpecs": [
+        "Referencia oficial Roca A801622004 en color blanco",
+        "Geometría exacta de 42 × 35,5 cm con bordes rectos biselados",
+        "Amortiguadores hidráulicos suaves integrados en las bisagras",
+        "Superficie antibacteriana no porosa resistente al amarilleamiento"
+      ],
+      "pros": [
+        "Encaje perfecto sin escalones ni holguras sobre la porcelana Hall",
+        "El material Supralit mantiene el brillo blanco original durante más de una década",
+        "Incluye juego completo de tacos y tornillos de fijación superior"
+      ],
+      "cons": [
+        "Precio elevado frente a tapas universales o compatibles",
+        "Los amortiguadores pueden perder retención tras 6–8 años de uso intensivo (hay recambio de bisagras)"
+      ],
+      "analysis": "La referencia A801622004 es la apuesta segura para un sanitario tan particular como el Roca Hall. Al tratarse de un inodoro de fondo muy reducido (apenas 50–52 cm de taza total en versión compacta) y aristas cuadradas muy marcadas, cualquier desviación de medio centímetro se nota al tacto al sentarse. Su fabricación en Supralit ofrece un acabado vítreo superior y un cierre silencioso que evita golpes secos sobre la cerámica rectangular.",
+      "queryES": "Roca Hall A801622004 tapa inodoro",
+      "queryUS": "Roca Hall toilet seat A801622004"
+    },
+    {
+      "name": "Roca Hall Original A801620004 (Caída Normal)",
+      "badge": "Original Más Económica",
+      "bestFor": "Pisos de alquiler o baños secundarios que quieren recambio oficial Roca sin pagar por el Soft-Close",
+      "material": "Supralit antibacteriano",
+      "shapeCompatibility": "Serie Roca Hall completa (misma plantilla que la A801622004)",
+      "hingeSpec": "Bisagras de acero inoxidable de giro convencional sin retenedor",
+      "priceRange": "60–80 €",
+      "keySpecs": [
+        "Misma calidad cerámica y antibacteriana de Supralit que la versión amortiguada",
+        "Sin cartuchos hidráulicos que puedan desgastarse con el tiempo",
+        "Distancia entre anclajes de 155–160 mm con fijación superior",
+        "Peso ligero y montaje rápido en 10 minutos"
+      ],
+      "pros": [
+        "Ahorro de entre 25 y 35 € frente al modelo con caída amortiguada",
+        "Bisagras mecánicamente más simples y longevas en pisos de alquiler"
+      ],
+      "cons": [
+        "Golpea la porcelana si se suelta la tapa sin acompañar con la mano",
+        "No incluye función de extracción rápida en todas las tiradas"
+      ],
+      "analysis": "Si buscas la estética exacta de Roca y la higiene del Supralit pero no necesitas el freno hidráulico, la referencia A801620004 comparte exactamente el mismo molde y material que su hermana mayor. Resulta especialmente recomendable en viviendas en alquiler o baños infantiles donde los niños tienden a empujar hacia abajo las tapas Soft-Close forzando los retenedores.",
+      "queryES": "Roca Hall A801620004 tapa WC",
+      "queryUS": "Roca Hall standard toilet seat A801620004"
+    },
+    {
+      "name": "Tapa Compatible Roca Hall en Duroplast (Soft-Close + Quick-Release)",
+      "badge": "Mejor Alternativa Compatible",
+      "bestFor": "Quienes buscan caída amortiguada y extracción rápida en Duroplast a menor precio",
+      "material": "Duroplast termoendurecible de alta densidad",
+      "shapeCompatibility": "Cortada específicamente para plantilla Roca Hall (41.8–42.2 × 35.5 cm)",
+      "hingeSpec": "Acero Inox 304 regulable con fijación superior y botón de desmontaje rápido",
+      "priceRange": "45–65 €",
+      "keySpecs": [
+        "Fabricada en Duroplast rígido (evita el tacto hueco del polipropileno)",
+        "Incluye sistema Quick-Release para limpiar bajo las bisagras fácilmente",
+        "Caída amortiguada silenciosa en aro y tapa",
+        "Tacos expansivos superiores incluidos para tazas ciegas"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que la original amortiguada manteniendo material termoendurecible",
+        "El desmontaje rápido facilita la higiene semanal mucho mejor que herrajes fijos"
+      ],
+      "cons": [
+        "El blanco puede variar medio tono respecto al blanco porcelana de Roca según lote",
+        "Los embellecedores plásticos de las pletinas son algo menos robustos que los OEM"
+      ],
+      "analysis": "Para quienes consideran excesivo superar los 90 euros en un recambio, una tapa compatible dedicada en Duroplast ofrece un compromiso muy sólido. A diferencia de las tapas universales cuadradas genéricas —que suelen medir 44 o 45 cm de largo y quedan colgando por delante de la taza Hall—, las versiones dedicadas respetan los 42 cm de longitud y los 35,5 cm de ancho. Verifica siempre que el anuncio especifique compatibilidad exclusiva con Roca Hall y que sea Duroplast, nunca MDF lacado.",
+      "queryES": "tapa compatible Roca Hall Duroplast amortiguada",
+      "queryUS": "Roca Hall compatible Duroplast toilet seat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-exactas-inodoro-roca-hall",
+      "heading": "Medidas exactas del Roca Hall: por qué una tapa universal no sirve",
+      "paragraphs": [
+        "Diseñado por Ramón Benedito, el inodoro Roca Hall pertenece a una generación de sanitarios compactos de líneas arquitectónicas muy puras. Su característica principal es una longitud útil de asiento notablemente corta: desde el centro de los agujeros de fijación hasta el borde delantero de la cerámica mide apenas entre 41,5 y 42,0 cm, con un ancho máximo de 35,5 cm y una distancia entre ejes de 155 a 160 mm.",
+        "Esta geometría tan recortada provoca que casi todas las tapas universales cuadradas del mercado (que oscilan entre 43,5 y 46,0 cm de largo) sobresalgan dos o tres centímetros por el frente, dejando el borde de plástico en el aire y rompiendo el apoyo de los topes del aro sobre la porcelana."
+      ],
+      "bullets": [
+        "Largo desde ejes al frontal: 41.5–42.0 cm (muy corto).",
+        "Ancho máximo de la taza: 35.5 cm con laterales rectos paralelos.",
+        "Distancia entre orificios de bisagra: 155–160 mm."
+      ]
+    },
+    {
+      "id": "diferencias-roca-hall-vs-the-gap-y-element",
+      "heading": "Cómo distinguir el Roca Hall de Roca The Gap Square y Element",
+      "paragraphs": [
+        "El error de compra más frecuente al buscar repuestos cuadrados de Roca consiste en confundir la serie Hall con The Gap Square o con Element. Aunque comparten estética rectilínea, sus plantillas no son intercambiables. El inodoro Roca Hall presenta un perfil frontal recto con esquinas ligeramente redondeadas y un faldón lateral liso sin escalones marcados.",
+        "Por su parte, The Gap Square es más largo (alrededor de 44 cm desde los tornillos) y tiene una curvatura interior ligeramente más abierta, mientras que Roca Element es más ancho (unos 37 cm). Antes de pedir, mide tu porcelana con flexómetro y confirma que el largo desde el centro de los agujeros hasta el canto exterior delantero no supera los 42,5 cm."
+      ],
+      "callout": {
+        "label": "Clave Técnica",
+        "text": "Si ya tienes la tapa vieja, busca el código grabado en la cara inferior o en las bisagras; si ves 801622 o 801620, tu modelo es inequívocamente un Roca Hall."
+      }
+    },
+    {
+      "id": "instalacion-en-agujeros-ciegos-roca-hall",
+      "heading": "Cómo instalar la tapa Roca Hall con fijación superior",
+      "paragraphs": [
+        "Tanto la versión de tanque bajo compacta como la suspendida del Roca Hall carecen de acceso por la parte inferior de la porcelana para sujetar tuercas con la mano (son tazas de agujero ciego). Por eso requieren tacos expansivos de goma o latón con tornillería superior que se aprietan desde arriba con destornillador.",
+        "Al retirar el juego antiguo, evita que la tuerca vieja caiga dentro de la cámara cerámica si está suelta. Limpia bien el esmalte alrededor de los dos orificios, introduce los nuevos tacos expansivos hasta que el labio superior apoye plano, coloca las pletinas y aprieta alternativamente ambos lados sin pasarte de par antes de encajar el asiento."
+      ]
+    },
+    {
+      "id": "mantenimiento-amortiguadores-y-supralit",
+      "heading": "Mantenimiento del Supralit y sustitución de bisagras amortiguadas",
+      "paragraphs": [
+        "Si tu tapa original A801622004 está impecable de porcelana sintética pero ha empezado a caer de golpe, no necesitas comprar el conjunto completo. Roca comercializa el kit de bisagras de recambio originales (con cartuchos amortiguadores nuevos) por una fracción del precio de la tapa entera.",
+        "Para conservar el blanco del Supralit intacto, limpia exclusivamente con jabón neutro y bayeta de microfibra. Evita dejar restos de geles desinfectantes ácidos de la taza sobre el borde del aro y nunca fuerces el cierre con la mano hacia abajo, ya que la presión excesiva sobre los retenedores hidráulicos rompe las juntas internas de silicona."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios para elegir entre la Roca Hall original y una compatible",
+    "paragraphs": [
+      "La decisión entre comprar la Roca Hall A801622004 original o una compatible en Duroplast depende de tres factores: presupuesto, exigencia estética y tiempo de permanencia en la vivienda. Si se trata de tu baño principal y valoras que el blanco de la tapa coincida al 100 % con el blanco cerámica Roca sin escalones en el contorno, el modelo original en Supralit justifica la diferencia de precio por su longevidad y resistencia al amarilleamiento.",
+      "Por el contrario, si buscas renovar un piso en alquiler o prefieres contar con botón de extracción rápida Quick-Release para limpiar bajo las bisagras todas las semanas, una tapa compatible dedicada en Duroplast de 42 × 35,5 cm cumple con solvencia por unos 50 euros. Descarta siempre las tapas compatibles de madera MDF pintada en baños con poca ventilación, ya que la humedad termina abombando las esquinas rectas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre la referencia Roca Hall A801622004 y la A801620004?",
+      "answer": "Ambas son tapas originales de Roca en material Supralit con las mismas medidas exactas (42 × 35,5 cm). La única diferencia es que la A801622004 incorpora bisagras con caída amortiguada (Soft-Close) para un cierre lento y silencioso, mientras que la A801620004 lleva bisagras convencionales de caída libre."
+    },
+    {
+      "question": "¿Sirve la tapa de Roca The Gap para un inodoro Roca Hall?",
+      "answer": "No. Aunque ambas tienen forma cuadrada/rectangular, la tapa de Roca The Gap Square es unos 2 centímetros más larga que la del Roca Hall y tiene un contorno distinto en la zona de las bisagras. Si la montas en un Hall sobresaldrá por delante de la taza."
+    },
+    {
+      "question": "¿Puedo comprar solo las bisagras si mi tapa Roca Hall está sana pero cae de golpe?",
+      "answer": "Sí. Roca vende kits de bisagras de repuesto específicos para la serie Hall (con amortiguadores nuevos y tacos de fijación superior). Es una reparación económica si el aro y la tapa de Supralit no tienen grietas ni manchas."
+    },
+    {
+      "question": "¿La tapa Roca Hall sirve tanto para el WC de pie como para el suspendido?",
+      "answer": "Sí. Tanto el inodoro Roca Hall de tanque bajo adosado a pared como la versión suspendida comparten exactamente la misma plantilla de porcelana superior y distancia entre orificios, por lo que utilizan la misma referencia de tapa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tapas-inodoro-roca-originales-compatibles",
+    "tapa-inodoro-roca-victoria-analisis-medidas",
+    "tapa-inodoro-roca-the-gap-square-round-analisis",
+    "como-saber-que-modelo-inodoro-roca-tengo"
+  ]
+}

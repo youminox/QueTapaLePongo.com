@@ -1,0 +1,206 @@
+{
+  "id": 209,
+  "slug": "que-inodoros-no-son-compatibles-con-tapa-bide",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tapas-bide-inteligentes",
+  "title": "Qué Tazas de Inodoro NO Son Compatibles con una Tapa Bidé Electrónica",
+  "metaDescription": "Checklist de las 4 incompatibilidades críticas: tazas cuadradas muy cortas, curva francesa trasera, distancia < 3.5 cm al tanque y cisternas ocultas sin llave accesible.",
+  "primaryKeyword": "inodoros no compatibles con tapa bide",
+  "secondaryKeywords": [
+    "medidas minimas instalar washlet",
+    "tapa bide en inodoro cuadrado",
+    "compatibilidad smart seat"
+  ],
+  "searchIntentSummary": "Guía informativa técnica paso a paso sobre inodoros no compatibles con tapa bide orientada a resolver dudas reales y evitar devoluciones.",
+  "amazonBrandsModels": [
+    "Samodra Ultra-Slim 5mm",
+    "TOTO Washlet C5"
+  ],
+  "seatSpecBadge": {
+    "bowlShape": "Requiere Forma O o D elongada; incompatible con Square corto",
+    "dimensionsCm": "Mínimo 47–50 cm desde los anclajes hasta el borde frontal",
+    "hingeSpacingMm": "135–175 mm estándar (placa base deslizante)",
+    "fixingType": "Pasante inferior o expansión ciega según acceso a la taza",
+    "materialRecommended": "Polipropileno ABS ignífugo (tapa eléctrica) o PP ultrafino",
+    "oemReference": "N/A (depende de la geometría de la porcelana)",
+    "keyAlert": "Si entre el centro de los agujeros y la cisterna hay menos de 3,5 cm, el módulo calentador trasero chocará contra la porcelana."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1594,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un inodoro no es compatible con una tapa bidé electrónica si presenta menos de 3,5 cm entre los orificios de fijación y la cisterna, si tiene curva francesa pronunciada en el respaldo, si es una taza cuadrada compacta inferior a 46 cm de largo útil o si cuenta con cisterna empotrada sin llave de paso ni toma de agua accesible.",
+  "comparisonTable": {
+    "caption": "Umbrales críticos de compatibilidad para tapas bidé electrónicas vs. mecánicas",
+    "headers": [
+      "Parámetro de la taza",
+      "Smart Seat electrónico",
+      "Bidé mecánico ultrafino",
+      "Riesgo si no se cumple"
+    ],
+    "rows": [
+      [
+        "Distancia agujeros a cisterna",
+        "Mínimo 3,5 – 4,5 cm",
+        "Mínimo 2,0 cm",
+        "El bloque trasero golpea el tanque"
+      ],
+      [
+        "Largo útil (agujeros a punta)",
+        "43 – 49 cm (Round/Elongated)",
+        "39 – 46 cm",
+        "El aro sobresale o tapa el chorro"
+      ],
+      [
+        "Geometría del respaldo",
+        "Plano horizontal obligado",
+        "Plano o ligera caída",
+        "Fuga lateral y asiento inclinado"
+      ],
+      [
+        "Acceso a toma de agua 3/8\"",
+        "Obligatorio exterior + enchufe 230V",
+        "Obligatorio exterior (sin luz)",
+        "Imposible intercalar la válvula T"
+      ],
+      [
+        "Separación entre anclajes",
+        "135 – 175 mm regulable",
+        "130 – 190 mm ranurado",
+        "La placa base no encaja en los taladros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samodra Ultra-Slim 5mm",
+      "badge": "Alternativa para Espacios Justos",
+      "bestFor": "Inodoros compactos donde un smart seat eléctrico no cabe por falta de fondo o enchufe",
+      "material": "Polipropileno ABS de 5 mm de grosor",
+      "shapeCompatibility": "Universal 130–190 mm (O, D y Square con borde plano)",
+      "hingeSpec": "Fijación bajo las bisagras de la tapa existente",
+      "priceRange": "32–44 € / $34–$45",
+      "keySpecs": [
+        "Grosor ultradelgado de 5 mm que no levanta la tapa original",
+        "Doble boquilla retráctil (lavado posterior y femenino)",
+        "Conexión directa a agua fría de 3/8\" con válvula T metálica",
+        "Sin necesidad de toma eléctrica ni espacio trasero para caldera",
+        "Regulador lateral de presión progresiva"
+      ],
+      "pros": [
+        "Cabe en tazas donde solo hay 2 cm hasta la cisterna",
+        "Conserva tu tapa original cuadrada o de marca específica",
+        "Instalación reversible en 15 minutos sin taladrar"
+      ],
+      "cons": [
+        "Solo funciona con agua a temperatura de red (fría)",
+        "No incluye secado por aire ni asiento calefactado"
+      ],
+      "analysis": "Cuando mides tu sanitario y descubres que una tapa bidé electrónica convencional no entra por culpa de una cisterna muy adelantada o una taza cuadrada corta, el Samodra Ultra-Slim 5mm es la salida técnica más limpia. Al tener apenas 5 mm de espesor, se intercala bajo las bisagras de tu tapa actual sin generar ese escalón incómodo que obliga a usar topes de goma. Solo requiere que el latiguillo de entrada de agua a la cisterna sea accesible desde el exterior y tenga rosca estándar de 3/8\" (o 1/2\" con adaptador).",
+      "queryES": "Samodra Ultra Slim 5mm bide acoplable",
+      "queryUS": "SAMODRA Ultra Slim Bidet Attachment"
+    },
+    {
+      "name": "TOTO Washlet C5",
+      "badge": "Referencia Smart Seat Completo",
+      "bestFor": "Inodoros de porcelana estándar o elongados con al menos 4,5 cm libres tras los orificios",
+      "material": "Polipropileno antibacteriano EWATER+",
+      "shapeCompatibility": "Elongated (47–49 cm desde agujeros) y versión Round (42–44 cm)",
+      "hingeSpec": "Placa base deslizante con tacos de expansión superior 140 mm",
+      "priceRange": "450–560 € / $390–$460",
+      "keySpecs": [
+        "Requiere toma eléctrica con toma de tierra 220-240V (o 120V en US)",
+        "Módulo trasero de 13 cm de altura y 4,5 cm de holgura posterior",
+        "Autolimpieza de cánula con agua electrolizada",
+        "Calentador instantáneo/depósito integrado de agua tibia",
+        "Mando a distancia inalámbrico de pared"
+      ],
+      "pros": [
+        "Higiene y confort térmico de gama alta con agua y asiento regulables",
+        "Fijación superior válida para tazas con fondo cerrado"
+      ],
+      "cons": [
+        "Incompatible con tazas francesas curvas o cisternas pegadas al taladro",
+        "Exige obra menor si no hay enchufe cerca del WC"
+      ],
+      "analysis": "El TOTO Washlet C5 representa el estándar de tapa bidé electrónica completa, pero precisamente su bloque trasero con caldera, bomba y desodorizador exige respetar unas cotas estrictas. Antes de comprarlo debes verificar que dispones de al menos 4,5 cm planos entre el centro de los agujeros y la pared de la cisterna, además de un ancho libre de 38 cm en la parte posterior de la taza. En inodoros de diseño minimalista con pared curva hacia arriba o cisternas empotradas sin latiguillo visto, este equipo no podrá asentarse ni conectarse sin modificar la fontanería.",
+      "queryES": "TOTO Washlet C5 tapa bide electronica",
+      "queryUS": "TOTO Washlet C5 Electronic Bidet Toilet Seat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "curva-francesa-trasera",
+      "heading": "La curva francesa trasera: el obstáculo invisible de muchas porcelanas",
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar una tapa bidé inteligente es medir únicamente el largo y el ancho de la taza e ignorar el perfil vertical del respaldo. En muchos sanitarios europeos de estilo clásico o diseño curvo (la llamada 'curva francesa', frecuente en ciertos modelos de Jacob Delafon, Gala o porcelanas antiguas), la cerámica no termina en una plataforma plana alrededor de los orificios, sino que sube suavemente formando una rampa hacia la cisterna.",
+        "Un asiento electrónico alberga en su zona posterior la resistencia de calentamiento, la electroválvula y el motor de la cánula, formando un módulo rígido que necesita apoyar completamente en plano. Si la porcelana asciende justo detrás de los taladros, la carcasa trasera del bidé tropieza antes de llegar a los anclajes, dejando la parte delantera del aro levantada en el aire varios milímetros y provocando que el peso del usuario parta las bisagras de plástico."
+      ],
+      "bullets": [
+        "Apoya una regla metálica plana sobre los agujeros de las bisagras hacia la cisterna.",
+        "Si la regla toca la cerámica ascendente antes de recorrer 4,5 cm, descarta el smart seat.",
+        "En tazas con ligera inclinación, solo un acoplable mecánico plano de 5 mm logra salvar el obstáculo."
+      ]
+    },
+    {
+      "id": "distancia-minima-al-tanque",
+      "heading": "Distancia menor de 3,5 cm al tanque y choque con el pulsador",
+      "paragraphs": [
+        "Las tapas convencionales de Duroplast giran sobre unas bisagras muy finas que apenas ocupan 1,5 cm hacia atrás. En cambio, un smart seat eléctrico proyecta su carcasa entre 3,5 y 5,5 cm por detrás de la línea central de los tornillos de fijación. Cuando un inodoro compacto —como ocurre en aseos de cortesía o modelos de fondo reducido de 60 cm totales— tiene la cisterna adelantada, ese margen simplemente no existe.",
+        "Además del choque físico con la base del tanque, debes comprobar qué ocurre al levantar la tapa. Muchos tanques bajos modernos tienen una panza pronunciada o un faldón inferior que impide que la tapa eléctrica abra a 95 grados, haciendo que se caiga sola hacia delante mientras estás sentado. Mide siempre en horizontal desde el centro del agujero hasta el punto más saliente de la cisterna, no solo hasta la base."
+      ],
+      "callout": {
+        "label": "Clave Técnica",
+        "text": "Mide con un metro desde el centro exacto de los dos taladros hasta el cuerpo de la cisterna a 5 cm de altura. Si obtienes menos de 3,8 cm, busca modelos ultrafinos sin depósito trasero o bidés acoplables mecánicos."
+      }
+    },
+    {
+      "id": "tazas-cuadradas-y-compactas",
+      "heading": "Inodoros cuadrados (Square) y tazas cortas inferiores a 46 cm",
+      "paragraphs": [
+        "La geometría cuadrada o rectangular —muy popular en líneas como Roca The Gap Square, Duravit Vero o Jacob Delafon Struktura— presenta dos problemas simultáneos para las tapas bidé electrónicas. El primero es puramente estético y de apoyo: casi todos los asientos inteligentes del mercado tienen contorno ovalado (Round) o elongado (Elongated), por lo que al montarlos sobre una taza cuadrada las esquinas frontales de la cerámica quedan al descubierto y los topes de goma del aro apoyan en el vacío.",
+        "El segundo problema es la longitud útil. Muchas tazas cuadradas de diseño compacto miden apenas 40 a 43 cm desde los taladros hasta el borde delantero. Un smart seat estándar mide entre 47 y 51 cm totales, de los cuales unos 6 cm se pierden en el módulo trasero. Si lo instalas en una taza corta, el aro sobresaldrá por delante de la porcelana o la boquilla apuntará demasiado cerca del borde anterior."
+      ]
+    },
+    {
+      "id": "cisternas-empotradas-y-fijacion-ciega",
+      "heading": "Cisternas empotradas sin toma exterior y tazas carenadas",
+      "paragraphs": [
+        "En baños reformados con bastidor empotrado tipo Geberit o Grohe y taza suspendida o pegada a la pared (back-to-wall), el latiguillo de alimentación de agua queda oculto dentro del tabique y entra directamente por la parte trasera de la porcelana. Sin una llave de escuadra visible en el lateral del inodoro, no puedes intercalar la válvula en T que incluyen las tapas bidé.",
+        "La única solución en estos casos es derivar el agua desde el propio pulsador de la cisterna mediante un kit específico de latiguillo interno (practicando o aprovechando un pasamuros lateral en la cerámica si existe) o tomar el agua fría desde la llave del lavabo contiguo. Asimismo, verifica si la taza tiene orificios ciegos: necesitarás un smart seat con tacos de expansión superior, ya que las tuercas de mariposa inferiores son imposibles de apretar en inodoros totalmente cerrados por detrás."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede instalar una tapa bidé eléctrica en un Roca The Gap o Roca Meridian?",
+      "answer": "En el Roca The Gap Square compacto la compatibilidad es muy limitada porque su frente recto deja al aire las esquinas de los aros ovalados y su fondo útil es corto. En cambio, en el Roca Meridian o Victoria estándar de taza redondeada sí suelen encajar tapas bidé tamaño Round, siempre que verifiques al menos 4 cm libres hasta la cisterna y uses tacos de expansión si el modelo es adosado a pared."
+    },
+    {
+      "question": "¿Qué hago si mi inodoro tiene cisterna oculta y no veo ningún tubo de agua?",
+      "answer": "Tienes dos alternativas antes de descartar el bidé: comprobar si la cerámica tiene un pequeño orificio lateral tapado con un embellecedor para pasar un latiguillo desde el bastidor interno (compatible con kits tipo Geberit), o bien llevar un tubo trenzado fino desde la llave de paso de agua fría del lavabo si está junto al WC."
+    },
+    {
+      "question": "¿Por qué las tapas bidé electrónicas no sirven para tazas con menos de 135 mm entre agujeros?",
+      "answer": "La placa de anclaje rápido de los smart seats aloja dos carriles corredizos para ajustar la distancia, pero su rango habitual es de 135 a 175 mm (algunos llegan a 120–180 mm). Si tu sanitario antiguo tiene taladros a 100 o 110 mm, los tornillos no entrarán en las guías de la placa base."
+    },
+    {
+      "question": "¿Un bidé mecánico acoplable sí vale para cualquier inodoro?",
+      "answer": "No para absolutamente todos, pero sí para el 90% de los descartados por un smart seat eléctrico. Al carecer de módulo trasero voluminoso y de enchufe, funciona en tazas cortas, cuadradas y con poca holgura al tanque; solo sigue exigiendo toma de agua exterior accesible y una superficie relativamente plana bajo las bisagras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tapas-wc-bide-electronico-smart-seat",
+    "mejores-bides-acoplables-sin-electricidad",
+    "toto-washlet-c5-analisis-compatibilidad",
+    "bio-bidet-bliss-bb2000-analisis-opiniones"
+  ]
+}
