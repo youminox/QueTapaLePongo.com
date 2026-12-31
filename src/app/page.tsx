@@ -12,6 +12,7 @@ import CurvedMarqueeDivider from "@/components/home/CurvedMarqueeDivider";
 import ToiletSeatCompatibilityFinder from "@/components/ToiletSeatCompatibilityFinder";
 import StickySeatScrollSection from "@/components/home/StickySeatScrollSection";
 import SeatFormatShowcase from "@/components/home/SeatFormatShowcase";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 
 export const revalidate = 86400;
 
@@ -110,6 +111,9 @@ export default function HomePage() {
 
       {/* 5. Juno 3-Format Showcase Lineup */}
       <SeatFormatShowcase />
+
+      {/* 5b. Live Amazon ES Showcase (Strict Hybrid Mode, 4 Star Niche Products) */}
+      <AmazonHomeShowcase />
 
       {/* 6. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (

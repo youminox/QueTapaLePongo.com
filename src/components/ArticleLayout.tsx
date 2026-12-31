@@ -1,6 +1,6 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterById, LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
 import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
 
@@ -288,32 +288,20 @@ export default function ArticleLayout({
               </section>
             )}
 
-            {/* Amazon Product Cards */}
+            {/* Amazon Live Product Cards & Interactive Comparison Table */}
             {article.products && article.products.length > 0 && (
-              <section id="modelos-analizados" className="scroll-mt-24 space-y-5">
-                <div className="flex flex-wrap items-end justify-between gap-2">
-                  <h2 className="font-display text-2xl font-black tracking-tight text-[#162a2c] sm:text-3xl">
-                    {article.type === "transactional"
-                      ? article.transactionalSubtype === "single-product"
-                        ? "Análisis Detallado y Alternativas Reales en Amazon"
-                        : article.transactionalSubtype === "vs-comparison"
-                        ? "Modelos Enfrentados en Amazon"
-                        : "Mejores Modelos Seleccionados en Amazon"
-                      : "Repuestos y Modelos Recomendados en Amazon"}
-                  </h2>
-                  <Link
-                    href="/buscador/"
-                    className="font-mono text-xs font-bold text-[#2a7b76] underline hover:text-[#162a2c]"
-                  >
-                    Comprobar medidas en el buscador →
-                  </Link>
-                </div>
-                <div className="space-y-5">
-                  {article.products.map((prod, idx) => (
-                    <AmazonProductCard key={prod.name} product={prod} index={idx} />
-                  ))}
-                </div>
-              </section>
+              <AmazonLiveComparisonBlock
+                products={article.products}
+                heading={
+                  article.type === "transactional"
+                    ? article.transactionalSubtype === "single-product"
+                      ? "Análisis Detallado y Alternativas Reales en Amazon"
+                      : article.transactionalSubtype === "vs-comparison"
+                      ? "Modelos Enfrentados en Amazon"
+                      : "Mejores Modelos Seleccionados en Amazon"
+                    : "Repuestos y Modelos Recomendados en Amazon"
+                }
+              />
             )}
 
             {/* Structured Editorial Sections */}
