@@ -35,11 +35,13 @@ body {
   overflow-x: hidden;
 }
 
+@layer components {
 .wrap {
   width: 100%;
   max-width: 1220px;
   margin-inline: auto;
   padding-inline: 1.25rem;
+}
 }
 
 /* Signature Juno Hero Canvas */
